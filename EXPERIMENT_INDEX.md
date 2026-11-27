@@ -18,6 +18,7 @@ Ordering follows research dependencies, not filesystem timestamps. All listed di
 | `jax_experiments/expert_dataset_audit_1a/`, `spatial_pattern_survey_1b/` | Bounded expert-data audit and 120-pair D4 survey; 11-orbit exact lookup proposed; pattern associations are not gameplay effects | [Attention/pattern progress](evidence/attention_pair_2026-11-20.md) |
 | `jax_experiments/attention_pair_preflight_2a/`, `attention_pair_feasibility_2b/`, `attention_pair_overnight_2b2/` | A/B/C architecture integration and short one-seed PPO; 249,856 transitions/arm, no established lookup advantage | [Attention/pattern progress](evidence/attention_pair_2026-11-20.md) |
 | `jax_experiments/attention_pair_active/` | Infrastructure simplification and CUDA parity; 12-epoch one-seed BC, best selected A/e12, B/e12, C/e8; longer PPO not run | [Attention/pattern progress](evidence/attention_pair_2026-11-20.md) |
+| `jax_experiments/attention_pair_active/` Packet 5B | Scaled 396k and 1M attention BC to 8M decisions/arm; 1M had higher best development score, 396k took less time; one seed, no PPO | [Scaled attention BC](evidence/scaled_attention_bc_2026-11-27.md) |
 
 ## Evidence labels
 
