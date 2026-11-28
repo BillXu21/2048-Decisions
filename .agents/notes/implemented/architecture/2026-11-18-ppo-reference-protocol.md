@@ -29,3 +29,7 @@ Retained benchmark: CNN at 10M, not hybrid at 7.5M or MLP 45M. Preserve both sel
 ### 2026-11-28 - Attention packet evidence
 
 Both 396k TF32 arms lost greedy score from the same strong BC origin by 249,856 transitions on 128 matched dev games, despite low local KL. Keep the frozen origin; no optimizer or long-run conclusion. [Audit and historical comparison](../../../../evidence/attention-review/ppo.md).
+
+### 2026-11-28 - Packet 7A frozen policy diagnostic
+
+On 128 matched development seeds, the Adam endpoint lost 7,558 greedy points; its sampled change was +658 (paired 95% interval [-1,733, +2,977]). The positive mode interaction does not establish sampled improvement. Retain the BC origin and test frozen advantage alignment before a training fork. [Packet 7A evidence](../../../../evidence/attention-review/frozen-policy-7a.md).
