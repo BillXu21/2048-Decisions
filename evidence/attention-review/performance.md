@@ -1,5 +1,7 @@
 # Performance: optimize the differentiated scorer and the cost of measuring play
 
+**Measured follow-up — [B1 evaluator shape](eval-shape-b1.md):** 128 live lanes at capacity 128 reproduced both frozen 396k TF32 greedy checkpoints exactly and ran 2.09× faster than capacity 256 on both. Keep the scope limited to checked replay and runtime.
+
 **Two budgets matter.** For training-only throughput the actor optimization block is largest. For a diagnostic study of seven game blocks, evaluation cost rivals all optimizer work. Increasing rollout parallelism or accelerating GAE alone cannot substantially improve either budget.
 
 ### Wall-time accounting

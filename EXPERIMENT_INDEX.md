@@ -25,6 +25,7 @@ Ordering follows research dependencies, not filesystem timestamps. All listed di
 | Active Packet 6C | Matched retrofit, 999,936 new BC decisions; moving lookup table, negligible direct effect and slower updates | [Memory evidence](evidence/attention-review/packets.md) |
 | Active Packet 7A | Frozen 396k comparison: greedy −7,558, sampled +658 unresolved, positive mode interaction; fixed-board drift | [Frozen policy diagnostic](evidence/attention-review/frozen-policy-7a.md) |
 | Active D2 | Checked PPO handoff; critic miscalibrated, short-horizon action ranking above chance, full-return ranking unresolved; no D3 fork yet | [Frozen advantage audit](evidence/attention-review/advantage-audit-d2.md) |
+| Active B1 | 128 lanes made checked 396k TF32 greedy evaluation 2.09× faster with exact per-seed parity | [Evaluator shape benchmark](evidence/attention-review/eval-shape-b1.md) |
 
 ## Evidence labels
 

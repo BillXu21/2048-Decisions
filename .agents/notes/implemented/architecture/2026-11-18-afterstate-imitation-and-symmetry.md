@@ -28,3 +28,7 @@ Retained: afterstate comparison, episode-level splits, D4 and gameplay-based che
 ### 2026-11-28 - Attention packet evidence
 
 Scaled full-D4 attention passed the 5A parity fixtures. Broad-data 5B BC reached selected means of 35,746 and 37,495; neither a capacity-only comparison nor a held-out architecture win. [5B evidence](../../../../evidence/scaled_attention_bc_2026-11-27.md).
+
+### 2026-11-28 - B1 exact 396k greedy evaluation shape
+
+On the 128 paired development seeds, the 128-lane evaluator reproduced every score, length and max tile at the frozen BC and Adam-61 checkpoints and ran 2.09? faster on both. This is an opt-in for the tested greedy TF32 workload, not parity for other actors, modes, shapes or runtimes. [B1 evidence](../../../../evidence/attention-review/eval-shape-b1.md).
