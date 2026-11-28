@@ -35,3 +35,7 @@ The TF32 reference at Adam-16 measured 317.7 transitions/s in one warm trace; di
 ### 2026-11-28 - Isolated selective activation saving
 
 For the checked 396k TF32 Adam-16 fixture, `save_dots` passed first gradient, BC state/metrics, complete PPO next-state/trace and injected epoch-prefix KL-stop parity across six fresh processes. Median PPO throughput rose 2.7% at roughly 445 MiB extra allocator peak; BC timing ranges overlapped. Keep it opt-in for this scope, not a new default or a 1M result. [B2 evidence](../../../../evidence/attention-review/selective-remat-b2.md).
+
+### 2026-11-28 - Reject exact rollout-score substitution
+
+On the actual time-major 396k TF32 target path, rollout-score reuse changed 14,662/14,681 legal logits as well as critic values, targets and complete next-state/trace. The untimed audit explicitly rejected an interchangeable replacement, and timing did not run. [B3 evidence](../../../../evidence/attention-review/target-reuse-b3.md).
