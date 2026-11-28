@@ -4,6 +4,8 @@
 
 **Update — [D2 frozen advantage audit](advantage-audit-d2.md):** No checked rollout arithmetic fault. The critic is miscalibrated, but 50-/128-move action ranking beats chance even with split replicates. Full-return ranking and benefit from changed action probabilities remain unresolved; defer a training fork.
 
+**Update — [Campaign closeout](campaign-2026-11-28.md):** The scoped 128-lane greedy evaluator passed exact parity and ran 2.09× faster. No PPO training fork was supported; UAC cancellation blocked training-efficiency measurements.
+
 Keep the 396k BC origin for attention gameplay and the confirmed V3 CNN as the overall reference. **First compare frozen policies under both sampling and greedy play.** Both PPO arms lost greedy score. Training-game aggregates and critic warmup games are available, but neither estimates the change in expected score of two fixed sampled policies on matched games. Do not choose an optimizer or launch a long continuation on this evidence.
 
 1. [Packet evidence: 5A, 6A, 6B, 6C](packets.md); [5B already published](../scaled_attention_bc_2026-11-27.md).

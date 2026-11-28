@@ -26,6 +26,7 @@ Ordering follows research dependencies, not filesystem timestamps. All listed di
 | Active Packet 7A | Frozen 396k comparison: greedy −7,558, sampled +658 unresolved, positive mode interaction; fixed-board drift | [Frozen policy diagnostic](evidence/attention-review/frozen-policy-7a.md) |
 | Active D2 | Checked PPO handoff; critic miscalibrated, short-horizon action ranking above chance, full-return ranking unresolved; no D3 fork yet | [Frozen advantage audit](evidence/attention-review/advantage-audit-d2.md) |
 | Active B1 | 128 lanes made checked 396k TF32 greedy evaluation 2.09× faster with exact per-seed parity | [Evaluator shape benchmark](evidence/attention-review/eval-shape-b1.md) |
+| 2026-11-28 campaign closeout | No supported PPO fork; scoped evaluator gain only; training-efficiency GPU benchmark canceled at UAC | [Campaign closeout](evidence/attention-review/campaign-2026-11-28.md) |
 
 ## Evidence labels
 
