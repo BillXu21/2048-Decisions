@@ -2,6 +2,8 @@
 
 **Measured follow-up — [B1 evaluator shape](eval-shape-b1.md):** 128 live lanes at capacity 128 reproduced both frozen 396k TF32 greedy checkpoints exactly and ran 2.09× faster than capacity 256 on both. Keep the scope limited to checked replay and runtime.
 
+**Measured follow-up — [B2/B3 reference trace and stop](training-efficiency-b2-b3.md):** The 396k reference trace completed; the first rematerialization comparison stopped on a CUDA module-load memory fault. No learner speedup was established.
+
 **Two budgets matter.** For training-only throughput the actor optimization block is largest. For a diagnostic study of seven game blocks, evaluation cost rivals all optimizer work. Increasing rollout parallelism or accelerating GAE alone cannot substantially improve either budget.
 
 ### Wall-time accounting

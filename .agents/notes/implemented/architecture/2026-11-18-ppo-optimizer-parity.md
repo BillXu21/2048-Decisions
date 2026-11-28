@@ -27,3 +27,7 @@ Reference unchanged. Fast FP32 scan rejected as exact equivalent; strict scan an
 ### 2026-11-28 - Attention packet evidence
 
 5A and 6A verified exact next-state recovery on the checked shapes/modes. TF32 was fastest; 1M TF32 gameplay was incomplete. Exact continuation does not establish equal learning; actor updates dominate scaled PPO time. [Measured costs](../../../../evidence/attention-review/performance.md).
+
+### 2026-11-28 - 396k reference profile and memory stop
+
+The TF32 reference at Adam-16 measured 317.7 transitions/s in one warm trace; differentiated actor updates accounted for about 61% of chunk wall time. The first rematerialization comparison stopped at a CUDA module-load memory fault, with verified clock restoration and no completed comparison or automatic retry. CPU host-transfer parity is not CUDA adoption evidence. [B2/B3 report](../../../../evidence/attention-review/training-efficiency-b2-b3.md).
