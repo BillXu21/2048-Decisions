@@ -25,3 +25,7 @@ Retained benchmark: CNN at 10M, not hybrid at 7.5M or MLP 45M. Preserve both sel
 
 - [MLP history](../../../../evidence/mlp_bc_ppo.md) corrects the early mislabelled 50M confirmation. The conditional 100M continuation did not run.
 - [V3 PPO evidence](../../../../evidence/cnn_ppo_10m.md): CNN led the 1,024-game paired mean, but historical MLP had more rare 8192 games. Single orientation is not interchangeable.
+
+### 2026-11-28 - Attention packet evidence
+
+Both 396k TF32 arms lost greedy score from the same strong BC origin by 249,856 transitions on 128 matched dev games, despite low local KL. Keep the frozen origin; no optimizer or long-run conclusion. [Audit and historical comparison](../../../../evidence/attention-review/ppo.md).

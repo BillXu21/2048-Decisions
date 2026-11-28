@@ -19,7 +19,15 @@ Headline arithmetic and selected checkpoint bytes were independently checked fro
 
 Possible next experiments, **not implemented here or committed plans**: compare stable one-step and longer backups over several seeds with matched starting weights and compute; evaluate Double Q-style selection/evaluation separation and verify calibration against complete own-policy returns; test joint imitation plus value/terminal calibration and compare to scratch; measure PPO gameplay benefit of epoch reuse at fixed minibatch size; audit exact compiled optimizer parity over many chunks; compare architectures under matched data and compute. Longer or full-episode PPO rollouts remain untested as a learning intervention.
 
-## Current research handoff (2026-11-20)
+## Current research handoff (2026-11-28)
+
+Start with the [PPO regression and compute review](evidence/attention-review/README.md). 5A–6C supersede the November 20 next-step list below. Neither scaled attention actor has demonstrated a PPO gain; the confirmed CNN above remains the benchmark.
+
+- [5B broad-data BC](evidence/scaled_attention_bc_2026-11-27.md): selected 396k/1M means 35,746/37,495 on BC development games. Prefer the 396k frozen checkpoint for diagnostic cost, not a claim of superior strength.
+- [5A and 6A–C results](evidence/attention-review/packets.md): TF32 was fastest; 1M TF32 gameplay incomplete. Both 396k PPO arms lost greedy score by 249,856 transitions. The exact-pair retrofit did not resolve a benefit. Keep the negative results.
+- [Next proposed packet](.agents/drafts/2026-11-28-attention-followup.md): evaluate frozen BC and Adam under sampled and greedy policies; then measure action-conditioned advantages before choosing a training intervention. [Efficiency](evidence/attention-review/performance.md): target differentiated actor cost and padded gameplay evaluation. No new run authorized by this review.
+
+## Earlier handoff (2026-11-20; historical)
 
 Read the [attention and exact-pair experiment progress report](evidence/attention_pair_2026-11-20.md) before planning new model work. This is a text-first handoff of local-agent reports, not a separate replay or independent experiment audit.
 
@@ -28,4 +36,4 @@ Read the [attention and exact-pair experiment progress report](evidence/attentio
 - Packet 4A trained **12 BC epochs per arm**, selecting **A/e12 = 13,473**, **B/e12 = 14,676**, **C/e8 = 14,732** mean on **128 BC development games**. These selected origins have **not** undergone PPO. Performance is substantially below the earlier 4.8M-parameter CNN BC reference, but the protocols and datasets are not matched enough to isolate model capacity.
 - **Next discussion, not an authorized run:** inspect the actual unique expert examples/games used by BC and consider whether model capacity (potentially ~250k–1M parameters), architectural allocation, or training-data coverage is the best lever. The proposed ~2M-transition PPO learning curve was not launched. Keep existing A/B/C artifacts and decisions; no scaling architecture or GPU budget has been approved.
 
-The [older spatial pattern plan](.agents/notes/draft/architecture/2026-11-18-pattern-memory-and-attention.md) records the initial rationale but is not the current task list or an implemented decision. New unverified drafts follow the global decisions skill's `.agents/drafts/` convention.
+The [older spatial pattern plan](.agents/drafts/history/architecture/2026-11-18-pattern-memory-and-attention.md) records the initial rationale but is not the current task list or an implemented decision.

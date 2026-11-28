@@ -23,3 +23,7 @@ Reference unchanged. Fast FP32 scan rejected as exact equivalent; strict scan an
 ## Results
 
 - [Benchmark evidence](../../../../evidence/ppo_benchmarks.md): strict scan improved optimizer timing; near-threshold reasons to reject fast scan persisted. The paired short learning pilots and epoch diagnostics did not justify a settings change. Horizon measurements remained incomplete.
+
+### 2026-11-28 - Attention packet evidence
+
+5A and 6A verified exact next-state recovery on the checked shapes/modes. TF32 was fastest; 1M TF32 gameplay was incomplete. Exact continuation does not establish equal learning; actor updates dominate scaled PPO time. [Measured costs](../../../../evidence/attention-review/performance.md).

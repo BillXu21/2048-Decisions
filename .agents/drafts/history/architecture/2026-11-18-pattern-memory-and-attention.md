@@ -1,5 +1,7 @@
 # Draft decision — Can spatial pattern memory improve 2048 play after imitation?
 
+Historical unverified draft. Moved to the draft inbox on 2026-11-28; the original proposal follows.
+
 **Status — proposed, 2026-11-18.** The current task covers research planning and draft decisions. Implementation, data processing, gameplay, and training require separate authorization. The next chat should stay in the research-planning role and prepare a local agent packet when requested.
 
 ## Objective and evidence

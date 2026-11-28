@@ -1,0 +1,10 @@
+# 396k PPO regression: research handoff, 2026-11-28
+
+Keep the 396k BC origin for attention gameplay and the confirmed V3 CNN as the overall reference. **First compare frozen policies under both sampling and greedy play.** Both PPO arms lost greedy score. Training-game aggregates and critic warmup games are available, but neither estimates the change in expected score of two fixed sampled policies on matched games. Do not choose an optimizer or launch a long continuation on this evidence.
+
+1. [Packet evidence: 5A, 6A, 6B, 6C](packets.md); [5B already published](../scaled_attention_bc_2026-11-27.md).
+2. [Source audit, historical comparator and recovered early-game statistics](ppo.md).
+3. [Performance anatomy, cost bounds, candidate changes and parity gates](performance.md).
+4. [Proposed diagnostic sequence and decision rules](../../.agents/drafts/2026-11-28-attention-followup.md). These are specifications for separately budgeted work, not adopted defaults.
+
+Scope: local source, frozen reports, saved aggregate counters and historical metrics; no new model execution. All 21 source files listed in `kernel-lock.json` matched their recorded SHA-256 in this review. The implementation tree has no source Git identity; identify inputs by run IDs, manifests and hashes. Intervals from one training seed quantify game variation only. Use the [project state](../../PROJECT_STATE.md) for selection and [experiment index](../../EXPERIMENT_INDEX.md) for earlier negative results.

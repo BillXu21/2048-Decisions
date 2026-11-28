@@ -24,3 +24,7 @@ Retained: afterstate comparison, episode-level splits, D4 and gameplay-based che
 
 - [Search and MLP evidence](../../../../evidence/mlp_bc_ppo.md): afterstate scoring and capacity improved play; early TTA discrepancies motivated in-process pairing.
 - [V3 BC](../../../../evidence/ntuple_v3.md): CNN e8 and hybrid e3 outranked their later checkpoints. [PPO confirmation](../../../../evidence/cnn_ppo_10m.md) made the inference dependence even more pronounced.
+
+### 2026-11-28 - Attention packet evidence
+
+Scaled full-D4 attention passed the 5A parity fixtures. Broad-data 5B BC reached selected means of 35,746 and 37,495; neither a capacity-only comparison nor a held-out architecture win. [5B evidence](../../../../evidence/scaled_attention_bc_2026-11-27.md).

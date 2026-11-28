@@ -24,3 +24,7 @@ Rejected for deployment: the tested hybrid configurations, not the class of tupl
 
 - [V1/V2](../../../../evidence/ntuple_v1_v2.md): preserve the counter overrun, the stopped/skipped extensions and the positive plain control result.
 - [V3 BC](../../../../evidence/ntuple_v3.md) and [PPO](../../../../evidence/cnn_ppo_10m.md): hybrid lost in deployed D4 both before and after PPO, even though it gained in PPO.
+
+### 2026-11-28 - Attention packet evidence
+
+The 6C parameter-matched exact-pair retrofit cost about 14% BC throughput, changed 218/232 rows but zero of 4,096 probed greedy choices in the lookup-only ablation. Paired endpoint difference remained unresolved. [6C evidence](../../../../evidence/attention-review/packets.md).
