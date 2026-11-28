@@ -4,6 +4,8 @@
 
 **Measured follow-up — [B2/B3 reference trace and stop](training-efficiency-b2-b3.md):** The 396k reference trace completed; the first rematerialization comparison stopped on a CUDA module-load memory fault. No learner speedup was established.
 
+**Measured follow-up — [isolated B2 `save_dots`](selective-remat-b2.md):** Exact in the verified 396k TF32 fixture across six fresh processes; PPO throughput rose 2.7% for 445 MiB extra allocator peak. BC improvement and transfer to other shapes are not established.
+
 **Two budgets matter.** For training-only throughput the actor optimization block is largest. For a diagnostic study of seven game blocks, evaluation cost rivals all optimizer work. Increasing rollout parallelism or accelerating GAE alone cannot substantially improve either budget.
 
 ### Wall-time accounting

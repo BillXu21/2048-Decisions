@@ -31,3 +31,7 @@ Reference unchanged. Fast FP32 scan rejected as exact equivalent; strict scan an
 ### 2026-11-28 - 396k reference profile and memory stop
 
 The TF32 reference at Adam-16 measured 317.7 transitions/s in one warm trace; differentiated actor updates accounted for about 61% of chunk wall time. The first rematerialization comparison stopped at a CUDA module-load memory fault, with verified clock restoration and no completed comparison or automatic retry. CPU host-transfer parity is not CUDA adoption evidence. [B2/B3 report](../../../../evidence/attention-review/training-efficiency-b2-b3.md).
+
+### 2026-11-28 - Isolated selective activation saving
+
+For the checked 396k TF32 Adam-16 fixture, `save_dots` passed first gradient, BC state/metrics, complete PPO next-state/trace and injected epoch-prefix KL-stop parity across six fresh processes. Median PPO throughput rose 2.7% at roughly 445 MiB extra allocator peak; BC timing ranges overlapped. Keep it opt-in for this scope, not a new default or a 1M result. [B2 evidence](../../../../evidence/attention-review/selective-remat-b2.md).
