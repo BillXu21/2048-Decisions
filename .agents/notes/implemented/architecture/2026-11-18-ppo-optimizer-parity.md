@@ -43,3 +43,7 @@ On the actual time-major 396k TF32 target path, rollout-score reuse changed 14,6
 ### 2026-11-28 - Reject exact compact bootstrap substitution
 
 At the 396k TF32 Adam-16 boundary, compact final-board scoring changed all 112 legal bootstrap logits and 26/32 consumed values; the unchanged time-major path matched. Advantages, returns and next-state bytes changed, so the gate withheld timing. [Compact bootstrap evidence](../../../../evidence/attention-review/compact-bootstrap-b3.md).
+
+### 2026-11-28 - Combined exact B1/B2 workload
+
+Selective activation saving plus 128-lane frozen greedy evaluation matched the full Adam-16 update/trace and historical game rows in six fresh processes. One warm PPO chunk + BC minibatch + frozen game block took 266.95 vs 134.23 seconds; evaluation drove the gain, not learner throughput. Retain scoped opt-ins and original defaults. [Combined benchmark](../../../../evidence/attention-review/combined-efficiency-b1-b2.md).

@@ -31,6 +31,7 @@ Ordering follows research dependencies, not filesystem timestamps. All listed di
 | Active isolated B2 | `save_dots` passed exact gradient/state/trace and KL-stop parity; +2.7% PPO throughput, +445 MiB allocator peak | [Selective rematerialization](evidence/attention-review/selective-remat-b2.md) |
 | Active B3 | Actual rollout-score reuse changed raw critic inputs, targets and PPO state; rejected as exact replacement before timing | [Target reuse gate](evidence/attention-review/target-reuse-b3.md) |
 | Active B3 bootstrap | Compact 32-board bootstrap changed targets and PPO state; rejected as exact replacement before timing | [Compact bootstrap gate](evidence/attention-review/compact-bootstrap-b3.md) |
+| Combined B1/B2 | Exact update/trace and frozen rows; 266.95 → 134.23 s warm workload, mostly evaluation | [Combined fixture](evidence/attention-review/combined-efficiency-b1-b2.md) |
 
 ## Evidence labels
 
