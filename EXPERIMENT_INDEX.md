@@ -33,6 +33,7 @@ Ordering follows research dependencies, not filesystem timestamps. All listed di
 | Active B3 bootstrap | Compact 32-board bootstrap changed targets and PPO state; rejected as exact replacement before timing | [Compact bootstrap gate](evidence/attention-review/compact-bootstrap-b3.md) |
 | Combined B1/B2 | Exact update/trace and frozen rows; 266.95 → 134.23 s warm workload, mostly evaluation | [Combined fixture](evidence/attention-review/combined-efficiency-b1-b2.md) |
 | Active B4 | Scalar finite checks exact on CUDA; no reproducible PPO speedup | [Host-check benchmark](evidence/attention-review/host-checks-b4.md) |
+| Packet 9A | T=0.25 retained 87.1% of frozen greedy score; cooled PPO still lost 6,848 greedy points at chunk 16 and showed no resolved gain over historical Adam | [Temperature-aware PPO](evidence/attention-review/temperature-ppo-9a.md) |
 
 ## Evidence labels
 

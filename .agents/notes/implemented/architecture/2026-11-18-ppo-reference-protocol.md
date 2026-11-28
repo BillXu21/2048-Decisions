@@ -37,3 +37,7 @@ On 128 matched development seeds, the Adam endpoint lost 7,558 greedy points; it
 ### 2026-11-28 - D2 frozen advantage audit
 
 The origin and Adam-16 PPO handoff passed the checked arithmetic and live bootstrap cases. The warm critic was poorly calibrated for remaining score, but action-conditioned GAE beat chance for 128-move continuation ranks even on separate spawn replicates. Whole-game alignment and benefit from Adam's changed action probabilities were not resolved. Do not select a D3 training fork yet. [D2 evidence](../../../../evidence/attention-review/advantage-audit-d2.md).
+
+### 2026-11-28 - Cooler behavior did not prevent greedy regression
+
+Packet 9A chose T=0.25 on the frozen 396k actor (87.1% of greedy mean; 6.39% non-greedy moves). After 16 Adam chunks with a matched critic refit, greedy lost 6,848 points against the common frozen origin, with no resolved gain over historical T=1 Adam in any matched evaluation mode. Stop at the regression gate; keep the frozen attention origin and historical CNN reference, with no temperature-aware default or extension. [Packet 9A evidence](../../../../evidence/attention-review/temperature-ppo-9a.md).
