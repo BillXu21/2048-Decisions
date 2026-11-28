@@ -12,6 +12,8 @@
 
 **Measured follow-up — [combined B1/B2 fixture](combined-efficiency-b1-b2.md):** The accepted opt-ins together preserved all update and gameplay proofs and made the fixed BC/PPO/greedy workload 1.99× faster, dominated by evaluation.
 
+**Measured follow-up — [B4 scalar finite checks](host-checks-b4.md):** Exact fresh-process parity but overlapping PPO timing ranges (0.7% median improvement). Keep the reference check.
+
 **Two budgets matter.** For training-only throughput the actor optimization block is largest. For a diagnostic study of seven game blocks, evaluation cost rivals all optimizer work. Increasing rollout parallelism or accelerating GAE alone cannot substantially improve either budget.
 
 ### Wall-time accounting
