@@ -24,6 +24,7 @@ Ordering follows research dependencies, not filesystem timestamps. All listed di
 | Active Packet 6B | Both optimizers regressed on greedy games; 249,856 transitions/arm, no resolved optimizer difference | [PPO audit and early trajectories](evidence/attention-review/ppo.md) |
 | Active Packet 6C | Matched retrofit, 999,936 new BC decisions; moving lookup table, negligible direct effect and slower updates | [Memory evidence](evidence/attention-review/packets.md) |
 | Active Packet 7A | Frozen 396k comparison: greedy −7,558, sampled +658 unresolved, positive mode interaction; fixed-board drift | [Frozen policy diagnostic](evidence/attention-review/frozen-policy-7a.md) |
+| Active D2 | Checked PPO handoff; critic miscalibrated, short-horizon action ranking above chance, full-return ranking unresolved; no D3 fork yet | [Frozen advantage audit](evidence/attention-review/advantage-audit-d2.md) |
 
 ## Evidence labels
 

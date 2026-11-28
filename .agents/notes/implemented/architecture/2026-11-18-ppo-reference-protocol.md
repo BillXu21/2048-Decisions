@@ -33,3 +33,7 @@ Both 396k TF32 arms lost greedy score from the same strong BC origin by 249,856 
 ### 2026-11-28 - Packet 7A frozen policy diagnostic
 
 On 128 matched development seeds, the Adam endpoint lost 7,558 greedy points; its sampled change was +658 (paired 95% interval [-1,733, +2,977]). The positive mode interaction does not establish sampled improvement. Retain the BC origin and test frozen advantage alignment before a training fork. [Packet 7A evidence](../../../../evidence/attention-review/frozen-policy-7a.md).
+
+### 2026-11-28 - D2 frozen advantage audit
+
+The origin and Adam-16 PPO handoff passed the checked arithmetic and live bootstrap cases. The warm critic was poorly calibrated for remaining score, but action-conditioned GAE beat chance for 128-move continuation ranks even on separate spawn replicates. Whole-game alignment and benefit from Adam's changed action probabilities were not resolved. Do not select a D3 training fork yet. [D2 evidence](../../../../evidence/attention-review/advantage-audit-d2.md).
