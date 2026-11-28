@@ -30,6 +30,7 @@ Ordering follows research dependencies, not filesystem timestamps. All listed di
 | Active B2/B3 follow-up | 396k reference profile measured; fresh comparison stopped on CUDA memory fault; no learner replacement | [Training efficiency reference and stop](evidence/attention-review/training-efficiency-b2-b3.md) |
 | Active isolated B2 | `save_dots` passed exact gradient/state/trace and KL-stop parity; +2.7% PPO throughput, +445 MiB allocator peak | [Selective rematerialization](evidence/attention-review/selective-remat-b2.md) |
 | Active B3 | Actual rollout-score reuse changed raw critic inputs, targets and PPO state; rejected as exact replacement before timing | [Target reuse gate](evidence/attention-review/target-reuse-b3.md) |
+| Active B3 bootstrap | Compact 32-board bootstrap changed targets and PPO state; rejected as exact replacement before timing | [Compact bootstrap gate](evidence/attention-review/compact-bootstrap-b3.md) |
 
 ## Evidence labels
 

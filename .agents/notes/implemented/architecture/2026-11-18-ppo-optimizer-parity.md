@@ -39,3 +39,7 @@ For the checked 396k TF32 Adam-16 fixture, `save_dots` passed first gradient, BC
 ### 2026-11-28 - Reject exact rollout-score substitution
 
 On the actual time-major 396k TF32 target path, rollout-score reuse changed 14,662/14,681 legal logits as well as critic values, targets and complete next-state/trace. The untimed audit explicitly rejected an interchangeable replacement, and timing did not run. [B3 evidence](../../../../evidence/attention-review/target-reuse-b3.md).
+
+### 2026-11-28 - Reject exact compact bootstrap substitution
+
+At the 396k TF32 Adam-16 boundary, compact final-board scoring changed all 112 legal bootstrap logits and 26/32 consumed values; the unchanged time-major path matched. Advantages, returns and next-state bytes changed, so the gate withheld timing. [Compact bootstrap evidence](../../../../evidence/attention-review/compact-bootstrap-b3.md).

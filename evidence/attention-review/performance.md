@@ -8,6 +8,8 @@
 
 **Measured follow-up — [B3 rollout-score reuse](target-reuse-b3.md):** The production time-major target audit rejected raw-score reuse as an exact replacement. Scores, targets and next state changed; timing was not run.
 
+**Measured follow-up — [B3 compact bootstrap](compact-bootstrap-b3.md):** Scoring only the 32 live final boards changed bootstrap values, targets and next state. The time-major critic path matched. Timing was not run.
+
 **Two budgets matter.** For training-only throughput the actor optimization block is largest. For a diagnostic study of seven game blocks, evaluation cost rivals all optimizer work. Increasing rollout parallelism or accelerating GAE alone cannot substantially improve either budget.
 
 ### Wall-time accounting
