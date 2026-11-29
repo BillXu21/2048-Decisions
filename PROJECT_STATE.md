@@ -22,7 +22,7 @@ Possible next experiments, **not implemented here or committed plans**: compare 
 ## Current research handoff (2026-11-29)
 
 - [Rollout-based policy improvement roadmap](evidence/rollout-review/README.md): test one forced-action intervention under the frozen 396k greedy actor before training a student. PPO is a historical baseline, not the active research direction.
-- [Packet F first attempt](evidence/rollout-review/packet-f-attempt.md): exact evaluator and forced-greedy replays; 2.38× more useful moves/s with 128-lane refill than fixed slots on the checked queue. The parity-stage reserve stopped GPU recovery before the scientific pilot. No correction yield or comparison of root-selection/allocation methods. Revise Packet F before Packet O; no further run authorized by this note.
+- [Packet F](evidence/rollout-review/packet-f-attempt.md) established exact evaluator and forced-greedy replays and the scoped refill timing. [Packet F.1](evidence/rollout-review/packet-f1.md) finished GPU recovery and the 64-root pilot: one supported label in 56 on-policy roots (0/24 uniform), 1.10 labels per charged GPU-hour, and no resolved root-selection or allocation win. Do not launch broad Packet O; only a bounded, separately authorized follow-up on a specified trigger is worth considering.
 
 ## PPO and performance handoff (2026-11-28; historical)
 

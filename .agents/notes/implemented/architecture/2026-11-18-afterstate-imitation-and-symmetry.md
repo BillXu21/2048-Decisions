@@ -36,3 +36,7 @@ On the 128 paired development seeds, the 128-lane evaluator reproduced every sco
 ### 2026-11-29 - Packet F terminal continuation parity and queue timing
 
 The frozen 396k TF32 full-D4 evaluator, forced-greedy no-op and carried-key tail replay matched the checked development outcomes. At 128 lanes, the warm block-refill fixture reproduced every fixed-slot result and delivered 2.38× the useful moves/s, with essentially unchanged dispatched moves/s. Recovery hit the parity-stage reserve before its final equality check; the fresh-root pilot never began. Keep the existing evaluator and validate the collector before an operator trial. [Packet F evidence](../../../../evidence/rollout-review/packet-f-attempt.md).
+
+### 2026-11-29 - Packet F.1 terminal recovery and pilot
+
+The 396k TF32 full-D4 collector passed the GPU restart and RNG fixtures and completed 64 roots. Independent confirmation supported one correction across 56 on-policy roots (none on 24 uniform roots); selective allocation produced no extra labels on eight audited roots. Retain the frozen policy and exact collector; do not start a broad operator trial from these data. [Packet F.1 evidence](../../../../evidence/rollout-review/packet-f1.md).
