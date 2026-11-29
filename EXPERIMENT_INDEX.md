@@ -34,6 +34,7 @@ Ordering follows research dependencies, not filesystem timestamps. All listed di
 | Combined B1/B2 | Exact update/trace and frozen rows; 266.95 → 134.23 s warm workload, mostly evaluation | [Combined fixture](evidence/attention-review/combined-efficiency-b1-b2.md) |
 | Active B4 | Scalar finite checks exact on CUDA; no reproducible PPO speedup | [Host-check benchmark](evidence/attention-review/host-checks-b4.md) |
 | Packet 9A | T=0.25 retained 87.1% of frozen greedy score; cooled PPO still lost 6,848 greedy points at chunk 16 and showed no resolved gain over historical Adam | [Temperature-aware PPO](evidence/attention-review/temperature-ppo-9a.md) |
+| Packet F, first attempt | Exact checked development replays; refill 2.38× faster on the warm terminal fixture; recovery hit the parity-stage reserve before the root pilot | [Terminal rollout feasibility](evidence/rollout-review/packet-f-attempt.md) |
 
 ## Evidence labels
 

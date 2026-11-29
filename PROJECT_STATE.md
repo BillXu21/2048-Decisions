@@ -19,7 +19,12 @@ Headline arithmetic and selected checkpoint bytes were independently checked fro
 
 Possible next experiments, **not implemented here or committed plans**: compare stable one-step and longer backups over several seeds with matched starting weights and compute; evaluate Double Q-style selection/evaluation separation and verify calibration against complete own-policy returns; test joint imitation plus value/terminal calibration and compare to scratch; measure PPO gameplay benefit of epoch reuse at fixed minibatch size; audit exact compiled optimizer parity over many chunks; compare architectures under matched data and compute. Longer or full-episode PPO rollouts remain untested as a learning intervention.
 
-## Current research handoff (2026-11-28)
+## Current research handoff (2026-11-29)
+
+- [Rollout-based policy improvement roadmap](evidence/rollout-review/README.md): test one forced-action intervention under the frozen 396k greedy actor before training a student. PPO is a historical baseline, not the active research direction.
+- [Packet F first attempt](evidence/rollout-review/packet-f-attempt.md): exact evaluator and forced-greedy replays; 2.38× more useful moves/s with 128-lane refill than fixed slots on the checked queue. The parity-stage reserve stopped GPU recovery before the scientific pilot. No correction yield or comparison of root-selection/allocation methods. Revise Packet F before Packet O; no further run authorized by this note.
+
+## PPO and performance handoff (2026-11-28; historical)
 
 Start with the [PPO regression and compute review](evidence/attention-review/README.md). 5A–6C supersede the November 20 next-step list below. Neither scaled attention actor has demonstrated a PPO gain; the confirmed CNN above remains the benchmark.
 

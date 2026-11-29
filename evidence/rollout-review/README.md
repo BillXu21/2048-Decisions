@@ -11,4 +11,6 @@
 
 **First request to an implementer:** packet F only. Freeze the 396k 5B origin, reproduce its evaluator, time complete forced-first-action greedy continuations, then measure split-stream reproducibility and label yield in a bounded stratified pilot. Reuse the guarded launcher. Benchmark useful completed moves, not padded moves. Do not open final evaluation seeds.
 
+**First execution:** [Packet F stopped at the parity-stage reserve](packet-f-attempt.md). Exact development replays and six queue timing legs completed; refill was 2.38× faster on the checked fixture. Recovery and the fresh-root pilot did not complete. Revise Packet F before considering Packet O.
+
 **Decision boundary.** This is an exploratory evidence review at repository baseline `3074f18`, not adoption of API, a change to PPO defaults, or authorization to run. The [current state](../../PROJECT_STATE.md), [implemented owners](../../DECISIONS.md), [temperature result](../attention-review/temperature-ppo-9a.md), and earlier failed value/search interventions remain in force. Historical means refer to different seed sets unless explicitly paired. No independent retraining or gameplay replay in this review. The new arithmetic uses recorded timings and a small saved D2 table; other yields, budgets and gates below are design assumptions.

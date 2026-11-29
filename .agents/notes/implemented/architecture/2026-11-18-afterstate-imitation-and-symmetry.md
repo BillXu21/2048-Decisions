@@ -32,3 +32,7 @@ Scaled full-D4 attention passed the 5A parity fixtures. Broad-data 5B BC reached
 ### 2026-11-28 - B1 exact 396k greedy evaluation shape
 
 On the 128 paired development seeds, the 128-lane evaluator reproduced every score, length and max tile at the frozen BC and Adam-61 checkpoints and ran 2.09? faster on both. This is an opt-in for the tested greedy TF32 workload, not parity for other actors, modes, shapes or runtimes. [B1 evidence](../../../../evidence/attention-review/eval-shape-b1.md).
+
+### 2026-11-29 - Packet F terminal continuation parity and queue timing
+
+The frozen 396k TF32 full-D4 evaluator, forced-greedy no-op and carried-key tail replay matched the checked development outcomes. At 128 lanes, the warm block-refill fixture reproduced every fixed-slot result and delivered 2.38× the useful moves/s, with essentially unchanged dispatched moves/s. Recovery hit the parity-stage reserve before its final equality check; the fresh-root pilot never began. Keep the existing evaluator and validate the collector before an operator trial. [Packet F evidence](../../../../evidence/rollout-review/packet-f-attempt.md).
