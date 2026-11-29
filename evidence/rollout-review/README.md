@@ -1,0 +1,14 @@
+# Can rollouts improve the frozen greedy actor?
+
+**Research handoff, 2026-11-29.** Start with a one-move intervention, not a new learner. At a saved board, compare a forced challenger with the incumbent, then let the *same deployed greedy actor* finish both games. Ask whether a rule chosen on discovery streams increases expected points on fresh streams, **including zero contribution from decisions it leaves alone**. Only then train a student. The operator can fail even when the largest observed action return looks impressive.
+
+1. [Evidence, primary literature and competing algorithms](literature.md)
+2. [Which roots, how many rollouts, and what constitutes evidence](allocation.md)
+3. [JAX execution and laptop cost model](compute.md)
+4. [Distillation, afterstate values and truncation](learning.md)
+5. [Known-model stochastic search](search.md)
+6. [Ordered implementation packets, controls, budgets and stop rules](packets.md)
+
+**First request to an implementer:** packet F only. Freeze the 396k 5B origin, reproduce its evaluator, time complete forced-first-action greedy continuations, then measure split-stream reproducibility and label yield in a bounded stratified pilot. Reuse the guarded launcher. Benchmark useful completed moves, not padded moves. Do not open final evaluation seeds.
+
+**Decision boundary.** This is an exploratory evidence review at repository baseline `3074f18`, not adoption of API, a change to PPO defaults, or authorization to run. The [current state](../../PROJECT_STATE.md), [implemented owners](../../DECISIONS.md), [temperature result](../attention-review/temperature-ppo-9a.md), and earlier failed value/search interventions remain in force. Historical means refer to different seed sets unless explicitly paired. No independent retraining or gameplay replay in this review. The new arithmetic uses recorded timings and a small saved D2 table; other yields, budgets and gates below are design assumptions.
