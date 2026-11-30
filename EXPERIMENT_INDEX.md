@@ -38,6 +38,7 @@ Ordering follows research dependencies, not filesystem timestamps. All listed di
 | Packet F.1 | Exact GPU recovery and 64 roots; 1/56 on-policy corrections independently supported; no broad operator trial justified | [Terminal rollout pilot](evidence/rollout-review/packet-f1.md) |
 | Packet V.1 | Offline afterstate MC fit; 128-move ridge leaf improved over raw prefix on paired holdout, but full-rollout noninferiority and attention gain unresolved | [MC value feasibility](evidence/rollout-review/packet-v1.md) |
 | Packet V.2 | Fresh 48-root matched-wall-time test; 128 + ridge led the point estimates but did not establish a positive gain per GPU-hour | [Matched-time value-assisted rollouts](evidence/rollout-review/packet-v2.md) |
+| Packet V.3 | Separate expert MC fit; value-greedy play regressed heavily and own-policy initialization transfer did not improve meaningfully | [Expert MC values](evidence/rollout-review/packet-v3.md) |
 
 ## Evidence labels
 
