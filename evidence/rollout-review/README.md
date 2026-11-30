@@ -13,4 +13,6 @@
 
 **Execution:** [The first Packet F attempt](packet-f-attempt.md) established exact development replays and a 2.38× queue-refill speedup on its fixture. [Packet F.1](packet-f1.md) completed GPU recovery and all 64 scientific roots; only one of 56 on-policy roots passed independent confirmation. Do not launch broad Packet O on this evidence.
 
+**Value alternative:** [Packet V.1](packet-v1.md) recovered own-policy MC labels from saved paths. A 128-move ridge leaf beat the raw prefix on the archived paired panel, but the result did not establish noninferiority to full rollouts or an advantage from attention. Keep it as a replication candidate only; do not add search.
+
 **Decision boundary.** This is an exploratory evidence review at repository baseline `3074f18`, not adoption of API, a change to PPO defaults, or authorization to run. The [current state](../../PROJECT_STATE.md), [implemented owners](../../DECISIONS.md), [temperature result](../attention-review/temperature-ppo-9a.md), and earlier failed value/search interventions remain in force. Historical means refer to different seed sets unless explicitly paired. No independent retraining or gameplay replay in this review. The new arithmetic uses recorded timings and a small saved D2 table; other yields, budgets and gates below are design assumptions.

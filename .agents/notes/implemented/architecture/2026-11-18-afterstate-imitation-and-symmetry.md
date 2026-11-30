@@ -40,3 +40,7 @@ The frozen 396k TF32 full-D4 evaluator, forced-greedy no-op and carried-key tail
 ### 2026-11-29 - Packet F.1 terminal recovery and pilot
 
 The 396k TF32 full-D4 collector passed the GPU restart and RNG fixtures and completed 64 roots. Independent confirmation supported one correction across 56 on-policy roots (none on 24 uniform roots); selective allocation produced no extra labels on eight audited roots. Retain the frozen policy and exact collector; do not start a broad operator trial from these data. [Packet F.1 evidence](../../../../evidence/rollout-review/packet-f1.md).
+
+### 2026-11-29 - Packet V.1 offline MC value feasibility
+
+Board-only value readouts fit saved 396k greedy returns without actor changes. A 128-move ridge leaf improved decisions over the raw prefix on the archived paired panel, but no leaf demonstrated noninferiority to full rollouts or a benefit from attention. Keep the actor and terminal anchors unchanged; do not deploy a learned leaf or search on these results. [Packet V.1 evidence](../../../../evidence/rollout-review/packet-v1.md).
