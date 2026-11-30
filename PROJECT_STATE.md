@@ -26,6 +26,7 @@ Possible next experiments, **not implemented here or committed plans**: compare 
 - [Packet V.1](evidence/rollout-review/packet-v1.md) fit separate offline MC values. At 128 moves a cheap ridge leaf improved decisions over the raw prefix; attention did not beat ridge, and no model established noninferiority to complete terminal rollouts. No deployed value, expectimax, or TD follow-up.
 - [Packet V.2](evidence/rollout-review/packet-v2.md) matched decision time on 48 fresh roots. The 128-move ridge estimate led the point estimates (+1,122 points/query vs greedy), but the interval included harm and the positive GPU-hour economics were not established. Do not scale value-assisted collection.
 - [Packet V.3](evidence/rollout-review/packet-v3.md) fit separate Yeth-policy values on 752 disjoint expert games. The best value-greedy arm reached 4,258 vs unchanged BC's 31,776 on paired development seeds; expert value pretraining did not improve own-policy value fitting meaningfully. Keep BC initialization and separate continuation targets.
+- [Packet V.4](evidence/rollout-review/packet-v4.md) collected 512 fresh games. Root-balanced gap supervision did not improve matched return-only decisions on 48 new audit roots; 256 versus 48 fit games at fixed row count did not improve action-gap error. No method established positive gain over unchanged greedy.
 
 ## PPO and performance handoff (2026-11-28; historical)
 

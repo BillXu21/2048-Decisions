@@ -52,3 +52,7 @@ The 128-move ridge leaf led the matched-time point estimates on 48 fresh roots, 
 ### 2026-11-30 - Packet V.3 expert MC values
 
 Fitting a separate expert value improved expert-return error without preserving BC gameplay when used for greedy decisions. Expert value-trained trunk initialization did not establish a benefit over BC initialization for separate own-policy values. Preserve the BC policy and its representation. [Packet V.3 evidence](../../../../evidence/rollout-review/packet-v3.md).
+
+### 2026-11-30 - Packet V.4 action-aware own-policy MC
+
+After 512 fresh games, adding root-balanced action-gap loss did not improve gap error or establish a decision benefit over matched return-only training. No value-based rule cleared the fresh terminal audit gate against unchanged greedy. Preserve the BC policy and keep ridge as the cheap value comparator. [Packet V.4 evidence](../../../../evidence/rollout-review/packet-v4.md).
