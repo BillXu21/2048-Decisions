@@ -24,6 +24,7 @@ Possible next experiments, **not implemented here or committed plans**: compare 
 - [Rollout-based policy improvement roadmap](evidence/rollout-review/README.md): test one forced-action intervention under the frozen 396k greedy actor before training a student. PPO is a historical baseline, not the active research direction.
 - [Packet F](evidence/rollout-review/packet-f-attempt.md) established exact evaluator and forced-greedy replays and the scoped refill timing. [Packet F.1](evidence/rollout-review/packet-f1.md) finished GPU recovery and the 64-root pilot: one supported label in 56 on-policy roots (0/24 uniform), 1.10 labels per charged GPU-hour, and no resolved root-selection or allocation win. Do not launch broad Packet O; only a bounded, separately authorized follow-up on a specified trigger is worth considering.
 - [Packet V.1](evidence/rollout-review/packet-v1.md) fit separate offline MC values. At 128 moves a cheap ridge leaf improved decisions over the raw prefix; attention did not beat ridge, and no model established noninferiority to complete terminal rollouts. No deployed value, expectimax, or TD follow-up.
+- [Packet V.2](evidence/rollout-review/packet-v2.md) matched decision time on 48 fresh roots. The 128-move ridge estimate led the point estimates (+1,122 points/query vs greedy), but the interval included harm and the positive GPU-hour economics were not established. Do not scale value-assisted collection.
 
 ## PPO and performance handoff (2026-11-28; historical)
 

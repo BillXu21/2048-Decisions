@@ -44,3 +44,7 @@ The 396k TF32 full-D4 collector passed the GPU restart and RNG fixtures and comp
 ### 2026-11-29 - Packet V.1 offline MC value feasibility
 
 Board-only value readouts fit saved 396k greedy returns without actor changes. A 128-move ridge leaf improved decisions over the raw prefix on the archived paired panel, but no leaf demonstrated noninferiority to full rollouts or a benefit from attention. Keep the actor and terminal anchors unchanged; do not deploy a learned leaf or search on these results. [Packet V.1 evidence](../../../../evidence/rollout-review/packet-v1.md).
+
+### 2026-11-30 - Packet V.2 matched-time value-assisted rollouts
+
+The 128-move ridge leaf led the matched-time point estimates on 48 fresh roots, but its gain over frozen greedy and its gain per charged hour did not exclude harm. Do not scale rollout collection on this result. [Packet V.2 evidence](../../../../evidence/rollout-review/packet-v2.md).

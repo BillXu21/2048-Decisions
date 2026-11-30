@@ -37,6 +37,7 @@ Ordering follows research dependencies, not filesystem timestamps. All listed di
 | Packet F, first attempt | Exact checked development replays; refill 2.38× faster on the warm terminal fixture; recovery hit the parity-stage reserve before the root pilot | [Terminal rollout feasibility](evidence/rollout-review/packet-f-attempt.md) |
 | Packet F.1 | Exact GPU recovery and 64 roots; 1/56 on-policy corrections independently supported; no broad operator trial justified | [Terminal rollout pilot](evidence/rollout-review/packet-f1.md) |
 | Packet V.1 | Offline afterstate MC fit; 128-move ridge leaf improved over raw prefix on paired holdout, but full-rollout noninferiority and attention gain unresolved | [MC value feasibility](evidence/rollout-review/packet-v1.md) |
+| Packet V.2 | Fresh 48-root matched-wall-time test; 128 + ridge led the point estimates but did not establish a positive gain per GPU-hour | [Matched-time value-assisted rollouts](evidence/rollout-review/packet-v2.md) |
 
 ## Evidence labels
 
