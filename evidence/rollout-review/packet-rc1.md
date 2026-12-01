@@ -1,6 +1,6 @@
 # Packet RC.1 — Expert starts staged; GPU pilot did not start
 
-**Status:** Partial. CPU staging and focused validation passed. Windows canceled the elevation request before the clock owner started. No clocks changed, no GPU time was charged, and no BC continuation benchmark, band selection, GPU recovery proof, or training ran. This is an operational outcome, not evidence for or against a reverse curriculum.
+**Status of the first attempt:** CPU staging and focused validation passed. Windows canceled the elevation request before the clock owner started, so this attempt used no GPU. The separately authorized retry subsequently completed Parts A–C; see the [pilot results](packet-rc1-pilot.md).
 
 ## Verified CPU preparation
 
@@ -19,6 +19,6 @@ Twenty focused tests passed. A reduced real CPU smoke test used the frozen actor
 
 ## Operational stop
 
-Launch `overnight-20261201-200043` registered a single four-hour reservation, then returned `Win32Exception` reporting that the operation was canceled. The run contains only `request.json`, `no-owner.json`, and `stop.request`; the read-only status check reports shutdown confirmed with no clock owner, worker, watchdog, or checkpoint boundary. No automatic retry was attempted. The one-shot launcher intentionally rejects another fresh attempt without a separately reviewed change. Parts A's GPU work and B–D remain unexecuted. Historical final seeds and checkpoints were untouched.
+Launch `overnight-20261201-200043` registered a single four-hour reservation, then returned `Win32Exception` reporting that the operation was canceled. The run contains only `request.json`, `no-owner.json`, and `stop.request`; the read-only status check reports shutdown confirmed with no clock owner, worker, watchdog, or checkpoint boundary. No automatic retry was attempted. The separately authorized retry admitted only this verified pre-start cancellation. Historical final seeds and checkpoints were untouched.
 
 Local bank manifest: `jax_experiments/attention_pair_active/runs/rc1-yeth/manifest.json`, SHA-256 `cf5b81e7275b98906403d82bd289bdf6c1ddd547dd256b026bebe826d1662bc6`. The boards and per-position provenance remain local. See the [proposed Decision Note](../../.agents/notes/proposed/architecture/2026-12-01-reverse-curriculum-complete-episode-ppo.md) for the comparison and progression gates.

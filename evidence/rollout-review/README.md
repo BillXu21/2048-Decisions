@@ -25,4 +25,6 @@
 
 **Alternative rewards in PPO:** [Packet RWD.3](packet-rwd3.md) ran four matched 61-chunk Adam arms from frozen BC. Multi-tile led trained greedy means, but no alternative established an endpoint gain over raw PPO or frozen BC. No arm was scaled and no default changed.
 
+**Complete episodes and expert starts:** [Packet RC.1](packet-rc1-pilot.md) used actual frozen-BC survival to select the 256–512 expert-distance band. Shorter sampled episodes improved collection throughput, but held-out greedy gains and ordinary-game transfer were unresolved. No earlier-band progression ran.
+
 **Decision boundary.** This is an exploratory evidence review at repository baseline `3074f18`, not adoption of API, a change to PPO defaults, or authorization to run. The [current state](../../PROJECT_STATE.md), [implemented owners](../../DECISIONS.md), [temperature result](../attention-review/temperature-ppo-9a.md), and earlier failed value/search interventions remain in force. Historical means refer to different seed sets unless explicitly paired. No independent retraining or gameplay replay in this review. The new arithmetic uses recorded timings and a small saved D2 table; other yields, budgets and gates below are design assumptions.

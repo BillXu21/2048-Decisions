@@ -29,6 +29,7 @@ Possible next experiments, **not implemented here or committed plans**: compare 
 - [Packet V.4](evidence/rollout-review/packet-v4.md) collected 512 fresh games. Root-balanced gap supervision did not improve matched return-only decisions on 48 new audit roots; 256 versus 48 fit games at fixed row count did not improve action-gap error. No method established positive gain over unchanged greedy.
 - [Packet RWD.1](evidence/rollout-review/packet-rwd1.md) audited alternate terminal targets on CPU. Retain raw score; log score is a comparison control and a bounded multi-tile probability head is exploratory. [Proposed Decision Note](.agents/notes/proposed/architecture/2026-11-30-alternative-terminal-rewards.md); RWD.2 has not run.
 - [Packet RWD.3](evidence/rollout-review/packet-rwd3.md) ran four matched PPO arms to 249,856 transitions each. No alternative established an endpoint gain against either matched raw PPO or frozen BC. Retain raw score and frozen BC; no scaling, tuning, or RWD.2.
+- [Packet RC.1](evidence/rollout-review/packet-rc1-pilot.md) completed ordinary- and expert-start PPO with complete returns. Expert starts collected 4.3× as many games at similar transition counts; held-out greedy gain remained unresolved. No earlier-band progression or scaling.
 
 ## PPO and performance handoff (2026-11-28; historical)
 

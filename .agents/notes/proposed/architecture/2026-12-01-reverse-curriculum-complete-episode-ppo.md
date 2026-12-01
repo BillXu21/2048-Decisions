@@ -31,4 +31,8 @@ Short-rollout PPO from the frozen 396k actor did not establish better ordinary g
 
 ## RC.1 staging evidence
 
-The [staging report](../../../../evidence/rollout-review/packet-rc1.md) records 480 verified game-disjoint starts and a passing reduced CPU fixture. Windows canceled elevation before execution; no band was selected and no learning result exists. The note remains proposed.
+The [staging report](../../../../evidence/rollout-review/packet-rc1.md) records 480 verified game-disjoint starts, a passing reduced CPU fixture, and the initial elevation cancellation before GPU execution.
+
+## RC.1 pilot evidence
+
+The authorized retry [completed Parts A–C](../../../../evidence/rollout-review/packet-rc1-pilot.md). The 256–512 expert-distance band passed on actual sampled survival and produced 1,107 training episodes versus 255 from ordinary starts at similar transitions. Held-out greedy gains were unresolved and ordinary greedy transfer was not established. Part D did not pass the gate. No change to the reference or default policy is proposed from this result.
