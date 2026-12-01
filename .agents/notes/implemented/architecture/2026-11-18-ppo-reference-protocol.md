@@ -41,3 +41,7 @@ The origin and Adam-16 PPO handoff passed the checked arithmetic and live bootst
 ### 2026-11-28 - Cooler behavior did not prevent greedy regression
 
 Packet 9A chose T=0.25 on the frozen 396k actor (87.1% of greedy mean; 6.39% non-greedy moves). After 16 Adam chunks with a matched critic refit, greedy lost 6,848 points against the common frozen origin, with no resolved gain over historical T=1 Adam in any matched evaluation mode. Stop at the regression gate; keep the frozen attention origin and historical CNN reference, with no temperature-aware default or extension. [Packet 9A evidence](../../../../evidence/attention-review/temperature-ppo-9a.md).
+
+### 2026-12-01 - Packet RWD.3 alternative PPO rewards
+
+Four matched 396k BC-initialized Adam arms finished 249,856 transitions each. Log score, maximum exponent and signed multi-tile milestones did not establish an endpoint gain over raw PPO or frozen BC. Retain the historical raw-score PPO reference and keep frozen BC for attention gameplay. [RWD.3 evidence](../../../../evidence/rollout-review/packet-rwd3.md).
