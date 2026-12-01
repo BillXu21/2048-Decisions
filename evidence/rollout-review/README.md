@@ -21,4 +21,6 @@
 
 **Action-aware own-policy values:** [Packet V.4](packet-v4.md) collected 512 new games and tested a matched gap loss on 48 fresh terminal-scored roots. The loss did not improve action-gap error or measured gain over the return-only control. At equal source-row count, 256 versus 48 games did not establish a decision benefit. No value policy advanced to gameplay.
 
+**Alternative outcomes:** [Packet RWD.1](packet-rwd1.md) reused sealed runs on CPU. Only F.1 retained counterfactual terminal boards. Neither log score nor any tile utility established better decisions than raw score. Log score is a supervised control and a bounded multi-tile head is exploratory only; no RWD.2 ran.
+
 **Decision boundary.** This is an exploratory evidence review at repository baseline `3074f18`, not adoption of API, a change to PPO defaults, or authorization to run. The [current state](../../PROJECT_STATE.md), [implemented owners](../../DECISIONS.md), [temperature result](../attention-review/temperature-ppo-9a.md), and earlier failed value/search interventions remain in force. Historical means refer to different seed sets unless explicitly paired. No independent retraining or gameplay replay in this review. The new arithmetic uses recorded timings and a small saved D2 table; other yields, budgets and gates below are design assumptions.

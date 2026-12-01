@@ -40,6 +40,7 @@ Ordering follows research dependencies, not filesystem timestamps. All listed di
 | Packet V.2 | Fresh 48-root matched-wall-time test; 128 + ridge led the point estimates but did not establish a positive gain per GPU-hour | [Matched-time value-assisted rollouts](evidence/rollout-review/packet-v2.md) |
 | Packet V.3 | Separate expert MC fit; value-greedy play regressed heavily and own-policy initialization transfer did not improve meaningfully | [Expert MC values](evidence/rollout-review/packet-v3.md) |
 | Packet V.4 | 512 fresh own-policy games and independent 48-root audit; neither explicit gap supervision nor wider equal-row sampling established a decision benefit | [Action-aware MC values](evidence/rollout-review/packet-v4.md) |
+| Packet RWD.1 | CPU audit of saved terminal utilities; next-tile success saturated and no replacement for raw score earned promotion | [Alternative terminal targets](evidence/rollout-review/packet-rwd1.md) |
 
 ## Evidence labels
 

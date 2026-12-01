@@ -19,7 +19,7 @@ Headline arithmetic and selected checkpoint bytes were independently checked fro
 
 Possible next experiments, **not implemented here or committed plans**: compare stable one-step and longer backups over several seeds with matched starting weights and compute; evaluate Double Q-style selection/evaluation separation and verify calibration against complete own-policy returns; test joint imitation plus value/terminal calibration and compare to scratch; measure PPO gameplay benefit of epoch reuse at fixed minibatch size; audit exact compiled optimizer parity over many chunks; compare architectures under matched data and compute. Longer or full-episode PPO rollouts remain untested as a learning intervention.
 
-## Current research handoff (2026-11-29)
+## Current research handoff (2026-11-30)
 
 - [Rollout-based policy improvement roadmap](evidence/rollout-review/README.md): test one forced-action intervention under the frozen 396k greedy actor before training a student. PPO is a historical baseline, not the active research direction.
 - [Packet F](evidence/rollout-review/packet-f-attempt.md) established exact evaluator and forced-greedy replays and the scoped refill timing. [Packet F.1](evidence/rollout-review/packet-f1.md) finished GPU recovery and the 64-root pilot: one supported label in 56 on-policy roots (0/24 uniform), 1.10 labels per charged GPU-hour, and no resolved root-selection or allocation win. Do not launch broad Packet O; only a bounded, separately authorized follow-up on a specified trigger is worth considering.
@@ -27,6 +27,7 @@ Possible next experiments, **not implemented here or committed plans**: compare 
 - [Packet V.2](evidence/rollout-review/packet-v2.md) matched decision time on 48 fresh roots. The 128-move ridge estimate led the point estimates (+1,122 points/query vs greedy), but the interval included harm and the positive GPU-hour economics were not established. Do not scale value-assisted collection.
 - [Packet V.3](evidence/rollout-review/packet-v3.md) fit separate Yeth-policy values on 752 disjoint expert games. The best value-greedy arm reached 4,258 vs unchanged BC's 31,776 on paired development seeds; expert value pretraining did not improve own-policy value fitting meaningfully. Keep BC initialization and separate continuation targets.
 - [Packet V.4](evidence/rollout-review/packet-v4.md) collected 512 fresh games. Root-balanced gap supervision did not improve matched return-only decisions on 48 new audit roots; 256 versus 48 fit games at fixed row count did not improve action-gap error. No method established positive gain over unchanged greedy.
+- [Packet RWD.1](evidence/rollout-review/packet-rwd1.md) audited alternate terminal targets on CPU. Retain raw score; log score is a comparison control and a bounded multi-tile probability head is exploratory. [Proposed Decision Note](.agents/notes/proposed/architecture/2026-11-30-alternative-terminal-rewards.md); RWD.2 has not run.
 
 ## PPO and performance handoff (2026-11-28; historical)
 

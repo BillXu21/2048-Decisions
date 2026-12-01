@@ -1,0 +1,35 @@
+# Decision Note: Evaluate alternative terminal objectives before changing the reward
+
+Status: proposed
+
+## Problem
+
+Complete greedy continuations have noisy action gaps, and improving scalar return error has not reliably improved decisions. Linear rescaling changes neither action order nor standardized signal. Concave score utility and ordinal tile outcomes instead change what the estimates optimize; better decision signal is a hypothesis, not a consequence of lower variance.
+
+## Proposal
+
+- Keep raw cumulative merge score as the benchmark. Compare natural `log(1 + final cumulative score)`, including the score already earned at the root, not the log of remaining return or a sum of logged merge rewards. A future log-score value may need the accumulated score as an input.
+- Compare terminal maximum exponent `M`, the probability of reaching the root's next exponent (`M >= root max + 1`, fixed across its actions), and the maximum-tile distribution represented by the cumulative thresholds `P(M >= j)`. Compare terminal counts `P(C_j >= m)` for `m = 1, 2, 3`, where `C_j` counts tiles at or above exponent `j`. Include per-board `log2` top-three and top-five tile mass controls. RWD.1 fixes `j = 9…15` and uses equal threshold weights in the distribution-based scalar comparisons; report the probabilities separately. Maximum progress is irreversible, but terminal large-tile counts may fall after a merge; marginals do not determine arbitrary joint utilities.
+- **RWD.1:** Audit sealed F.1, V.2 and V.4 outcomes on CPU. Establish coverage and score clocks first. Compare equal-draw pair discrimination, ties, saturation, milestone frequencies, cross-stream ranking and one-intervention gains scored on disjoint draws in both raw points and the nominated utility. Keep source/fit/dev/audit, expert-origin and own-policy views separate; distinguish disjoint subsets of old draws from historical independent scoring roles. Include unchanged greedy, raw-score selection and the saved ridge comparator where possible.
+- **Conditional RWD.2, not authorized by this note:** If evidence warrants a separate packet, compare cheap supervised baselines and matched separate BC-initialized heads without changing the actor. Define support/overflow and fixed thresholds before fresh evaluation, use proper scores and calibration/monotonicity checks for probabilities, and check action choices in both utilities. For nonadditive terminal utilities predict the final outcome conditional on the pre-spawn afterstate; do not add the immediate raw merge reward to a probability or transformed terminal utility.
+
+## Acceptance criteria
+
+- Recommend a candidate beyond controls only for meaningful non-saturated decision signal, better reproducibility or learnability on comparable budgets, and no material loss in independently evaluated raw score or desired tile outcomes. Lock practical margins and decisions before fresh evaluation; reused panels are exploratory, not deployment confirmation.
+- Report missing outcomes rather than inferring tile layouts from scores. Preserve the frozen 396k actor, own-policy/expert target separation, historical final seeds, and the [current actor](../../implemented/architecture/2026-11-18-afterstate-imitation-and-symmetry.md), [PPO reference](../../implemented/architecture/2026-11-18-ppo-reference-protocol.md) and [TD safeguards](../../implemented/architecture/2026-11-18-bounded-afterstate-td.md) decisions. RWD.1 stops before collection, fitting, training or algorithm changes.
+
+## Risks
+
+- Concavity can prefer a safer action at the cost of rare high scores. Ordinal outcomes can saturate, tie, or have too few positives; continuous probability predictions do not solve absent labels. Board-level correlation across complete games does not prove useful within-root discrimination.
+- Small reused root panels, incomplete action coverage, and sparse milestones can leave rankings imprecise. Separate discovery and scoring keys and count unchanged actions as zero; never select a target or threshold from the audit and present it as independently confirmed.
+
+## Alternatives considered
+
+- Normalize raw points: useful for optimization, not a different statistical signal or objective.
+- Model the raw-score distribution: preserves the benchmark utility, but its mean still weights the high tail; defer as a separate control.
+- Use raw maximum tile or raw top-k mass, or only next-tile success: exponential weights restore tail leverage; a single threshold can tie or discard progress beyond it.
+- Increase rollout budgets or network capacity: prior tests motivate checking the target before scaling the estimator.
+
+## RWD.1 evidence
+
+The [completed offline audit](../../../../evidence/rollout-review/packet-rwd1.md) found no objective that earned a replacement for raw score. Retain log score as a continuous control and one bounded multi-tile probability head as an exploratory candidate for a separately authorized RWD.2. This note remains proposed; no reward or algorithm change has shipped. Promoted from the [original unverified draft](https://github.com/BillXu21/2048-Decisions/blob/6d05a30bec5d6439b0380d1fd7e9a773e6453537/.agents/drafts/2026-11-30-alternative-terminal-rewards.md).
