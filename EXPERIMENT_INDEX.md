@@ -42,6 +42,7 @@ Ordering follows research dependencies, not filesystem timestamps. All listed di
 | Packet V.4 | 512 fresh own-policy games and independent 48-root audit; neither explicit gap supervision nor wider equal-row sampling established a decision benefit | [Action-aware MC values](evidence/rollout-review/packet-v4.md) |
 | Packet RWD.1 | CPU audit of saved terminal utilities; next-tile success saturated and no replacement for raw score earned promotion | [Alternative terminal targets](evidence/rollout-review/packet-rwd1.md) |
 | Packet RWD.3 | Four matched Adam arms completed 61 chunks; alternative objectives did not establish an endpoint gain over raw PPO or frozen BC | [Alternative-reward PPO](evidence/rollout-review/packet-rwd3.md) |
+| Packet RC.1 | 480 disjoint Yeth starts verified; elevation canceled before the guarded BC and PPO pilot | [Reverse curriculum staging](evidence/rollout-review/packet-rc1.md) |
 
 ## Evidence labels
 
