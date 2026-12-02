@@ -45,3 +45,7 @@ Packet 9A chose T=0.25 on the frozen 396k actor (87.1% of greedy mean; 6.39% non
 ### 2026-12-01 - Packet RWD.3 alternative PPO rewards
 
 Four matched 396k BC-initialized Adam arms finished 249,856 transitions each. Log score, maximum exponent and signed multi-tile milestones did not establish an endpoint gain over raw PPO or frozen BC. Retain the historical raw-score PPO reference and keep frozen BC for attention gameplay. [RWD.3 evidence](../../../../evidence/rollout-review/packet-rwd3.md).
+
+### 2026-12-02 - Packet PPO.10 matched CNN and larger-attention comparison
+
+Both actors dipped slightly at 65k; by 249,856 transitions the historical-recipe CNN replay gained 4,378 greedy points while 1M attention lost 7,660 against their own origins. At 1M the archived CNN gained 9,359 greedy and 8,159 sampled points; attention lost 5,998 greedy but gained 2,593 sampled. This persisted at the historical highest precision and does not isolate architecture or critic causality. Retain the confirmed 10M CNN reference and frozen greedy attention; no further training in this packet. [PPO.10 evidence](../../../../evidence/attention-review/ppo10.md).

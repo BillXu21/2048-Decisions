@@ -32,10 +32,11 @@ Possible next experiments, **not implemented here or committed plans**: compare 
 - [Packet RC.1](evidence/rollout-review/packet-rc1-pilot.md) completed ordinary- and expert-start PPO with complete returns. Expert starts collected 4.3× as many games at similar transition counts; held-out greedy gain remained unresolved. No earlier-band progression or scaling.
 - [Packet RC.2](evidence/rollout-review/packet-rc2.md) resumed the expert arm to 510,907 transitions. The selected-band greedy gain did not replicate on 128 fresh source games and did not grow with training. Sampled play improved on the selected band, but ordinary greedy play regressed versus frozen BC. No progression or adoption.
 - [Packet RC.3](evidence/rollout-review/packet-rc3.md) found no trained checkpoint or blend that beat frozen greedy BC over the tested grid. PPO changed relative action preferences as well as entropy, without improving held-out imitation accuracy. No updates ran.
+- [Packet PPO.10](evidence/attention-review/ppo10.md) replayed the historical CNN through 500k and evaluated its archived 1M checkpoint beside a fresh 1M attention run. Both had small early greedy dips; at 1M, CNN gained 9,359 greedy points, while attention lost 5,998 greedy and gained 2,593 sampled points versus their own origins. Retain frozen greedy attention and the confirmed 10M CNN reference.
 
 ## PPO and performance handoff (2026-11-28; historical)
 
-Start with the [PPO regression and compute review](evidence/attention-review/README.md). 5A–6C supersede the November 20 next-step list below. Neither scaled attention actor has demonstrated a PPO gain; the confirmed CNN above remains the benchmark.
+Start with the [PPO regression and compute review](evidence/attention-review/README.md). 5A–6C supersede the November 20 next-step list below. Neither scaled attention actor has demonstrated a greedy PPO gain; PPO.10 later found sampled gains for 1M attention. The confirmed CNN above remains the benchmark.
 
 - [5B broad-data BC](evidence/scaled_attention_bc_2026-11-27.md): selected 396k/1M means 35,746/37,495 on BC development games. Prefer the 396k frozen checkpoint for diagnostic cost, not a claim of superior strength.
 - [5A and 6A–C results](evidence/attention-review/packets.md): TF32 was fastest; 1M TF32 gameplay incomplete. Both 396k PPO arms lost greedy score by 249,856 transitions. The exact-pair retrofit did not resolve a benefit. Keep the negative results.

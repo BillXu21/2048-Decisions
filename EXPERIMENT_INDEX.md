@@ -45,6 +45,7 @@ Ordering follows research dependencies, not filesystem timestamps. All listed di
 | Packet RC.1 | Authorized retry completed two matched complete-episode PPO arms; expert starts improved collection throughput but did not clear the held-out greedy progression gate | [Reverse curriculum pilot](evidence/rollout-review/packet-rc1-pilot.md) |
 | Packet RC.2 | Exact expert-start extension to 511k transitions; fresh-panel greedy result flat, sampled selected-band score improved, ordinary greedy regressed | [Expert-start extension](evidence/rollout-review/packet-rc2.md) |
 | Packet RC.3 | Evaluation only; no temperature or BC/PPO blend beat frozen greedy BC, and fixed-board changes were not just sharpening | [Post-training behavior](evidence/rollout-review/packet-rc3.md) |
+| Packet PPO.10 | CNN replay through 500k, archived 1M CNN, and 1M new attention transitions: small first dips in both; later CNN gains in both modes, attention gains only under sampling | [Matched PPO comparison](evidence/attention-review/ppo10.md) |
 
 ## Evidence labels
 
