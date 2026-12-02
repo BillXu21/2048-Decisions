@@ -27,4 +27,6 @@
 
 **Complete episodes and expert starts:** [Packet RC.1](packet-rc1-pilot.md) used actual frozen-BC survival to select the 256–512 expert-distance band. Shorter sampled episodes improved collection throughput, but held-out greedy gains and ordinary-game transfer were unresolved. No earlier-band progression ran.
 
+**Fixed-band extension:** [Packet RC.2](packet-rc2.md) evaluated the exact expert continuation on 128 fresh source games. The earlier greedy gain did not replicate, and further training did not improve greedy selected-band score. Sampled gains did not justify a curriculum or policy change.
+
 **Decision boundary.** This is an exploratory evidence review at repository baseline `3074f18`, not adoption of API, a change to PPO defaults, or authorization to run. The [current state](../../PROJECT_STATE.md), [implemented owners](../../DECISIONS.md), [temperature result](../attention-review/temperature-ppo-9a.md), and earlier failed value/search interventions remain in force. Historical means refer to different seed sets unless explicitly paired. No independent retraining or gameplay replay in this review. The new arithmetic uses recorded timings and a small saved D2 table; other yields, budgets and gates below are design assumptions.

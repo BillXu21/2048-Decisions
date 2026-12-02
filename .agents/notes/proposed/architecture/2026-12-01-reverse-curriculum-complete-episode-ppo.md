@@ -36,3 +36,10 @@ The [staging report](../../../../evidence/rollout-review/packet-rc1.md) records 
 ## RC.1 pilot evidence
 
 The authorized retry [completed Parts A–C](../../../../evidence/rollout-review/packet-rc1-pilot.md). The 256–512 expert-distance band passed on actual sampled survival and produced 1,107 training episodes versus 255 from ordinary starts at similar transitions. Held-out greedy gains were unresolved and ordinary greedy transfer was not established. Part D did not pass the gate. No change to the reference or default policy is proposed from this result.
+
+## RC.2 exploratory continuation
+
+- Restore the exact RC.1 expert endpoint (actor, critic, Adam state, counters and RNG); train for roughly 250,000 further complete transitions on the unchanged 256–512 band. Keep the rollout and update kernels, lifecycle safeguards, and normal batch-size rule. Without the live ordinary arm, use the sealed prior ordinary batch lengths in order as the matched-exposure caps. Do not reset or retrain it.
+- Compare frozen BC, the RC.1 endpoint, and roughly 375k/500k cumulative checkpoints using a locked 128-game fresh selected-band panel with two disjoint draws per game, plus the ordinary development and adjacent longer panels. Distinguish replication of the earlier gain from changes since RC.1. Do not stop for intermediate statistical uncertainty; this continuation is not adoption or earlier-band progression. Stop at the complete-batch target or two-hour guarded deadline.
+
+The [completed RC.2 pilot](../../../../evidence/rollout-review/packet-rc2.md) reached 510,907 transitions. RC.1's selected-band greedy gain did not replicate on 128 new games; RC.2 ended essentially flat versus RC.1 in greedy play. Sampled selected-band gains did not carry over to greedy play, and ordinary greedy score regressed versus frozen BC. Keep frozen BC and do not advance this curriculum. The note remains proposed.
