@@ -64,3 +64,13 @@ readback. A single 1M run reached common-panel CE 0.447706 at 8M unique
 decisions, versus 0.455219 in historical 5B at the same exposure. Different
 hardware and sampling make this descriptive; no gameplay or selection
 conclusion follows. [KBC.1 evidence](../../../../evidence/kbc1-kaggle-bc.md).
+
+### 2026-12-02 - KBC.2 gameplay on the original BC development panel
+
+All five historical 1M actors exactly replayed their 5B per-seed results.
+The gameplay-selected Kaggle 8M actor averaged 47,148 greedy, +10,802
+[+4,141, +17,632] against 5B at equal exposure and +9,653
+[+3,632, +15,787] against the 5B selected origin. Its T=1 sampled
+difference against that origin was unresolved (+635 [−2,329, +3,623]).
+Retain as an exploratory frozen candidate, not a deployment or PPO
+origin change. [KBC.2 evidence](../../../../evidence/kbc2-gameplay.md).
