@@ -1,5 +1,7 @@
 # 396k PPO regression: research handoff, 2026-11-28
 
+**Update — [Packet PPO.11 on KBC.2](ppo11.md):** Both policy-space-calibrated arms reduced drift relative to standard PPO, but neither established a greedy improvement over the stronger frozen BC actor. Three matched 250k arms and all endpoint evaluations verified; no extension.
+
 **Update — [Packet PPO.10 CNN replay and 1M attention](ppo10.md):** Both started with small greedy dips. The CNN gained in both modes by 250k and at the archived 1M checkpoint; large attention improved under sampling but did not recover greedy performance by 1M. Same historical highest-precision recipe for both new arms, with faster drift in attention policy probabilities; no causal architecture claim.
 
 **Update — [Packet 7A frozen-policy result](frozen-policy-7a.md):** Greedy fell 7,558 points; sampled change (+658) is unresolved. The positive mode interaction and fixed-board drift motivate a frozen advantage/continuation diagnostic before any training fork. The original handoff follows.

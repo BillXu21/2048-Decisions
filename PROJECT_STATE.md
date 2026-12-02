@@ -33,6 +33,7 @@ Possible next experiments, **not implemented here or committed plans**: compare 
 - [Packet RC.2](evidence/rollout-review/packet-rc2.md) resumed the expert arm to 510,907 transitions. The selected-band greedy gain did not replicate on 128 fresh source games and did not grow with training. Sampled play improved on the selected band, but ordinary greedy play regressed versus frozen BC. No progression or adoption.
 - [Packet RC.3](evidence/rollout-review/packet-rc3.md) found no trained checkpoint or blend that beat frozen greedy BC over the tested grid. PPO changed relative action preferences as well as entropy, without improving held-out imitation accuracy. No updates ran.
 - [Packet PPO.10](evidence/attention-review/ppo10.md) replayed the historical CNN through 500k and evaluated its archived 1M checkpoint beside a fresh 1M attention run. Both had small early greedy dips; at 1M, CNN gained 9,359 greedy points, while attention lost 5,998 greedy and gained 2,593 sampled points versus their own origins. Retain frozen greedy attention and the confirmed 10M CNN reference.
+- [Packet PPO.11](evidence/attention-review/ppo11.md) used the frozen KBC.2 8M origin in three matched 250k arms. Calibrated updates drifted less, without establishing a greedy gain over BC. Verified the full primary result and endpoint grid after a watchdog stop during secondary inference. No extension or policy adoption.
 
 ## PPO and performance handoff (2026-11-28; historical)
 
