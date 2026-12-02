@@ -31,6 +31,7 @@ Possible next experiments, **not implemented here or committed plans**: compare 
 - [Packet RWD.3](evidence/rollout-review/packet-rwd3.md) ran four matched PPO arms to 249,856 transitions each. No alternative established an endpoint gain against either matched raw PPO or frozen BC. Retain raw score and frozen BC; no scaling, tuning, or RWD.2.
 - [Packet RC.1](evidence/rollout-review/packet-rc1-pilot.md) completed ordinary- and expert-start PPO with complete returns. Expert starts collected 4.3× as many games at similar transition counts; held-out greedy gain remained unresolved. No earlier-band progression or scaling.
 - [Packet RC.2](evidence/rollout-review/packet-rc2.md) resumed the expert arm to 510,907 transitions. The selected-band greedy gain did not replicate on 128 fresh source games and did not grow with training. Sampled play improved on the selected band, but ordinary greedy play regressed versus frozen BC. No progression or adoption.
+- [Packet RC.3](evidence/rollout-review/packet-rc3.md) found no trained checkpoint or blend that beat frozen greedy BC over the tested grid. PPO changed relative action preferences as well as entropy, without improving held-out imitation accuracy. No updates ran.
 
 ## PPO and performance handoff (2026-11-28; historical)
 

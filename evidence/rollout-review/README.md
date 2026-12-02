@@ -29,4 +29,6 @@
 
 **Fixed-band extension:** [Packet RC.2](packet-rc2.md) evaluated the exact expert continuation on 128 fresh source games. The earlier greedy gain did not replicate, and further training did not improve greedy selected-band score. Sampled gains did not justify a curriculum or policy change.
 
+**Behavior audit:** [Packet RC.3](packet-rc3.md) compared temperature grids, imitation and greedy logit blending without training. BC's greedy mean led both panels. The PPO policies sharpened and changed rankings, but the sampled gains did not yield a stronger policy at the best tested temperature.
+
 **Decision boundary.** This is an exploratory evidence review at repository baseline `3074f18`, not adoption of API, a change to PPO defaults, or authorization to run. The [current state](../../PROJECT_STATE.md), [implemented owners](../../DECISIONS.md), [temperature result](../attention-review/temperature-ppo-9a.md), and earlier failed value/search interventions remain in force. Historical means refer to different seed sets unless explicitly paired. No independent retraining or gameplay replay in this review. The new arithmetic uses recorded timings and a small saved D2 table; other yields, budgets and gates below are design assumptions.

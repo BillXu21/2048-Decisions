@@ -43,3 +43,9 @@ The authorized retry [completed Parts A–C](../../../../evidence/rollout-review
 - Compare frozen BC, the RC.1 endpoint, and roughly 375k/500k cumulative checkpoints using a locked 128-game fresh selected-band panel with two disjoint draws per game, plus the ordinary development and adjacent longer panels. Distinguish replication of the earlier gain from changes since RC.1. Do not stop for intermediate statistical uncertainty; this continuation is not adoption or earlier-band progression. Stop at the complete-batch target or two-hour guarded deadline.
 
 The [completed RC.2 pilot](../../../../evidence/rollout-review/packet-rc2.md) reached 510,907 transitions. RC.1's selected-band greedy gain did not replicate on 128 new games; RC.2 ended essentially flat versus RC.1 in greedy play. Sampled selected-band gains did not carry over to greedy play, and ordinary greedy score regressed versus frozen BC. Keep frozen BC and do not advance this curriculum. The note remains proposed.
+
+## RC.3 post-training audit
+
+Compare the four frozen checkpoints on the paired ordinary and RC.2 expert-start panels over a fixed temperature grid. Reuse sealed compatible endpoints. Treat observed grid winners as exploratory and account for selection across the grid with simultaneous paired comparisons. Separately inspect fixed-board reordering, entropy-matched BC, expert imitation and a bounded BC-to-endpoint logit blend. This is evaluation only, capped at 90 guarded minutes; no reward, training, curriculum, final-seed or deployment change.
+
+The [completed RC.3 audit](../../../../evidence/rollout-review/packet-rc3.md) found no improvement over frozen greedy BC after accounting for temperature selection, and no tested blend beat BC. PPO both sharpened and reordered actions, with lower top-1 imitation accuracy and worse cross-entropy on the held-out demonstrations. Keep frozen greedy BC. This remains a proposed research note, not an adopted policy.
