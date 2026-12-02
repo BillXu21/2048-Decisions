@@ -56,3 +56,11 @@ Fitting a separate expert value improved expert-return error without preserving 
 ### 2026-11-30 - Packet V.4 action-aware own-policy MC
 
 After 512 fresh games, adding root-balanced action-gap loss did not improve gap error or establish a decision benefit over matched return-only training. No value-based rule cleared the fresh terminal audit gate against unchanged greedy. Preserve the BC policy and keep ridge as the cheap value comparator. [Packet V.4 evidence](../../../../evidence/rollout-review/packet-v4.md).
+
+### 2026-12-02 - Kaggle 1M behavioral cloning pilot
+
+KBC.1 qualified the existing full-D4 scorer and validated portable checkpoint
+readback. A single 1M run reached common-panel CE 0.447706 at 8M unique
+decisions, versus 0.455219 in historical 5B at the same exposure. Different
+hardware and sampling make this descriptive; no gameplay or selection
+conclusion follows. [KBC.1 evidence](../../../../evidence/kbc1-kaggle-bc.md).
