@@ -51,3 +51,13 @@ Selective activation saving plus 128-lane frozen greedy evaluation matched the f
 ### 2026-11-28 - Device finite reductions do not clear speed gate
 
 Scalar device finite checks passed exact 396k TF32 gradient, next-state/trace and forced-KL-stop parity, but the PPO median improved only 0.7% and timing ranges overlapped. Keep the reference checks and the previously verified B1/B2 opt-ins without adding this candidate. [B4 evidence](../../../../evidence/attention-review/host-checks-b4.md).
+
+### 2026-12-02 - KBC.3 Kaggle T4 behavioral-cloning throughput
+
+Disposable 1M batch-256 FP16 measured 431–442 decisions/s versus 384–390
+FP32 with close matched short losses; retain FP32 reference and qualify
+FP16 separately before production use. Concurrent attention/CNN was feasible
+on one T4 each; data-parallel attention failed the original parameter gate
+at global 256, while global 512 passed one-update tolerance but changes
+the exposure-to-step schedule. No loader or distributed default changed.
+[KBC.3 evidence](../../../../evidence/kbc3-throughput.md).
