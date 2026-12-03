@@ -1,5 +1,7 @@
 # Packet PPO.12 — Exact continuation to the 500k milestone; watchdog stop
 
+**Subsequent closeout:** The separately authorized [exact continuation to 999,424](ppo12-endpoint.md) finished the remaining greedy milestones and the fresh endpoint panel within the original combined cap. This document retains the stopped attempt's evidence.
+
 **Partial result.** Reduced-update and near-greedy PPO both resumed exactly from their PPO.11 endpoints and committed **512,000 cumulative transitions**. Both completed the **499,712-transition** greedy development evaluation. Reduced-update scored **47,493**, +808 versus frozen KBC.2 and +2,677 versus its own PPO.11 checkpoint; near-greedy scored **44,159**, −2,526 and −1,213 respectively. All four paired intervals span gains and losses. The same Windows telemetry fault as in PPO.11 stopped the run before the 750k milestone or any fresh-panel evaluation. These results do not settle whether either arm learns a stronger policy at 1M.
 
 ## Protocol and exposure

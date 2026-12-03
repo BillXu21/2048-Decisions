@@ -57,3 +57,7 @@ T=.25 qualified (93.79% retention, 6.03% non-greedy moves); disposable behaviora
 ### 2026-12-03 - Packet PPO.12 stopped exact continuation
 
 Both calibrated PPO.11 arms passed exact restart and committed 512,000 cumulative transitions. At 499,712, reduced/near-greedy changed +808/−2,526 versus frozen BC and +2,677/−1,213 versus their own PPO.11 starts; all paired intervals spanned zero. A repeated Windows telemetry fault stopped execution before later milestones and the fresh endpoint panel. Clocks were restored; no further launch or policy change. [PPO.12 partial evidence](../../../../evidence/attention-review/ppo12.md).
+
+### 2026-12-03 - Packet PPO.12 endpoint after authorized resume
+
+The exact 512k resume finished both arms at 999,424 within the original combined four-hour cap. On 256 fresh ordinary games, B/C greedy changed −662/+2,052 versus BC and +1,522/−815 versus their own PPO.11 starts; all intervals spanned zero. The T=.25 sampled grid was inconclusive and T=1 was omitted for budget. No adoption or further extension. [PPO.12 endpoint evidence](../../../../evidence/attention-review/ppo12-endpoint.md).

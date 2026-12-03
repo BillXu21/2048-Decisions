@@ -1,5 +1,7 @@
 # 396k PPO regression: research handoff, 2026-11-28
 
+**Update — [Packet PPO.12 endpoint](ppo12-endpoint.md):** Exact authorized resume reached 999,424 transitions per arm. Neither calibrated policy established a fresh-panel greedy gain over frozen KBC.2 or its own 250k checkpoint. No adoption.
+
 **Update — [Packet PPO.12 partial continuation](ppo12.md):** The calibrated pair passed exact restart and committed 512k cumulative transitions. Greedy results at 500k were unresolved versus both PPO.11 starts and frozen KBC.2. Recurrent Windows telemetry loss blocked the later milestones and fresh panel; no further launch.
 
 **Update — [Packet PPO.11 on KBC.2](ppo11.md):** Both policy-space-calibrated arms reduced drift relative to standard PPO, but neither established a greedy improvement over the stronger frozen BC actor. Three matched 250k arms and all endpoint evaluations verified; no extension.
