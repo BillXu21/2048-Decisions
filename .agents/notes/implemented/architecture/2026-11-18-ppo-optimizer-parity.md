@@ -61,3 +61,7 @@ on one T4 each; data-parallel attention failed the original parameter gate
 at global 256, while global 512 passed one-update tolerance but changes
 the exposure-to-step schedule. No loader or distributed default changed.
 [KBC.3 evidence](../../../../evidence/kbc3-throughput.md).
+
+### 2026-12-03 - TPU.1A single-device component qualification
+
+Colab v5e-1 passed integer, full-D4, cross-backend FP32/BF16 and PPO arithmetic fixtures. The differentiated actor dominated timed updates; widening beyond 32 lanes reduced resident rollout throughput. Compilation used the bounded window before a complete PPO chunk or checkpoint replay. Keep the historical reference; qualify one fixed resident chunk and fresh replay before broadening the TPU sweep. [TPU.1A evidence](../../../../evidence/attention-review/tpu-1a.md).
