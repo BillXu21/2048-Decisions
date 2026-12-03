@@ -39,3 +39,7 @@ The [completed offline audit](../../../../evidence/rollout-review/packet-rwd1.md
 ## RWD.3 evidence
 
 The [matched PPO pilot](../../../../evidence/rollout-review/packet-rwd3.md) completed all 61 chunks per arm. Multi-tile led trained greedy means but did not establish a benefit over matched raw PPO or frozen BC; no alternative showed a resolved endpoint gain in its own utility against raw PPO. Keep raw score and frozen BC, and stop without scaling or tuning. RWD.2 remains deferred.
+
+## RWD.4 partial evidence
+
+The [continuous-tile comparison](../../../../evidence/rollout-review/packet-rwd4.md) committed 196,608 matched near-greedy transitions before its FP32 terminal audit failed. Log top-three was 96.53% exactly zero; log quadratic was never zero but had tiny late increments. The shared warm-tape diagnostics did not establish a predictive or gameplay advantage over raw score. Clocks were restored; no retry or objective change.

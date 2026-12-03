@@ -61,3 +61,7 @@ Both calibrated PPO.11 arms passed exact restart and committed 512,000 cumulativ
 ### 2026-12-03 - Packet PPO.12 endpoint after authorized resume
 
 The exact 512k resume finished both arms at 999,424 within the original combined four-hour cap. On 256 fresh ordinary games, B/C greedy changed −662/+2,052 versus BC and +1,522/−815 versus their own PPO.11 starts; all intervals spanned zero. The T=.25 sampled grid was inconclusive and T=1 was omitted for budget. No adoption or further extension. [PPO.12 endpoint evidence](../../../../evidence/attention-review/ppo12-endpoint.md).
+
+### 2026-12-03 - RWD.4 continuous utilities under near-greedy PPO
+
+Both transformed-reward arms passed exact recovery and committed 196,608 transitions from KBC.2. An FP32 terminal telescoping check stopped the run before trained gameplay evaluation. Log quadratic was dense but had tiny late increments; log top-three remained sparse. Neither established a benefit over raw score. Preserve frozen BC and both partial states; no retry. [RWD.4 evidence](../../../../evidence/rollout-review/packet-rwd4.md).

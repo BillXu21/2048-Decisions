@@ -49,6 +49,7 @@ Ordering follows research dependencies, not filesystem timestamps. All listed di
 | Packet PPO.11 | Three KBC.2 arms to 249,856; smaller updates reduced drift but did not establish greedy improvement; watchdog stopped secondary inference after the endpoint grid | [Policy-space calibration](evidence/attention-review/ppo11.md) |
 | Packet PPO.12 | Exact continuation of the two calibrated arms to 512,000 committed; 500k greedy result unresolved. Watchdog stopped before later milestones or the fresh panel | [Partial continuation evidence](evidence/attention-review/ppo12.md) |
 | Packet PPO.12 endpoint | Authorized exact 512k resume to 999,424; five fresh greedy and three T=.25 cells, no established gain vs. BC or 250k starts | [Completed endpoint evidence](evidence/attention-review/ppo12-endpoint.md) |
+| Packet RWD.4 | Two continuous tile rewards reached 196,608 matched transitions; terminal audit stopped both before trained gameplay | [Partial reward comparison](evidence/rollout-review/packet-rwd4.md) |
 
 ## Evidence labels
 
