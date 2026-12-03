@@ -74,3 +74,13 @@ The gameplay-selected Kaggle 8M actor averaged 47,148 greedy, +10,802
 difference against that origin was unresolved (+635 [−2,329, +3,623]).
 Retain as an exploratory frozen candidate, not a deployment or PPO
 origin change. [KBC.2 evidence](../../../../evidence/kbc2-gameplay.md).
+
+### 2026-12-03 - KBC.4 concurrent full-D4 behavioral cloning
+
+Independent T4s completed the 1M attention continuation at 21,999,872
+decisions and scratch V3 CNN at 8M, with 683 decisions/s during overlap.
+Common-panel CE was 0.38047 and 0.53483 respectively; the equal-exposure
+8M KBC.1 attention CE was 0.44771. Both used the identical 8M prefix and
+the same validation panels, but this is not a parameter-matched ablation
+or a gameplay ranking. All 25 actor/state pairs verified locally.
+[KBC.4 evidence](../../../../evidence/kbc4-concurrent-bc.md).
