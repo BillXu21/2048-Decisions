@@ -43,3 +43,5 @@ The [matched PPO pilot](../../../../evidence/rollout-review/packet-rwd3.md) comp
 ## RWD.4 partial evidence
 
 The [continuous-tile comparison](../../../../evidence/rollout-review/packet-rwd4.md) committed 196,608 matched near-greedy transitions before its FP32 terminal audit failed. Log top-three was 96.53% exactly zero; log quadratic was never zero but had tiny late increments. The shared warm-tape diagnostics did not establish a predictive or gameplay advantage over raw score. Clocks were restored; no retry or objective change.
+
+The separately authorized [audit repair and continuation](../../../../evidence/rollout-review/packet-rwd4-repair.md) preserved learner parity and reached 262,144 transitions before a separate telemetry stop. Both 250k greedy comparisons remained unresolved versus BC and archived raw PPO. No objective change or further retry.

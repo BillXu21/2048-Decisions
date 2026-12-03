@@ -65,3 +65,7 @@ The exact 512k resume finished both arms at 999,424 within the original combined
 ### 2026-12-03 - RWD.4 continuous utilities under near-greedy PPO
 
 Both transformed-reward arms passed exact recovery and committed 196,608 transitions from KBC.2. An FP32 terminal telescoping check stopped the run before trained gameplay evaluation. Log quadratic was dense but had tiny late increments; log top-three remained sparse. Neither established a benefit over raw score. Preserve frozen BC and both partial states; no retry. [RWD.4 evidence](../../../../evidence/rollout-review/packet-rwd4.md).
+
+### 2026-12-03 - RWD.4 authorized audit-only resume
+
+FP64 audit and independent next-state parity passed. The archived diagnostic again exceeded its FP32 tolerance, while actual emissions and FP64 sums verified. The two arms reached 262,144 committed transitions; 250k greedy gains versus BC and archived raw remained unresolved. A separate stale-telemetry stop precluded later milestones and the fresh panel. Clock restoration verified; no adoption or further launch. [Repair and partial endpoint](../../../../evidence/rollout-review/packet-rwd4-repair.md).

@@ -1,5 +1,7 @@
 # RWD.4 — Continuous tile objectives: warmup and partial PPO
 
+**Follow-up:** The [authorized audit repair and resume](packet-rwd4-repair.md) confirmed the FP32 accumulation failure mechanism and reached the 250k evaluation. A separate telemetry fault prevented full completion.
+
 **Stopped before the first trained gameplay milestone.** Both arms passed fresh-process CUDA recovery and committed **196,608 matched transitions**, then a float32 terminal telescoping check failed. Log-quadratic utility was nonzero on every observed move but had very small late increments; log top-three remained sparse. No trained policy or final critic comparison was completed.
 
 ## Protocol
