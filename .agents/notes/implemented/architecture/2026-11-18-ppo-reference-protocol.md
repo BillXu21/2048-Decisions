@@ -53,3 +53,7 @@ Both actors dipped slightly at 65k; by 249,856 transitions the historical-recipe
 ### 2026-12-02 - Packet PPO.11 policy-space calibration on frozen KBC.2
 
 T=.25 qualified (93.79% retention, 6.03% non-greedy moves); disposable behavioral KL selected actor LR `2e−6` at T=1 and `1e−6` at T=.25. All arms finished 249,856 transitions. Reduced/near-greedy updates lowered drift, but endpoint greedy changes (standard −8,660; reduced −1,869; near −1,313) did not establish improvement over the frozen origin. The watchdog interrupted five secondary cells after all endpoint evaluations; restored clocks and stopped. No deployment or reference change. [PPO.11 evidence](../../../../evidence/attention-review/ppo11.md).
+
+### 2026-12-03 - Packet PPO.12 stopped exact continuation
+
+Both calibrated PPO.11 arms passed exact restart and committed 512,000 cumulative transitions. At 499,712, reduced/near-greedy changed +808/−2,526 versus frozen BC and +2,677/−1,213 versus their own PPO.11 starts; all paired intervals spanned zero. A repeated Windows telemetry fault stopped execution before later milestones and the fresh endpoint panel. Clocks were restored; no further launch or policy change. [PPO.12 partial evidence](../../../../evidence/attention-review/ppo12.md).
