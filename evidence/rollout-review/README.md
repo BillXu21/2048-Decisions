@@ -25,6 +25,8 @@
 
 **Alternative rewards in PPO:** [Packet RWD.3](packet-rwd3.md) ran four matched 61-chunk Adam arms from frozen BC. Multi-tile led trained greedy means, but no alternative established an endpoint gain over raw PPO or frozen BC. No arm was scaled and no default changed.
 
+**Offline reward family:** [Packet RWD.5A](packet-rwd5a.md) separated state-value prediction from action evidence on 640 archived games. No one of the 15 objectives earned a PPO nomination; raw merge score stays the baseline.
+
 **Complete episodes and expert starts:** [Packet RC.1](packet-rc1-pilot.md) used actual frozen-BC survival to select the 256–512 expert-distance band. Shorter sampled episodes improved collection throughput, but held-out greedy gains and ordinary-game transfer were unresolved. No earlier-band progression ran.
 
 **Fixed-band extension:** [Packet RC.2](packet-rc2.md) evaluated the exact expert continuation on 128 fresh source games. The earlier greedy gain did not replicate, and further training did not improve greedy selected-band score. Sampled gains did not justify a curriculum or policy change.

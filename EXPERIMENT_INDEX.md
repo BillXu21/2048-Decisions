@@ -51,6 +51,7 @@ Ordering follows research dependencies, not filesystem timestamps. All listed di
 | Packet PPO.12 endpoint | Authorized exact 512k resume to 999,424; five fresh greedy and three T=.25 cells, no established gain vs. BC or 250k starts | [Completed endpoint evidence](evidence/attention-review/ppo12-endpoint.md) |
 | Packet RWD.4 | Two continuous tile rewards reached 196,608 matched transitions; terminal audit stopped both before trained gameplay | [Partial reward comparison](evidence/rollout-review/packet-rwd4.md) |
 | Packet RWD.4 repair | Exact audit-only resume to 262,144; 250k greedy gains unresolved; separate telemetry stop blocks fresh panel | [Audit repair and partial comparison](evidence/rollout-review/packet-rwd4-repair.md) |
+| Packet RWD.5A | CPU survey of 15 rewards on 640 complete archived games; better value prediction did not establish better action rankings; no PPO nominee | [Offline reward-family survey](evidence/rollout-review/packet-rwd5a.md) |
 
 ## Evidence labels
 
