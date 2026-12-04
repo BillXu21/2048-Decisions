@@ -69,3 +69,7 @@ Both transformed-reward arms passed exact recovery and committed 196,608 transit
 ### 2026-12-03 - RWD.4 authorized audit-only resume
 
 FP64 audit and independent next-state parity passed. The archived diagnostic again exceeded its FP32 tolerance, while actual emissions and FP64 sums verified. The two arms reached 262,144 committed transitions; 250k greedy gains versus BC and archived raw remained unresolved. A separate stale-telemetry stop precluded later milestones and the fresh panel. Clock restoration verified; no adoption or further launch. [Repair and partial endpoint](../../../../evidence/rollout-review/packet-rwd4-repair.md).
+
+### 2026-12-04 - PPO.13 historical recipe from the KBC.4 CNN
+
+On the original 256-game PPO development panel, a much stronger Yeth-trained CNN origin lost 7,235 greedy points and gained 8,846 T=1 sampled points at 749,856 transitions, with both pointwise intervals excluding zero. This shows the mode split can occur within the V3 CNN architecture. The watchdog stopped the run at 913,696 committed; clocks were restored and no retry ran. Retain the historical PPO benchmark and frozen BC for greedy use of this actor. [PPO.13 evidence](../../../../evidence/attention-review/ppo13.md).

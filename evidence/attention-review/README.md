@@ -8,6 +8,8 @@
 
 **Update — [Packet PPO.10 CNN replay and 1M attention](ppo10.md):** Both started with small greedy dips. The CNN gained in both modes by 250k and at the archived 1M checkpoint; large attention improved under sampling but did not recover greedy performance by 1M. Same historical highest-precision recipe for both new arms, with faster drift in attention policy probabilities; no causal architecture claim.
 
+**Update — [PPO.13 on the Yeth-trained KBC.4 CNN](ppo13.md):** The historical CNN recipe improved sampled play but reduced greedy play at every evaluated milestone. Exact recovery passed; telemetry stopped the campaign at 913,696 committed transitions. No 1M evaluation, retry, or benchmark change.
+
 **Update — [Packet 7A frozen-policy result](frozen-policy-7a.md):** Greedy fell 7,558 points; sampled change (+658) is unresolved. The positive mode interaction and fixed-board drift motivate a frozen advantage/continuation diagnostic before any training fork. The original handoff follows.
 
 **Update — [D2 frozen advantage audit](advantage-audit-d2.md):** No checked rollout arithmetic fault. The critic is miscalibrated, but 50-/128-move action ranking beats chance even with split replicates. Full-return ranking and benefit from changed action probabilities remain unresolved; defer a training fork.
