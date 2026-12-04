@@ -73,3 +73,7 @@ FP64 audit and independent next-state parity passed. The archived diagnostic aga
 ### 2026-12-04 - PPO.13 historical recipe from the KBC.4 CNN
 
 On the original 256-game PPO development panel, a much stronger Yeth-trained CNN origin lost 7,235 greedy points and gained 8,846 T=1 sampled points at 749,856 transitions, with both pointwise intervals excluding zero. This shows the mode split can occur within the V3 CNN architecture. The watchdog stopped the run at 913,696 committed; clocks were restored and no retry ran. Retain the historical PPO benchmark and frozen BC for greedy use of this actor. [PPO.13 evidence](../../../../evidence/attention-review/ppo13.md).
+
+### 2026-12-04 - PPO.15 canceled before GPU ownership
+
+CPU verified the exact raw PPO.14 refresh-16 state and locked the independent 512-game panel, but Windows elevation was canceled. No clocks changed, CUDA recovery or training ran, or new gameplay evidence was produced. Keep the existing checkpoints and reference decision. [PPO.15 pre-start closeout](../../../../evidence/attention-review/ppo15.md).
