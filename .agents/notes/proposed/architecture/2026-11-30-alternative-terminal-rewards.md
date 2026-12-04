@@ -49,3 +49,7 @@ The separately authorized [audit repair and continuation](../../../../evidence/r
 ## RWD.5A evidence
 
 The [offline reward-family survey](../../../../evidence/rollout-review/packet-rwd5a.md) compared 15 objectives on 640 archived games. Several logs were easier to predict across states, but no objective passed the independent action-evidence screen. Keep raw merge score; retain log score as a diagnostic control, nominate no objective for PPO, and leave RWD.2 deferred. The local 22M attention artifacts did not contain move tapes.
+
+## PPO.14 evidence
+
+The separately authorized [local complete-episode trial](../../../../evidence/attention-review/ppo14.md) completed 16 refreshes per objective from the KBC.4 22M actor. Log-quadratic complete returns were easier for their critic to predict, but the fresh panel established no raw-score or quadratic-utility gain over frozen BC or the matched raw arm. Keep raw score; no adoption or extension.

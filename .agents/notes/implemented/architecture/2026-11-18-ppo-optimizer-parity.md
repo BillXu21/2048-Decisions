@@ -65,3 +65,7 @@ the exposure-to-step schedule. No loader or distributed default changed.
 ### 2026-12-03 - TPU.1A single-device component qualification
 
 Colab v5e-1 passed integer, full-D4, cross-backend FP32/BF16 and PPO arithmetic fixtures. The differentiated actor dominated timed updates; widening beyond 32 lanes reduced resident rollout throughput. Compilation used the bounded window before a complete PPO chunk or checkpoint replay. Keep the historical reference; qualify one fixed resident chunk and fresh replay before broadening the TPU sweep. [TPU.1A evidence](../../../../evidence/attention-review/tpu-1a.md).
+
+### 2026-12-04 - PPO.14 local streamed complete-episode recovery
+
+The sealed TPU.1C checkpoint's one-epoch schedule, objective, optimizer and RNG survived the TPU.1D migration check on CPU. On local CUDA, both complete-episode arms reproduced the next tape and state from nonzero Adam in a fresh process: physical 256, effective 16,384 with actual-count tails, one epoch, and FP32 accumulation. This qualifies exact recovery within the local protocol only. The fresh gameplay panel did not establish a gain; leave the reference update protocol unchanged. [PPO.14 evidence](../../../../evidence/attention-review/ppo14.md).

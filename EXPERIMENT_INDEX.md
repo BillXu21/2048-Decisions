@@ -53,6 +53,7 @@ Ordering follows research dependencies, not filesystem timestamps. All listed di
 | Packet RWD.4 repair | Exact audit-only resume to 262,144; 250k greedy gains unresolved; separate telemetry stop blocks fresh panel | [Audit repair and partial comparison](evidence/rollout-review/packet-rwd4-repair.md) |
 | Packet RWD.5A | CPU survey of 15 rewards on 640 complete archived games; better value prediction did not establish better action rankings; no PPO nominee | [Offline reward-family survey](evidence/rollout-review/packet-rwd5a.md) |
 | TPU.1A | Colab v5e-1 correctness and component timing passed; differentiated actor dominated, 32 lanes outperformed wider rollout cells, and cold-compile budget stopped before a full PPO chunk or recovery | [Single-device TPU qualification](evidence/attention-review/tpu-1a.md) |
+| Packet PPO.14 | Exact local complete-episode recovery; 16 paired refreshes, with no established fresh-panel greedy or sampled gain for either objective | [Large-batch complete-episode PPO](evidence/attention-review/ppo14.md) |
 
 ## Evidence labels
 
