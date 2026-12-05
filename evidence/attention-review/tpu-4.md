@@ -17,3 +17,5 @@
 See the [KBC.6–7 checkpoint provenance](../kbc6-kbc7-attention-bc.md). No production training, actor promotion, checkpoint writes, or Kaggle run was performed.
 
 **Allocation follow-up (2026-12-05):** After the unnamed runtime was disconnected, the corrected v5e-1 allocation timed out before assignment. The v6e-1 fallback was rejected by the backend. Both post-attempt listings confirmed no active assignments. Neither attempt uploaded inputs or started the worker; the hardware findings remain unavailable.
+
+**Successful v5e-1-only retry:** See the [measured hardware audit](tpu-4-v5e.md) for single-device recovery, padding, operation attribution, three qualified architecture cells, and effective-batch results.

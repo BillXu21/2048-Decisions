@@ -77,3 +77,7 @@ Reproduced the TPU.2 eight-chip global-256 path at 11,506 warm transitions/s, th
 ### 2026-12-05 - TPU.4 checkpoint inventory and blocked profile
 
 Five trained endpoints verified locally, covering four distinct full-D4 architectures. The v5e-1 worker stopped before profiling on misplaced XLA dump flags; the assignment was released. A different Colab assignment blocked the corrected launcher before it started. No hardware efficiency or 16-token padding conclusion; retain the TPU.3 reference. [TPU.4 partial evidence](../../../../evidence/attention-review/tpu-4.md).
+
+### 2026-12-05 - TPU.4 v5e-1 measured padding and three-architecture comparison
+
+One v5e-1 run reproduced exact single-epoch recovery (197 leaves) and measured 2,765 transitions/s for the original full chunk. All three qualifying architectures favored optimizer b32 and rollout l32 among tested shapes; joint D4 failed the BF16 numerical gate before timing. Individual short-attention arrays used eight times dense logical storage under compiler tiling, not proven padded arithmetic or proportional peak-memory waste. Preserve the TPU.3 distributed reference; profile equivalent attention-layout and rematerialization candidates before adoption. [TPU.4 hardware evidence](../../../../evidence/attention-review/tpu-4-v5e.md).
