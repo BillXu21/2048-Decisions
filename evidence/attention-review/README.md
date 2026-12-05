@@ -12,6 +12,8 @@
 
 **Update — [PPO.14 local large-batch complete episodes](ppo14.md):** CUDA recovery from nonzero Adam and all 16 paired refreshes passed. Neither raw nor log-quadratic PPO established a fresh-panel gain over frozen KBC.4. No reward or policy adoption.
 
+**Update — [PPO.15 exact raw continuation](ppo15.md):** Reached refresh 64 at 5.37M cumulative transitions. The 512-game panel did not replicate the earlier positive refresh-16 greedy estimate or establish a further gain at refresh 64. No deployment change.
+
 **Update — [Packet 7A frozen-policy result](frozen-policy-7a.md):** Greedy fell 7,558 points; sampled change (+658) is unresolved. The positive mode interaction and fixed-board drift motivate a frozen advantage/continuation diagnostic before any training fork. The original handoff follows.
 
 **Update — [D2 frozen advantage audit](advantage-audit-d2.md):** No checked rollout arithmetic fault. The critic is miscalibrated, but 50-/128-move action ranking beats chance even with split replicates. Full-return ranking and benefit from changed action probabilities remain unresolved; defer a training fork.

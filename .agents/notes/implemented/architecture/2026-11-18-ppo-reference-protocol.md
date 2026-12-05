@@ -77,3 +77,7 @@ On the original 256-game PPO development panel, a much stronger Yeth-trained CNN
 ### 2026-12-04 - PPO.15 canceled before GPU ownership
 
 CPU verified the exact raw PPO.14 refresh-16 state and locked the independent 512-game panel, but Windows elevation was canceled. No clocks changed, CUDA recovery or training ran, or new gameplay evidence was produced. Keep the existing checkpoints and reference decision. [PPO.15 pre-start closeout](../../../../evidence/attention-review/ppo15.md).
+
+### 2026-12-05 - PPO.15 exact raw continuation endpoint
+
+The authorized retry passed exact recovery and completed refresh 64 (5,372,046 transitions, 358 Adam updates per optimizer). On the new 512-game panel, refresh 16 did not replicate its earlier positive greedy estimate; refresh 64 was +32 versus BC and +2,523 versus refresh 16, both unresolved. Sampled contrasts were also unresolved. Keep frozen BC and the historical CNN reference; no extension or adoption. [PPO.15 endpoint](../../../../evidence/attention-review/ppo15.md).
