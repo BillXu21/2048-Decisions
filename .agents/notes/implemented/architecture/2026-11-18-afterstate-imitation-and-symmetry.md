@@ -84,3 +84,14 @@ Common-panel CE was 0.38047 and 0.53483 respectively; the equal-exposure
 the same validation panels, but this is not a parameter-matched ablation
 or a gameplay ranking. All 25 actor/state pairs verified locally.
 [KBC.4 evidence](../../../../evidence/kbc4-concurrent-bc.md).
+
+### 2026-12-05 — KBC.6 attention continuation and KBC.7 architecture exploration
+
+The KBC.6 1M continuation reached 37.0M cumulative unique decisions and
+73,965 greedy, +11,322 against its frozen KBC.4 origin on the same fresh
+256 T4 games. KBC.7 joint D4 and 256-wide independent D4 both trained;
+joint D4 trailed the original actor on matched historical CE, and the
+KBC.7 gameplay calibration timed out, so those scores are diagnostic only.
+Keep the continuation as a frozen candidate; do not change the governing
+scorer choice from the exploratory results.
+[KBC.6–7 evidence](../../../../evidence/kbc6-kbc7-attention-bc.md).
