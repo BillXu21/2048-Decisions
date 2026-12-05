@@ -15,3 +15,5 @@
 - **Unavailable:** XProf/physical padding, MXU utilization, HBM and on-chip traffic, architecture/geometry throughput, TPU exact recovery and targeted candidate improvements. Keep the [TPU.3 eight-chip reference](tpu-3.md) unchanged. First run the repaired single-chip reference and profiling gate on a dedicated assignment; do not recommend a packed variant from static token length or inferred padding.
 
 See the [KBC.6–7 checkpoint provenance](../kbc6-kbc7-attention-bc.md). No production training, actor promotion, checkpoint writes, or Kaggle run was performed.
+
+**Allocation follow-up (2026-12-05):** After the unnamed runtime was disconnected, the corrected v5e-1 allocation timed out before assignment. The v6e-1 fallback was rejected by the backend. Both post-attempt listings confirmed no active assignments. Neither attempt uploaded inputs or started the worker; the hardware findings remain unavailable.
