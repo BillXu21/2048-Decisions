@@ -73,3 +73,7 @@ The sealed TPU.1C checkpoint's one-epoch schedule, objective, optimizer and RNG 
 ### 2026-12-05 - TPU.3 sustained eight-chip single-epoch PPO
 
 Reproduced the TPU.2 eight-chip global-256 path at 11,506 warm transitions/s, then verified global normalization and reduction, clipping, 16 steps per optimizer per full chunk, and exact fresh-process recovery on all 197 state leaves of the separate one-epoch learner. It sustained 26,759 transitions/s over 100 synchronized chunks and 24,237/s including development evaluation and checkpointing in the training window. This is a qualified separate regime, not a bitwise replacement of the historical reference. [TPU.3 evidence](../../../../evidence/attention-review/tpu-3.md).
+
+### 2026-12-05 - TPU.4 checkpoint inventory and blocked profile
+
+Five trained endpoints verified locally, covering four distinct full-D4 architectures. The v5e-1 worker stopped before profiling on misplaced XLA dump flags; the assignment was released. A different Colab assignment blocked the corrected launcher before it started. No hardware efficiency or 16-token padding conclusion; retain the TPU.3 reference. [TPU.4 partial evidence](../../../../evidence/attention-review/tpu-4.md).
