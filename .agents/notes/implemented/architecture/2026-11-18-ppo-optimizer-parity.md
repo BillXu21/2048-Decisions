@@ -69,3 +69,7 @@ Colab v5e-1 passed integer, full-D4, cross-backend FP32/BF16 and PPO arithmetic 
 ### 2026-12-04 - PPO.14 local streamed complete-episode recovery
 
 The sealed TPU.1C checkpoint's one-epoch schedule, objective, optimizer and RNG survived the TPU.1D migration check on CPU. On local CUDA, both complete-episode arms reproduced the next tape and state from nonzero Adam in a fresh process: physical 256, effective 16,384 with actual-count tails, one epoch, and FP32 accumulation. This qualifies exact recovery within the local protocol only. The fresh gameplay panel did not establish a gain; leave the reference update protocol unchanged. [PPO.14 evidence](../../../../evidence/attention-review/ppo14.md).
+
+### 2026-12-05 - TPU.3 sustained eight-chip single-epoch PPO
+
+Reproduced the TPU.2 eight-chip global-256 path at 11,506 warm transitions/s, then verified global normalization and reduction, clipping, 16 steps per optimizer per full chunk, and exact fresh-process recovery on all 197 state leaves of the separate one-epoch learner. It sustained 26,759 transitions/s over 100 synchronized chunks and 24,237/s including development evaluation and checkpointing in the training window. This is a qualified separate regime, not a bitwise replacement of the historical reference. [TPU.3 evidence](../../../../evidence/attention-review/tpu-3.md).

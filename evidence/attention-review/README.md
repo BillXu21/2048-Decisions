@@ -1,5 +1,7 @@
 # 396k PPO regression: research handoff, 2026-11-28
 
+**Update — [TPU.3 long-duration one-epoch PPO](tpu-3.md):** The eight-chip KBC.4 attention run reached 50M transitions with exact preflight restart. On 512 fresh games, the endpoint beat its frozen origin by 45.0% greedy, 48.4% at T=.5, and 50.8% at T=1. This does not isolate the schedule or change the historical CNN reference.
+
 **Update — [Packet PPO.12 endpoint](ppo12-endpoint.md):** Exact authorized resume reached 999,424 transitions per arm. Neither calibrated policy established a fresh-panel greedy gain over frozen KBC.2 or its own 250k checkpoint. No adoption.
 
 **Update — [Packet PPO.12 partial continuation](ppo12.md):** The calibrated pair passed exact restart and committed 512k cumulative transitions. Greedy results at 500k were unresolved versus both PPO.11 starts and frozen KBC.2. Recurrent Windows telemetry loss blocked the later milestones and fresh panel; no further launch.
