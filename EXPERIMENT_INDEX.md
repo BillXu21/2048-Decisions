@@ -56,6 +56,7 @@ Ordering follows research dependencies, not filesystem timestamps. All listed di
 | Packet PPO.14 | Exact local complete-episode recovery; 16 paired refreshes, with no established fresh-panel greedy or sampled gain for either objective | [Large-batch complete-episode PPO](evidence/attention-review/ppo14.md) |
 | Packet PPO.15 | Exact raw continuation to refresh 64 (5.37M); 512-game greedy and sampled panels did not establish replication or added improvement | [Raw continuation and pre-start closeout](evidence/attention-review/ppo15.md) |
 | Packet PPO.16 | T=.75 complete-episode PPO reached 21 refreshes; all 128-game endpoint modes finished without a resolved gain | [Higher-temperature PPO](evidence/attention-review/ppo16.md) |
+| Packet PPO.17 | Three ≥2.62M large-batch arms, exact recovery and complete fresh endpoint; no resolved LR or long-GAE gameplay gain | [Fixed-LR and long-horizon comparison](evidence/attention-review/ppo17.md) |
 
 ## Evidence labels
 

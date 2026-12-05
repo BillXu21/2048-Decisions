@@ -18,6 +18,8 @@
 
 **Update — [PPO.16 higher-temperature complete episodes](ppo16.md):** T=.75 reached 21 refreshes and finished all three endpoint modes. The fresh 128-game panel did not establish a greedy or sampled improvement over frozen BC.
 
+**Update — [PPO.17 large-batch fixed LR and long GAE](ppo17.md):** All three arms reached 2.62–2.69M transitions and completed the fresh panel. Larger LR increased policy drift; neither LR nor long GAE established better play. Final evidence was recomputed after a reporting-only failure.
+
 **Update — [Packet 7A frozen-policy result](frozen-policy-7a.md):** Greedy fell 7,558 points; sampled change (+658) is unresolved. The positive mode interaction and fixed-board drift motivate a frozen advantage/continuation diagnostic before any training fork. The original handoff follows.
 
 **Update — [D2 frozen advantage audit](advantage-audit-d2.md):** No checked rollout arithmetic fault. The critic is miscalibrated, but 50-/128-move action ranking beats chance even with split replicates. Full-return ranking and benefit from changed action probabilities remain unresolved; defer a training fork.

@@ -86,6 +86,10 @@ The authorized retry passed exact recovery and completed refresh 64 (5,372,046 t
 
 The T=.75 raw run passed exact recovery and completed 21 refreshes (1,390,471 transitions). On 128 fresh games it changed +3,987 greedy, −641 at T=.375 and −3,920 at T=.75 versus frozen BC; all intervals included zero. Higher observed exploration does not establish better play. Retain frozen BC and the historical PPO reference; no temperature-default change or extension. [PPO.16 evidence](../../../../evidence/attention-review/ppo16.md).
 
+### 2026-12-05 - PPO.17 fixed LR and long-horizon GAE
+
+All three one-epoch, effective-65,536 arms passed exact recovery and reached 2.62–2.69M transitions. Higher MC actor LR increased drift and clipping without a resolved gameplay gain; 8,192-move GAE improved collection throughput but was a compound treatment and did not establish a gameplay advantage. All fresh cells verified offline after a reporting-only field mismatch; clocks restored. Keep frozen BC and the historical PPO reference unchanged. [PPO.17 evidence](../../../../evidence/attention-review/ppo17.md).
+
 ### 2026-12-05 - TPU.3 long-duration one-epoch attention PPO
 
 At 50,003,968 transitions, the eight-chip raw-score run improved over its frozen KBC.4 attention origin by +27,743 greedy, +24,192 at T=.5, and +15,381 at T=1 on 512 fresh paired games; all pointwise intervals excluded zero. The 50M checkpoint was also the development-selected endpoint. Preserve this checkpoint as a stronger candidate than its own origin; one training seed without a matched comparator does not establish an epoch-count effect or replace the historical CNN reference. [TPU.3 evidence](../../../../evidence/attention-review/tpu-3.md).
