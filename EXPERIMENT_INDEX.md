@@ -55,6 +55,7 @@ Ordering follows research dependencies, not filesystem timestamps. All listed di
 | TPU.1A | Colab v5e-1 correctness and component timing passed; differentiated actor dominated, 32 lanes outperformed wider rollout cells, and cold-compile budget stopped before a full PPO chunk or recovery | [Single-device TPU qualification](evidence/attention-review/tpu-1a.md) |
 | Packet PPO.14 | Exact local complete-episode recovery; 16 paired refreshes, with no established fresh-panel greedy or sampled gain for either objective | [Large-batch complete-episode PPO](evidence/attention-review/ppo14.md) |
 | Packet PPO.15 | Exact raw continuation to refresh 64 (5.37M); 512-game greedy and sampled panels did not establish replication or added improvement | [Raw continuation and pre-start closeout](evidence/attention-review/ppo15.md) |
+| Packet PPO.16 | T=.75 complete-episode PPO reached 21 refreshes; all 128-game endpoint modes finished without a resolved gain | [Higher-temperature PPO](evidence/attention-review/ppo16.md) |
 
 ## Evidence labels
 

@@ -81,3 +81,7 @@ CPU verified the exact raw PPO.14 refresh-16 state and locked the independent 51
 ### 2026-12-05 - PPO.15 exact raw continuation endpoint
 
 The authorized retry passed exact recovery and completed refresh 64 (5,372,046 transitions, 358 Adam updates per optimizer). On the new 512-game panel, refresh 16 did not replicate its earlier positive greedy estimate; refresh 64 was +32 versus BC and +2,523 versus refresh 16, both unresolved. Sampled contrasts were also unresolved. Keep frozen BC and the historical CNN reference; no extension or adoption. [PPO.15 endpoint](../../../../evidence/attention-review/ppo15.md).
+
+### 2026-12-05 - PPO.16 higher-temperature complete episodes
+
+The T=.75 raw run passed exact recovery and completed 21 refreshes (1,390,471 transitions). On 128 fresh games it changed +3,987 greedy, −641 at T=.375 and −3,920 at T=.75 versus frozen BC; all intervals included zero. Higher observed exploration does not establish better play. Retain frozen BC and the historical PPO reference; no temperature-default change or extension. [PPO.16 evidence](../../../../evidence/attention-review/ppo16.md).
