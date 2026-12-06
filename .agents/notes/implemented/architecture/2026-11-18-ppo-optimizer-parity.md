@@ -81,3 +81,7 @@ Five trained endpoints verified locally, covering four distinct full-D4 architec
 ### 2026-12-05 - TPU.4 v5e-1 measured padding and three-architecture comparison
 
 One v5e-1 run reproduced exact single-epoch recovery (197 leaves) and measured 2,765 transitions/s for the original full chunk. All three qualifying architectures favored optimizer b32 and rollout l32 among tested shapes; joint D4 failed the BF16 numerical gate before timing. Individual short-attention arrays used eight times dense logical storage under compiler tiling, not proven padded arithmetic or proportional peak-memory waste. Preserve the TPU.3 distributed reference; profile equivalent attention-layout and rematerialization candidates before adoption. [TPU.4 hardware evidence](../../../../evidence/attention-review/tpu-4-v5e.md).
+
+### 2026-12-05 - TPU.5 short-sequence attention layout on v5e-1
+
+Dense block-diagonal packing matched the reference bitwise on the tested next states and both layouts replayed all 197 leaves exactly at batches 32/128/256. It reduced full-chunk scratch by 27%/11%/10% without shrinking the largest score allocation, and reduced throughput by 1%/10%/11%; keep the original fused-QKV scorer and the TPU.3 distributed global-256 reference. Stock joint BF16 missed only the original D4 symmetry gate; FP32 attention operands passed without changing thresholds, with isolated timing only. [TPU.5 evidence](../../../../evidence/attention-review/tpu-5.md).
