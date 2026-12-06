@@ -89,3 +89,7 @@ Dense block-diagonal packing matched the reference bitwise on the tested next st
 ### 2026-12-06 - TPU.6L local compiler and attention qualification
 
 CPU-hosted virtual v5e compilation produced TPU HLO, buffer assignments and cache artifacts without accelerator execution. Selective FP32 FFN saving removed three b32 expansion clones, passed sealed CPU parity/replay, and increased PPO+Adam scratch from 207.39 to 266.34 MiB. The QKV layout moved rather than removed the paid copies; no-remat and integrated fixed-16 failed component parity. Stage only reference and selective saving for later b32/l4 qualification; preserve the TPU.3 sharded reference. [TPU.6L evidence](../../../../evidence/attention-review/tpu-6l.md).
+
+### 2026-12-06 - TPU.6 hardware qualification blocked before execution
+
+The single free v5e-1 request hit a 120-second HTTPS read timeout before confirmed assignment. Colab listed no active sessions afterwards; no upload, cache canary, isolated benchmark or learner ran, and no allocation was retried. The selective FP32 FFN arm remains unqualified on hardware; keep TPU.3 as the production reference. [TPU.6 evidence](../../../../evidence/attention-review/tpu-6.md).
