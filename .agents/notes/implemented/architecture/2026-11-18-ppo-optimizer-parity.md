@@ -85,3 +85,7 @@ One v5e-1 run reproduced exact single-epoch recovery (197 leaves) and measured 2
 ### 2026-12-05 - TPU.5 short-sequence attention layout on v5e-1
 
 Dense block-diagonal packing matched the reference bitwise on the tested next states and both layouts replayed all 197 leaves exactly at batches 32/128/256. It reduced full-chunk scratch by 27%/11%/10% without shrinking the largest score allocation, and reduced throughput by 1%/10%/11%; keep the original fused-QKV scorer and the TPU.3 distributed global-256 reference. Stock joint BF16 missed only the original D4 symmetry gate; FP32 attention operands passed without changing thresholds, with isolated timing only. [TPU.5 evidence](../../../../evidence/attention-review/tpu-5.md).
+
+### 2026-12-06 - TPU.6L local compiler and attention qualification
+
+CPU-hosted virtual v5e compilation produced TPU HLO, buffer assignments and cache artifacts without accelerator execution. Selective FP32 FFN saving removed three b32 expansion clones, passed sealed CPU parity/replay, and increased PPO+Adam scratch from 207.39 to 266.34 MiB. The QKV layout moved rather than removed the paid copies; no-remat and integrated fixed-16 failed component parity. Stage only reference and selective saving for later b32/l4 qualification; preserve the TPU.3 sharded reference. [TPU.6L evidence](../../../../evidence/attention-review/tpu-6l.md).
