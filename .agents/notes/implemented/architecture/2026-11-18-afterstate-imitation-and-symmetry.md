@@ -104,3 +104,13 @@ On the matched development panel, the wide and KBC.6 larger arms
 outscored the original at 4M; joint trailed it at 8M. These are one
 training seed per arm and not an orientation-only comparison.
 [Completed gameplay evidence](../../../../evidence/kbc67-completed-gameplay.md).
+
+### 2026-12-07 — KBC.8 continuation and matched independent attention
+
+The original actor finished 47.85M unique examples and reached 52.68M
+cumulative exposures across the pass boundary. Historical CE reached
+0.31362, but the qualified paired development gain against its frozen
+parent was unresolved. The 1.08M matched independent actor's CE fell
+between the original and joint-D4 references at equal exposure; none
+of the matched gameplay intervals resolved a gain. Preserve the
+reference choice. [KBC.8 evidence](../../../../evidence/kbc8-attention-continuation.md).
