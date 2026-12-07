@@ -105,3 +105,7 @@ The single Colab v5e-1 request timed out before confirmed allocation. Colab show
 ### 2026-12-07 - TPU.8 aligned-actor large-batch screening and Colab blockers
 
 Twenty-seven virtual v5e compiler cases supplied large-batch memory estimates; single-head PPO+Adam compiled at physical 2048 with an estimated 9.00 GiB excluding aliases, not a hardware qualification. The aligned Colab requests timed out and returned Service Unavailable, respectively; neither produced a runtime, hardware timing, or recovery receipt. No fallback or automatic retry. Keep TPU.3 unchanged. [TPU.8 aligned evidence](../../../../evidence/attention-review/tpu-8-aligned.md).
+
+### 2026-12-07 - TPU.7 reproduced eight-chip one-epoch TPU.3 throughput
+
+The original stack reproduced 26,937 transitions/s over 100 synchronized chunks. The newer stack reached 27,582/s (+2.40%) with +4.73% compiler scratch and a substantially shorter cold compiler receipt. The common-input numerical gates passed; each stack replayed all 197 leaves bitwise from nonzero Adam in a fresh process. A random matched actor measured 33,915/s over 30 chunks (no gameplay or full replay qualification). CPU policy rollout is well below the modeled break-even rate. Preserve TPU.3; this is audit evidence, not a production change. [TPU.7 evidence](../../../../evidence/attention-review/tpu-7.md).
