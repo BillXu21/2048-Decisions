@@ -97,3 +97,7 @@ The single free v5e-1 request hit a 120-second HTTPS read timeout before confirm
 ### 2026-12-06 - TPU.6 v5e-1 selective FFN saving screened and replayed
 
 The authorized v5e-1 retry removed three FFN expansion recomputation clones and accelerated isolated b32 PPO+Adam by 3.19%, but slowed the full l4/b32 learner by 2.62% and increased its scratch by 26.77%. Complete numerical parity passed and both arms replayed 197 leaves exactly in fresh processes. The hardware cache canary missed on key with compilation blocked. Keep TPU.3 unchanged; the local optimizer gain is not a deployment win. [TPU.6 measured evidence](../../../../evidence/attention-review/tpu-6-v5e.md).
+
+### 2026-12-06 - TPU.8 geometry audit blocked on v5e-1 assignment
+
+The single Colab v5e-1 request timed out before confirmed allocation. Colab showed no active sessions afterward; no bundle was uploaded, no TPU benchmark ran, and no retry or fallback was attempted. Local CPU preflight does not establish a hardware geometry recommendation. Keep the TPU.3 reference unchanged. [TPU.8 evidence](../../../../evidence/attention-review/tpu-8.md).
