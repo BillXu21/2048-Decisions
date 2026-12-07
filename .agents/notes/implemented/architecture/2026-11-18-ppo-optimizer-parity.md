@@ -10,6 +10,15 @@ Full-D4 CNN optimization dominated the measured V3 chunk. Host statistics transf
 
 Benchmark from immutable copies. Preserve exact NumPy order, float64 epoch-prefix KL stop, state/Adam/RNG, full D4 and learning configuration in the reference run. Require evidence for both speed and semantic parity for engineering replacements, and held-out learning evidence for changes to update count or minibatches.
 
+For multi-device BC, benchmark strong scaling at fixed global batch and
+weak scaling at fixed local batch against same-session one-device
+controls. Also sweep physical batch sizes independently on each architecture
+and precision, including independent one-learner-per-device controls; do
+not infer the best physical batch from an old global-batch default.
+Separate compilation, warm-up, resident updates and end-to-end loading.
+Require unchanged numerical gates and exact fresh-process recovery for
+the selected topology, precision and batch before production use.
+
 ## Consequences
 
 Reference unchanged. Fast FP32 scan rejected as exact equivalent; strict scan and bulk transfer experimental, approved only for the checked cases, not broad production parity. No architecture-specific epoch count is established. Historical owner: `ppo_benchmarks` isolated PPO throughput audit note.
@@ -109,3 +118,13 @@ Twenty-seven virtual v5e compiler cases supplied large-batch memory estimates; s
 ### 2026-12-07 - TPU.7 reproduced eight-chip one-epoch TPU.3 throughput
 
 The original stack reproduced 26,937 transitions/s over 100 synchronized chunks. The newer stack reached 27,582/s (+2.40%) with +4.73% compiler scratch and a substantially shorter cold compiler receipt. The common-input numerical gates passed; each stack replayed all 197 leaves bitwise from nonzero Adam in a fresh process. A random matched actor measured 33,915/s over 30 chunks (no gameplay or full replay qualification). CPU policy rollout is well below the modeled break-even rate. Preserve TPU.3; this is audit evidence, not a production change. [TPU.7 evidence](../../../../evidence/attention-review/tpu-7.md).
+
+### 2026-12-07 — KBC.9L local data-parallel BC
+
+The local traces isolated the FP32 shared output-bias failure mode:
+roundoff in an analytical null gradient is amplified by Adam near epsilon.
+Zeroing that gradient passed the RTX FP32 sequential-shard probe but did
+not resolve FP16 stem-gradient sign changes. The original tolerances and
+production reference remain unchanged. The same-session dual-T4 matrix
+is staged only; no cloud run or deployment was authorized.
+[KBC.9L evidence](../../../../evidence/kbc9l-local-bc-qualification.md).
