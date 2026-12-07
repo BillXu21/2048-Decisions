@@ -1,6 +1,8 @@
 # TPU.6 — v5e-1 hardware qualification attempt
 
-**Status (2026-12-06): blocked before execution.** The one Colab v5e-1 assignment request for `tpu6-qual-v5e1` hit an HTTPS **read timeout (120 s)** and exited **1**. It did not return a confirmed runtime. The server-side listings before and after showed **no active sessions**. Assignment retries were explicitly disabled (`COLAB_CLI_ASSIGN_RETRIES=0`); no second request, fallback hardware or package upload was made. There was no active runtime to stop.
+**Initial attempt (2026-12-06): blocked before execution.** The one Colab v5e-1 assignment request for `tpu6-qual-v5e1` hit an HTTPS **read timeout (120 s)** and exited **1**. It did not return a confirmed runtime. The server-side listings before and after showed **no active sessions**. Assignment retries were explicitly disabled (`COLAB_CLI_ASSIGN_RETRIES=0`); no second request, fallback hardware or package upload was made during this invocation. There was no active runtime to stop.
+
+**Later authorized retry:** see the [measured v5e-1 report](tpu-6-v5e.md) for the two-arm screen, full learner and replay results, and cache-only miss. The bullets below describe the initial attempt only.
 
 ## Scope and evidence boundary
 
@@ -9,4 +11,4 @@
 - The cache-only canary was prepared with the exact local TPU.6L minimal-fixture entry and a guard that blocks compiler fallback. A separate cache-disabled cold control was staged. Neither executed: there is **no cache hit, miss, load duration or cold-compile measurement**. The 120 s refers only to the provisioning read timeout.
 - The launcher capped execution at 30 minutes from before the assignment request and recorded no accelerator worker execution. No production training or checkpoint writes occurred. Preserve **TPU.3** as the production reference.
 
-Local handoff: `jax_experiments/tpu_qualification/TPU6.md` and `tpu6-colab-v5e1/operations.log`. The two-arm hardware screen remains pending a separately authorized allocation; do not infer a qualification verdict from this operational failure.
+Initial local handoff: `jax_experiments/tpu_qualification/TPU6.md` and `tpu6-colab-v5e1/operations.log`. Do not infer a qualification verdict from the initial operational failure.

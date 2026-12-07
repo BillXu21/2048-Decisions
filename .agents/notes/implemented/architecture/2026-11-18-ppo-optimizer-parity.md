@@ -93,3 +93,7 @@ CPU-hosted virtual v5e compilation produced TPU HLO, buffer assignments and cach
 ### 2026-12-06 - TPU.6 hardware qualification blocked before execution
 
 The single free v5e-1 request hit a 120-second HTTPS read timeout before confirmed assignment. Colab listed no active sessions afterwards; no upload, cache canary, isolated benchmark or learner ran, and no allocation was retried. The selective FP32 FFN arm remains unqualified on hardware; keep TPU.3 as the production reference. [TPU.6 evidence](../../../../evidence/attention-review/tpu-6.md).
+
+### 2026-12-06 - TPU.6 v5e-1 selective FFN saving screened and replayed
+
+The authorized v5e-1 retry removed three FFN expansion recomputation clones and accelerated isolated b32 PPO+Adam by 3.19%, but slowed the full l4/b32 learner by 2.62% and increased its scratch by 26.77%. Complete numerical parity passed and both arms replayed 197 leaves exactly in fresh processes. The hardware cache canary missed on key with compilation blocked. Keep TPU.3 unchanged; the local optimizer gain is not a deployment win. [TPU.6 measured evidence](../../../../evidence/attention-review/tpu-6-v5e.md).
