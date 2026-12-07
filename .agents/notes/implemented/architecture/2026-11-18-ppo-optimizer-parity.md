@@ -101,3 +101,7 @@ The authorized v5e-1 retry removed three FFN expansion recomputation clones and 
 ### 2026-12-06 - TPU.8 geometry audit blocked on v5e-1 assignment
 
 The single Colab v5e-1 request timed out before confirmed allocation. Colab showed no active sessions afterward; no bundle was uploaded, no TPU benchmark ran, and no retry or fallback was attempted. Local CPU preflight does not establish a hardware geometry recommendation. Keep the TPU.3 reference unchanged. [TPU.8 evidence](../../../../evidence/attention-review/tpu-8.md).
+
+### 2026-12-07 - TPU.8 aligned-actor large-batch screening and Colab blockers
+
+Twenty-seven virtual v5e compiler cases supplied large-batch memory estimates; single-head PPO+Adam compiled at physical 2048 with an estimated 9.00 GiB excluding aliases, not a hardware qualification. The aligned Colab requests timed out and returned Service Unavailable, respectively; neither produced a runtime, hardware timing, or recovery receipt. No fallback or automatic retry. Keep TPU.3 unchanged. [TPU.8 aligned evidence](../../../../evidence/attention-review/tpu-8-aligned.md).
