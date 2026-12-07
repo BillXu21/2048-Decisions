@@ -95,3 +95,12 @@ KBC.7 gameplay calibration timed out, so those scores are diagnostic only.
 Keep the continuation as a frozen candidate; do not change the governing
 scorer choice from the exploratory results.
 [KBC.6–7 evidence](../../../../evidence/kbc6-kbc7-attention-bc.md).
+
+### 2026-12-06 — KBC.6–7 gameplay follow-up
+
+All 33 frozen-actor panels completed, with exact same-T4 control replay
+and exact reproduction of the previously diagnostic KBC.7 games.
+On the matched development panel, the wide and KBC.6 larger arms
+outscored the original at 4M; joint trailed it at 8M. These are one
+training seed per arm and not an orientation-only comparison.
+[Completed gameplay evidence](../../../../evidence/kbc67-completed-gameplay.md).
