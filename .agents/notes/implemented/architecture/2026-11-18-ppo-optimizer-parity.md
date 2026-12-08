@@ -128,3 +128,14 @@ not resolve FP16 stem-gradient sign changes. The original tolerances and
 production reference remain unchanged. The same-session dual-T4 matrix
 is staged only; no cloud run or deployment was authorized.
 [KBC.9L evidence](../../../../evidence/kbc9l-local-bc-qualification.md).
+
+### 2026-12-07 — KBC.9L dual-T4 qualification
+
+The unchanged T4 replay reproduced the archived global-256 failure and
+identified the shared scalar head bias as its offending coordinate.
+With that null derivative zeroed, the three FP32 models passed
+global-256 numerical and fresh-process recovery gates, measuring
+724–772 end-to-end decisions/s. Distributed FP16 remained outside the
+unchanged numerical gate despite exact recovery. Faster FP32 shapes
+require exact recovery at their own shapes before use. No production
+training or promotion. [Measured T4 evidence](../../../../evidence/kbc9l-dual-t4-qualification.md).
