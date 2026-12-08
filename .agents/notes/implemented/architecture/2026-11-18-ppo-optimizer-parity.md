@@ -159,3 +159,7 @@ One separately authorized free v5e-1 request with the unchanged v2 bundle hit th
 ### 2026-12-08 - TPU.12 v2 request at 06:35 UTC timed out at Colab assignment
 
 One separately authorized free v5e-1 request used the unchanged v2 bundle and hit the 120-second read timeout (exit 1). The final server check found no active sessions. No upload, TPU execution, retry, fallback, or Kaggle submission occurred. Native hardware qualification remains blocked and TPU.3 is unchanged. [TPU.12 evidence](../../../../evidence/attention-review/tpu-12.md).
+
+### 2026-12-08 - TPU.13 native-orientation qualification submitted to Kaggle
+
+One private v5e-8 version was accepted under a 14,400-second cap after verifying 18.75 TPU quota hours and the final original KBC.8 identity. The sealed local packet passed two-virtual-rank reduction, clipping, and 197-leaf fresh-process recovery from nonzero Adam. Physical gates, fallback, training, endpoint games, and consumption remain pending; TPU.3 is unchanged and no resubmission is authorized. [TPU.13 evidence](../../../../evidence/attention-review/tpu-13.md).
