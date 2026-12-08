@@ -163,3 +163,7 @@ One separately authorized free v5e-1 request used the unchanged v2 bundle and hi
 ### 2026-12-08 - TPU.13 native-orientation qualification submitted to Kaggle
 
 One private v5e-8 version was accepted under a 14,400-second cap after verifying 18.75 TPU quota hours and the final original KBC.8 identity. The sealed local packet passed two-virtual-rank reduction, clipping, and 197-leaf fresh-process recovery from nonzero Adam. Physical gates, fallback, training, endpoint games, and consumption remain pending; TPU.3 is unchanged and no resubmission is authorized. [TPU.13 evidence](../../../../evidence/attention-review/tpu-13.md).
+
+### 2026-12-08 - TPU.13 still queued after the read-only monitor timed out
+
+At 17:19 UTC Kaggle still reported the sole `/1` version queued, about 9 h 48 min after submission, with no run log and no observed TPU quota change. No hardware gates, training, evaluation, or artifact verification can be credited; the original version was left queued without cancellation or resubmission. TPU.3 is unchanged. [TPU.13 queue evidence](../../../../evidence/attention-review/tpu-13.md).

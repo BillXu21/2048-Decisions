@@ -17,3 +17,9 @@
 - The packet keeps the one-epoch, raw merge reward `/128`, γ=1, λ=.98, actor clip `.5`, ratio `[.85,1.15]`, KL-prefix `.02` and critic LR `3e-4` PPO contract. It seals milestones and periodic recovery state while training, and retains completed files on bounded failures. The read-only monitor downloads the pinned version and independently checks file hashes, checkpoint and replay receipts, training counters, and paired endpoint score intervals.
 
 **Pending:** physical precision, geometry, throughput, fallback, calibration, training, fresh games, independent verification of remote artifacts, and actual TPU consumption. The accepted submission does not change the implemented TPU.3 decision.
+
+## 2026-12-08 17:19 UTC — still queued
+
+- The local read-only monitor timed out without a terminal receipt. A separate read-only check of **the same `/1` version** returned `KernelWorkerStatus.QUEUED` about **9 h 48 min after submission**. Kaggle returned no run log.
+- TPU quota was unchanged at **1.25 h used / 18.75 h remaining** at Kaggle's reported precision. There is no evidence of accelerator allocation, hardware qualification, training, or downloadable results. This is a queue blocker, not a numerical or learning result.
+- The original version remains queued. No cancellation, resubmission, or Colab request was made; TPU.3 remains unchanged.
