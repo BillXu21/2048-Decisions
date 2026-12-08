@@ -155,3 +155,7 @@ One separately authorized free v5e-1 request used the unchanged verified v2 bund
 ### 2026-12-08 - TPU.12 v2 request at 05:36 UTC timed out at Colab assignment
 
 One separately authorized free v5e-1 request with the unchanged v2 bundle hit the 120-second read timeout (exit 1). The final server check found no active sessions. No upload, TPU execution, retry, fallback or Kaggle submission occurred. Native hardware qualification remains blocked and TPU.3 is unchanged. [TPU.12 evidence](../../../../evidence/attention-review/tpu-12.md).
+
+### 2026-12-08 - TPU.12 v2 request at 06:35 UTC timed out at Colab assignment
+
+One separately authorized free v5e-1 request used the unchanged v2 bundle and hit the 120-second read timeout (exit 1). The final server check found no active sessions. No upload, TPU execution, retry, fallback, or Kaggle submission occurred. Native hardware qualification remains blocked and TPU.3 is unchanged. [TPU.12 evidence](../../../../evidence/attention-review/tpu-12.md).
