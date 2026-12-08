@@ -143,3 +143,7 @@ training or promotion. [Measured T4 evidence](../../../../evidence/kbc9l-dual-t4
 ### 2026-12-08 - TPU.12 combined native-orientation audit blocked at Colab allocation
 
 The sealed combined packet verified all 13 virtual checks and the 197-leaf native FP32 CPU replay from nonzero Adam. Its one free v5e-1 assignment request hit a 120-second read timeout; the final server check found no active session. No upload, runtime benchmark, hardware recovery, retry, fallback, or Kaggle submission occurred. Native BF16 remains unqualified and TPU.3 remains unchanged. [TPU.12 evidence](../../../../evidence/attention-review/tpu-12.md).
+
+### 2026-12-08 - TPU.12 v2 retry timed out before Colab assignment
+
+The separately authorized 03:14 UTC v5e-1 request used the v2 bundle with explicit highest FP32 actor precision. It hit the 120-second read timeout (exit 1), and the final server check found no active sessions. No upload, hardware execution, retry, fallback or production change occurred. TPU.3 and the Kaggle campaign remain untouched. [Updated TPU.12 evidence](../../../../evidence/attention-review/tpu-12.md).
