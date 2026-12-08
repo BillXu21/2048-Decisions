@@ -139,3 +139,7 @@ global-256 numerical and fresh-process recovery gates, measuring
 unchanged numerical gate despite exact recovery. Faster FP32 shapes
 require exact recovery at their own shapes before use. No production
 training or promotion. [Measured T4 evidence](../../../../evidence/kbc9l-dual-t4-qualification.md).
+
+### 2026-12-08 - TPU.12 combined native-orientation audit blocked at Colab allocation
+
+The sealed combined packet verified all 13 virtual checks and the 197-leaf native FP32 CPU replay from nonzero Adam. Its one free v5e-1 assignment request hit a 120-second read timeout; the final server check found no active session. No upload, runtime benchmark, hardware recovery, retry, fallback, or Kaggle submission occurred. Native BF16 remains unqualified and TPU.3 remains unchanged. [TPU.12 evidence](../../../../evidence/attention-review/tpu-12.md).
