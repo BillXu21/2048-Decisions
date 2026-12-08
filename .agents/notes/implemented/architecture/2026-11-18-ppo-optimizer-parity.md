@@ -167,3 +167,7 @@ One private v5e-8 version was accepted under a 14,400-second cap after verifying
 ### 2026-12-08 - TPU.13 still queued after the read-only monitor timed out
 
 At 17:19 UTC Kaggle still reported the sole `/1` version queued, about 9 h 48 min after submission, with no run log and no observed TPU quota change. No hardware gates, training, evaluation, or artifact verification can be credited; the original version was left queued without cancellation or resubmission. TPU.3 is unchanged. [TPU.13 queue evidence](../../../../evidence/attention-review/tpu-13.md).
+
+### 2026-12-08 - TPU.13 finished calibration-gated with no production
+
+The sole Kaggle v5e-8 run exported 34 independently verified files in 623 s (+0.18 h on the account TPU meter). Full-D4 FP32 alone passed engineering qualification, including 197-leaf fresh replay and 15,377 synchronized transitions/s. Native mixed modes failed unchanged score gates; native FP32 passed numerical checks but timed out before throughput/replay. Frozen native scored far below full D4 on 64 paired development games. No tested full-D4 temperature passed both gates, so no production or held-out evaluation ran. TPU.3 remains unchanged. [TPU.13 terminal evidence](../../../../evidence/attention-review/tpu-13.md#terminal-result--engineering-fallback-passed-no-production).
