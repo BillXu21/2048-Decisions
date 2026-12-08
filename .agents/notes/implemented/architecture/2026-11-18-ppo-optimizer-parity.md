@@ -171,3 +171,7 @@ At 17:19 UTC Kaggle still reported the sole `/1` version queued, about 9 h 48 mi
 ### 2026-12-08 - TPU.13 finished calibration-gated with no production
 
 The sole Kaggle v5e-8 run exported 34 independently verified files in 623 s (+0.18 h on the account TPU meter). Full-D4 FP32 alone passed engineering qualification, including 197-leaf fresh replay and 15,377 synchronized transitions/s. Native mixed modes failed unchanged score gates; native FP32 passed numerical checks but timed out before throughput/replay. Frozen native scored far below full D4 on 64 paired development games. No tested full-D4 temperature passed both gates, so no production or held-out evaluation ran. TPU.3 remains unchanged. [TPU.13 terminal evidence](../../../../evidence/attention-review/tpu-13.md#terminal-result--engineering-fallback-passed-no-production).
+
+### 2026-12-08 - TPU.14 fixed full-D4 FP32 production campaign submitted
+
+One private v5e-8 version was accepted under a four-hour cap with 18.57 TPU quota hours remaining. It reuses the verified TPU.13 full-D4 FP32 geometry and final KBC.8 actor, with `.30/.35/.40/.45` development trials and the prescribed `.25` fallback; numerical, critic, LR and exact-recovery gates still precede training. No alternative execution or training arm was submitted. TPU.14 hardware results are pending and TPU.3 is unchanged. [TPU.14 submission evidence](../../../../evidence/attention-review/tpu-14.md).
