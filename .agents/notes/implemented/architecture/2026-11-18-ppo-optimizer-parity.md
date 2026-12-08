@@ -147,3 +147,7 @@ The sealed combined packet verified all 13 virtual checks and the 197-leaf nativ
 ### 2026-12-08 - TPU.12 v2 retry timed out before Colab assignment
 
 The separately authorized 03:14 UTC v5e-1 request used the v2 bundle with explicit highest FP32 actor precision. It hit the 120-second read timeout (exit 1), and the final server check found no active sessions. No upload, hardware execution, retry, fallback or production change occurred. TPU.3 and the Kaggle campaign remain untouched. [Updated TPU.12 evidence](../../../../evidence/attention-review/tpu-12.md).
+
+### 2026-12-08 - TPU.12 v2 request at 04:38 UTC blocked before assignment
+
+One separately authorized free v5e-1 request used the unchanged verified v2 bundle and hit the 120-second read timeout (exit 1). The final server check found no active sessions. No bundle upload, hardware timing or recovery, retry, fallback, or Kaggle submission. TPU.3 remains unchanged. [TPU.12 evidence](../../../../evidence/attention-review/tpu-12.md).
