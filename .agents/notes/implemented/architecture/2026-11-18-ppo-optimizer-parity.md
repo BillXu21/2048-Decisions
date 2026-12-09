@@ -209,3 +209,7 @@ submission. [Retry receipt](../../../../evidence/attention-review/tpu-15.md#sepa
 ### 2026-12-09 — PPO.18L full-D4 long-run learning and optimizer audit
 
 TPU.14's sealed counters cover 44,297 online completions: early dip, then higher late mean score; fixed-board origin KL reached .369 at the final checkpoint despite low within-chunk KL. `2e-6` missed the three-seed post-chunk cap on one seed. Five CPU checkpoint probes preserved nonzero Adam and separated LR from clipping; final critic gradients were concentrated on high-residual rows, and simple unit scaling or Huber did not establish a fix. Retain the reference recipe; recommend an isolated, matched LR trial rather than combine treatments. No GPU, cloud, production change, or TPU.16 submission. [PPO.18L evidence](../../../../evidence/attention-review/ppo18l.md).
+
+### 2026-12-09 — TPU.15 rapid 60-minute Colab request blocked at allocation
+
+The sole newly authorized v5e-1 request at 22:50:46 UTC used the unchanged sealed TPU.15 bundle and no retries. Assignment hit a 120-second read timeout (exit 1); the server reported no active sessions afterward. No upload, BC or PPO execution, hardware recovery, throughput, precision result, or projection exists. No fallback, Kaggle submission, or production change. [Verified operations evidence](../../../../evidence/attention-review/tpu-15.md#rapid-qualification-request--2026-12-09-225046-utc).

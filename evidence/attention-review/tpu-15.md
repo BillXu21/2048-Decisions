@@ -69,3 +69,24 @@ folder already existed; it did not count as an allocation request.
 No inputs uploaded, no TPU code ran, and no further retry, fallback,
 or Kaggle submission occurred. Local receipt:
 `jax_experiments/tpu_qualification/tpu15-colab-v5e1-20261209-201731/operations.log`.
+
+## Rapid qualification request — 2026-12-09 22:50:46 UTC
+
+**Blocked before hardware assignment.** The sole newly authorized Colab
+v5e-1 request ran with retries disabled and a 60-minute hard deadline.
+The assignment endpoint again returned a **120-second read timeout**
+(CLI exit **1**). The read-only checks immediately before and after
+both reported **no active sessions**. This is an allocation failure,
+not a TPU numerical, compilation, or throughput result.
+
+The refreshed 112-member source bundle (`d82454b9…`), archived KBC.11
+actor and continuation state, and Yeth archive were verified locally
+and unchanged. The rapid driver reserves longer native anchor/replay
+windows and seals completed phase receipts incrementally, but **never
+ran remotely**. No upload, BC/PPO measurement, optimizer update,
+hardware replay, BF16 result, or eight-chip projection exists for this
+attempt. No fallback, resubmission, Kaggle run, or production change.
+
+Verified local operations receipt:
+`jax_experiments/tpu_qualification/tpu15-colab-v5e1-rapid-20261209-225038/operations.log`,
+SHA-256 `e80a207e96a923783a43f37709c6a7834db1d5f8a84d437af610c48641e2b203`.
