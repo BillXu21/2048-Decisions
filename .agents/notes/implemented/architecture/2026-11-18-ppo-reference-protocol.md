@@ -93,3 +93,7 @@ All three one-epoch, effective-65,536 arms passed exact recovery and reached 2.6
 ### 2026-12-05 - TPU.3 long-duration one-epoch attention PPO
 
 At 50,003,968 transitions, the eight-chip raw-score run improved over its frozen KBC.4 attention origin by +27,743 greedy, +24,192 at T=.5, and +15,381 at T=1 on 512 fresh paired games; all pointwise intervals excluded zero. The 50M checkpoint was also the development-selected endpoint. Preserve this checkpoint as a stronger candidate than its own origin; one training seed without a matched comparator does not establish an epoch-count effect or replace the historical CNN reference. [TPU.3 evidence](../../../../evidence/attention-review/tpu-3.md).
+
+### 2026-12-09 — PPO.18L reward and critic checks on stronger policies
+
+Bounded CPU tapes from TPU.14 and KBC.11 verified terminal telescopes, rare multi-tile/max events, and dense but usually tiny late log-quadratic increments. Higher common-board critic explained variance did not establish better held-out short action rankings; unit rescaling did not demonstrate stabilization or comparative policy learning. Retain raw merge reward, isolate GAE and any future objective ablation, and do not promote a reward from these four-game cohorts. [PPO.18L evidence](../../../../evidence/attention-review/ppo18l.md#same-trajectory-reward-audit-on-stronger-actors).

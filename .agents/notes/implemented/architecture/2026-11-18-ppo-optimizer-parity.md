@@ -205,3 +205,7 @@ The one separately authorized v5e-1 request again hit a 120-second
 assignment timeout; Colab showed no active session afterward. No
 upload, hardware execution, further retry, fallback, or Kaggle
 submission. [Retry receipt](../../../../evidence/attention-review/tpu-15.md#separately-authorized-colab-retry--2026-12-09-201745-utc).
+
+### 2026-12-09 — PPO.18L full-D4 long-run learning and optimizer audit
+
+TPU.14's sealed counters cover 44,297 online completions: early dip, then higher late mean score; fixed-board origin KL reached .369 at the final checkpoint despite low within-chunk KL. `2e-6` missed the three-seed post-chunk cap on one seed. Five CPU checkpoint probes preserved nonzero Adam and separated LR from clipping; final critic gradients were concentrated on high-residual rows, and simple unit scaling or Huber did not establish a fix. Retain the reference recipe; recommend an isolated, matched LR trial rather than combine treatments. No GPU, cloud, production change, or TPU.16 submission. [PPO.18L evidence](../../../../evidence/attention-review/ppo18l.md).
