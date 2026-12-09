@@ -175,3 +175,14 @@ The sole Kaggle v5e-8 run exported 34 independently verified files in 623 s (+0.
 ### 2026-12-08 - TPU.14 fixed full-D4 FP32 production campaign submitted
 
 One private v5e-8 version was accepted under a four-hour cap with 18.57 TPU quota hours remaining. It reuses the verified TPU.13 full-D4 FP32 geometry and final KBC.8 actor, with `.30/.35/.40/.45` development trials and the prescribed `.25` fallback; numerical, critic, LR and exact-recovery gates still precede training. No alternative execution or training arm was submitted. TPU.14 hardware results are pending and TPU.3 is unchanged. [TPU.14 submission evidence](../../../../evidence/attention-review/tpu-14.md).
+
+### 2026-12-09 — TPU.15 adapted native BC/PPO blocked at Colab assignment
+
+The only v5e-1 request timed out before a session was confirmed; the
+server showed no active sessions afterward. Local FP32 proof restored
+the sealed KBC.11 Adam and scheduler across the pass boundary and
+passed two-logical-CPU exact recovery. No TPU execution, timing,
+retry, or Kaggle submission occurred. The BC→PPO notebook is staged
+disabled; require actual eight-chip numerical and recovery evidence
+before production. TPU.3 is unchanged.
+[TPU.15 evidence](../../../../evidence/attention-review/tpu-15.md).
