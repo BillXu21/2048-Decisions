@@ -114,3 +114,12 @@ parent was unresolved. The 1.08M matched independent actor's CE fell
 between the original and joint-D4 references at equal exposure; none
 of the matched gameplay intervals resolved a gain. Preserve the
 reference choice. [KBC.8 evidence](../../../../evidence/kbc8-attention-continuation.md).
+
+### 2026-12-09 — KBC.11 native-view BC adaptation
+
+One full eligible pass of native-only expert BC raised native greedy
+score from 2,874 to 49,667 on the locked 256-game panel, while full-D4
+score fell from 80,651 to 69,360. Both paired changes resolved on game
+seeds; neither is replication over training seeds. Keep the native
+candidate separate and retain the frozen KBC.8 full-D4 reference.
+[KBC.11 evidence](../../../../evidence/kbc11-native-bc.md).
