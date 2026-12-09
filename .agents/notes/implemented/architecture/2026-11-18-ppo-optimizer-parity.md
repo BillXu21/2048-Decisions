@@ -194,3 +194,7 @@ The unchanged sealed packet's one v5e-1 request at 14:57 UTC again hit a
 No upload, hardware execution, further retry, fallback, or Kaggle
 submission. No qualification status changed.
 [Retry receipt](../../../../evidence/attention-review/tpu-15.md#separately-authorized-colab-retry--2026-12-09-145728-utc).
+
+### 2026-12-09 - TPU.14 production and locked 512-game evaluation verified
+
+The sole v5e-8 run selected `.45` and actor LR `1e-6`, passed calibrated reduction/density gates and 197-leaf fresh replay, then trained full-D4 FP32 for three hours from final KBC.8 weights with fresh PPO Adam. It completed 162,209,792 transitions and 633,632 updates at 15,019 training-wall transitions/s. All 169 files and reached milestones verified; 512 paired fresh games per mode showed +38,404 greedy / +20,816 sampled versus KBC.8 and +27,320 / +16,174 versus final TPU.3, with all four intervals above zero. TPU.3 remains the unchanged historical reference; no resubmission. [TPU.14 results](../../../../evidence/attention-review/tpu-14.md#2026-12-09--production-complete-and-independently-verified).
