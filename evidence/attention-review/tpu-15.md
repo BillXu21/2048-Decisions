@@ -58,3 +58,14 @@ The Colab assignment endpoint again hit its **120-second** read timeout
 No upload or compute took place. No further retry, fallback, or Kaggle
 submission was made. Local receipt:
 `jax_experiments/tpu_qualification/tpu15-colab-v5e1-retry/operations.log`.
+
+## Separately authorized Colab retry — 2026-12-09 20:17:45 UTC
+
+One v5e-1 assignment request using the refreshed sealed qualification
+bundle (`d82454b9…`) hit the same **120-second** read timeout (CLI exit 1).
+Colab confirmed **no active sessions** afterward. The earlier launcher
+invocation stopped before contacting Colab because its local receipt
+folder already existed; it did not count as an allocation request.
+No inputs uploaded, no TPU code ran, and no further retry, fallback,
+or Kaggle submission occurred. Local receipt:
+`jax_experiments/tpu_qualification/tpu15-colab-v5e1-20261209-201731/operations.log`.
