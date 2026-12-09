@@ -49,3 +49,12 @@ Kaggle path requires separate authorization and actual **eight-chip**
 numerics and recovery before any training. Neither the TPU.3 reference
 nor the frozen KBC.11 checkpoint is changed. Broader TPU.12 architecture
 work was out of scope for this allocation.
+
+## Separately authorized Colab retry — 2026-12-09 14:57:28 UTC
+
+The unchanged sealed TPU.15 bundle was used for one more v5e-1 request.
+The Colab assignment endpoint again hit its **120-second** read timeout
+(CLI exit 1), and the post-request server check showed **no active sessions**.
+No upload or compute took place. No further retry, fallback, or Kaggle
+submission was made. Local receipt:
+`jax_experiments/tpu_qualification/tpu15-colab-v5e1-retry/operations.log`.

@@ -186,3 +186,11 @@ retry, or Kaggle submission occurred. The BC→PPO notebook is staged
 disabled; require actual eight-chip numerical and recovery evidence
 before production. TPU.3 is unchanged.
 [TPU.15 evidence](../../../../evidence/attention-review/tpu-15.md).
+
+### 2026-12-09 — TPU.15 separately authorized Colab retry
+
+The unchanged sealed packet's one v5e-1 request at 14:57 UTC again hit a
+120-second assignment read timeout, and no active session remained.
+No upload, hardware execution, further retry, fallback, or Kaggle
+submission. No qualification status changed.
+[Retry receipt](../../../../evidence/attention-review/tpu-15.md#separately-authorized-colab-retry--2026-12-09-145728-utc).
