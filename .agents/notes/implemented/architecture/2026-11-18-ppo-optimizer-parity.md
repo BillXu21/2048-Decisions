@@ -241,3 +241,7 @@ Kaggle v1 passed the unchanged physical reference replay (197 exact leaves) but 
 ### 2026-12-11 — TPU.17 fixed reward, GAE and optimizer packet locally verified and submitted
 
 The user replaced adaptive long training with fixed 50M treatment comparisons and budgeted A/H/I/J critic-stability extensions. The sealed v4 WSL miniature verified all ten treatment replays, real mixed Muon/Muon updates, sequential owner exits, candidate failure isolation, async-to-sync publication and budgeted shutdown across 190 artifacts. One six-hour-cap private v5e-8 notebook version was accepted; physical and endpoint results remain pending. No winner promotion or automatic resubmission. [Fixed experiment and receipt](../../../../evidence/attention-review/tpu-17-fixed-experiment.md).
+
+### 2026-12-12 — Native FP32 split scheduling CPU screen and virtual v5e-8 compile
+
+On a separate fixed-v4 raw Adam fixture, the kept-activation split step with a late device KL guard measured 29.961 → 11.869 s median synchronized per matched 4,096-row chunk (six WSL CPU pairs). Forward and tape exact; cross-schedule learner numerical, within-candidate fresh replay 216/216 exact including metrics. Gradient packing, combined sharded Adam and whole-step conditional screens did not improve CPU throughput. Retain only the late-guard combination for physical screening. Virtual v5e-8 compilation passed; no physical speed claim or production change. [Evidence and minimum gate](../../../../evidence/attention-review/native-fp32-schedule.md).
