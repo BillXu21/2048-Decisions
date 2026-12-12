@@ -97,3 +97,7 @@ At 50,003,968 transitions, the eight-chip raw-score run improved over its frozen
 ### 2026-12-09 — PPO.18L reward and critic checks on stronger policies
 
 Bounded CPU tapes from TPU.14 and KBC.11 verified terminal telescopes, rare multi-tile/max events, and dense but usually tiny late log-quadratic increments. Higher common-board critic explained variance did not establish better held-out short action rankings; unit rescaling did not demonstrate stabilization or comparative policy learning. Retain raw merge reward, isolate GAE and any future objective ablation, and do not promote a reward from these four-game cohorts. [PPO.18L evidence](../../../../evidence/attention-review/ppo18l.md#same-trajectory-reward-audit-on-stronger-actors).
+
+### 2026-12-12 — TPU.17 matched raw, multi-tile, GAE and bounded-critic results
+
+At 50,003,968 native FP32 transitions per arm, multi-tile versus raw averaged −7,039 greedy / −6,096 sampled, and λ=1 versus .98 averaged −7,763 / −12,629 across the other factor. All four pointwise paired 95% intervals excluded zero. Bounded terminal utility recovered 6,666 greedy versus signed multi at λ=1, with sampled change unresolved. Better fixed-BC return error did not consistently predict better gameplay. Keep raw/.98 as control; one training seed, no bounded .98 cell or locked terminal utility. [Contrasts, confidence intervals and curves](../../../../evidence/attention-review/tpu-17-results/gameplay.md).
