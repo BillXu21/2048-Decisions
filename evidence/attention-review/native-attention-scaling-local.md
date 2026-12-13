@@ -75,15 +75,24 @@ tracing. A Windows CPU check (JAX 0.11.1 / Optax 0.2.8) executed one
 4,096-transition, global-512 chunk with eight updates and diagnostics.
 This is neither TPU memory evidence nor a throughput result.
 
-Separate primary and secondary allocations are required. The CPU-only
-supervisor reaps the owner, verifies all 42 milestone exports and
-evaluations, and hashes closed files twice. The primary notebook must
-finish; recover externally, check the independent manifest pin and
-rehash again before mounting a read-only copy for scaling. A synthetic
-manifest test rejected tampering, and an injected nonzero optional worker
-exit stopped the secondary controller normally without changing the
-primary inventory. This does not guarantee survival of unpublished files
-after a fatal notebook termination.
+**Execution revision, 2026-12-13:** the earlier separate-allocation
+requirement now applies only to extended exploration. After all primary
+exports and evaluations, the CPU-only supervisor reaps the owner, checks
+all 42 milestone receipts, hashes the closed files twice and publishes
+the standalone primary manifest. It verifies the manifest, copies the
+Adam endpoint to disposable storage and launches bounded workers in the
+same allocation, then verifies the primary again. No worker receives
+the primary directory. Recover the completed output externally against
+the independent pin. A local manifest alone cannot protect unpublished
+files after a fatal notebook termination.
+
+Alternate batches 256/512/1024 and rollout lanes 4/16/32; these are caps,
+not required endpoints. Reserve 600 seconds for shutdown, cap optional
+work at 1,800 seconds and each worker at 300 seconds. Require at least
+50% allocator headroom. Stop on missing telemetry, unsafe memory estimates
+or worker failure. Synthetic tests covered disposable copies, low time,
+memory refusal, worker failure and post-publication tampering. Physical
+reacquisition is untested.
 
 Scaling first isolates optimizer work on a fixed 16,384-row tape and
 rollout work at batch 256. Escalation requires allocator telemetry,
@@ -92,3 +101,24 @@ and LR checks. The optional matched pilot uses the same completed state,
 fresh evaluation seeds and both data and time comparisons. No throughput-only
 promotion. Physical admission, recovery, memory, 100M results and scaling
 performance remain unmeasured.
+
+## Read-only follow-up on the earlier screen
+
+From update 16 to 32 at the historical CNN rate, probe the same 128
+BC boards. Retention is the norm of the sum divided by the sum of norms
+of individual fixed-return regression gradients at update 32. It is not
+the gradient of the actual PPO tape. Prediction changes apply the critic
+weights first, then refresh detached actor scores, in 12,800-point units.
+
+| Critic | Gradient retained | Critic-driven RMS | Actor-feature RMS | Relative critic move |
+|---|---:|---:|---:|---:|
+| Adam |48.49%|.48561|1.82e−6|1.221%|
+| Muon |45.68%|.64205|1.77e−6|4.110%|
+| AdamW |47.76%|.47166|1.74e−6|1.223%|
+| MuonW |45.68%|.64202|1.86e−6|4.110%|
+
+In this short interval, actor-feature drift was negligible next to
+critic movement. The sampled actor moved about .0165% in all four arms.
+These are actual endpoint differences, not accumulated step lengths.
+The investigations also accept independently verified recovered
+milestones and run outside the primary training path.
