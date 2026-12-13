@@ -37,7 +37,8 @@ divide `1024L`. The full state is replicated; environments are sharded.
   momentum buffer. Other entries have two Adam moments. Its optimizer
   occupies 4,624,412 bytes including scalar state. Critic Muon routes
   808,704 entries (HWIO stem, eight block matrices and hidden), giving
-  3,283,996 optimizer bytes. Adam uses two moments for all critic leaves.
+  3,283,996 optimizer bytes. Adam uses two moments for all critic leaves
+  (6,518,796 bytes, 17.70 MiB total logical state with actor Muon).
   A Muon worker does **not** necessarily have a larger persistent state:
   Newton–Schulz uses temporary Gram/product buffers. For example, the
   2,056×192 hidden matrix has a 192×192 short-side Gram. Five iterations
@@ -81,6 +82,24 @@ diagnostic outputs. Neither is a substitute for the fused `chunk`.
 | M/M | tape | 256 | 32 | 26.33 | 37.34 |
 | M/M | tape | 256 | 128 | 80.08 | 101.36 |
 | M/M | tape | 256 | 512 | 839.23 | 901.65 |
+| M/A | chunk | 256 | 4 | 47.50 | 85.46 |
+| M/A | chunk | 1,024 | 128 | 258.33 | 296.28 |
+| M/A | chunk | 1,024 | 512 | 870.94 | 908.96 |
+| M/A | batch | 2,048 | 16 | 424.69 | 464.06 |
+| M/A | batch | 8,192 | 16 | 1,596.23 | 1,635.60 |
+| M/A | batch | 16,384 | 16 | 3,074.53 | 3,113.89 |
+| M/A | tape | 256 | 256 | 327.46 | 362.46 |
+
+The seven M/A cross-checks came after the initial M/M estimate. All
+fit inside the same planning envelope. At B=16,384 M/M required 2.13
+MiB more temporary space but **4.27 MiB less total** than M/A. At the
+primary geometry M/M used 6.07 MiB less total. The extra Newton–Schulz
+scratch did not outweigh the saved second moments in these programs.
+The M/A fixed-tape slope was 1.53 MiB per local row from 256→1,024
+local, then 1.44 from 1,024→2,048. Host lowering + compilation ranged
+from 20 to 155 seconds across all 15 samples; this does not predict
+TPU compilation time. The CPU-only virtual topology emitted hostname
+and huge-page warnings; each listed executable returned memory analysis.
 
 ## Capacity estimates, not launch targets
 
