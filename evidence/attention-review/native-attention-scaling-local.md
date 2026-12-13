@@ -1,0 +1,94 @@
+# Native attention critic and scaling — local qualification, 2026-12-13
+
+**Local only.** No new cloud allocation or submission. The earlier
+[TPU.17 v2 study](tpu-17-results/README.md) supplies the historical
+eight-view CNN results. Its G recovery passed local full-state loading:
+50,003,968 transitions, 12,208 chunks, 195,328 updates in both actor
+optimizer groups and the critic. Continuing it to 100,003,840 requires
+12,207 new chunks. This is a planned continuation, not a measured endpoint.
+
+## What is being compared
+
+One native single-view pre-action critic, independent from the actor:
+128-wide convolution, absolute positions, two four-head pre-LN blocks,
+ordered flattening, detached score and legality features, 192 hidden
+units, RMS-normalized readout. No orientation augmentation or symmetry
+constraint. All arms use the continued-BC TPU.16 actor, original TPU.17
+G/I actor Muon settings, raw reward, γ=1, λ=.98, T=.5, FP32, 8×4×128,
+one epoch, global batch 256. Critic Adam vs Muon crossed with no decay
+vs kernel-only shrink of 3×10⁻⁶ per accepted update, after rate scaling.
+Each arm targets 100M. G and I are the actor-matched historical controls
+for the unregularized pair. No actor-matched historical W controls.
+The comparison changes orientation, normalization and architecture
+together. Do not credit attention alone or divide CPU by TPU rates.
+
+The archived holdout is used directly. Fitting rows were reconstructed
+with the TPU.17 protocol: 64 games, seed 17170000, every fourth held
+out, 512 shared Adam updates of 128 rows. CPU matched 62/64 game
+lengths but only four resampled boards at identical indices. The data
+are not bitwise identical. On the 1,024 archived BC rows the initial
+attention RMSE was 31,499 points vs 28,432 historical CNN. Parameter
+Jacobian RMS on 128 rows was 41.62 vs 18.69. The attention readout
+accounted for 11.1% of squared sensitivity; fixing its RMS to ~1 did not
+prevent large backbone sensitivity.
+
+## Earlier CPU integration screen, before independent calibration
+
+WSL Ubuntu, JAX 0.11.2 / Optax 0.2.9, eight logical CPU devices.
+One warmed chunk followed by four rotating synchronized repeats per
+arm from common state. Wall includes the learner audit, not compilation,
+serialization or evaluation. A separate continuation reached 32 updates
+(8,192 unique training transitions). Muon arms used the historical CNN
+critic rate here; these are not outcomes at a newly admitted rate.
+
+| Critic | Sync / audited transitions/s | BC RMSE | Jacobian RMS | Greedy / T=.5 |
+|---|---:|---:|---:|---:|
+| Adam |230.57 / 230.51|33,201|17.70|49,087 / 41,509|
+| Muon |211.75 / 211.70|33,365|18.84|48,594 / 40,254|
+| AdamW |227.65 / 227.57|33,071|17.64|49,087 / 41,509|
+| MuonW |213.51 / 213.47|33,365|18.84|48,594 / 40,254|
+
+All 1,012 fresh-process recovery leaves were exact. Sixteen paired games
+per mode; Muon minus Adam −493 [−1,449, 0] greedy and −1,256 [−3,778, 48]
+sampled. Early returns remained substantially overpredicted. No winner.
+
+## Actor cross-check
+
+On 88 TPU.17 arm/milestone combinations, actor Muon displaced parameters
+about 1.6× farther per sampled 16-update chunk through 50M (median relative
+ppm A/G/H/I 104.8/168.0/105.4/168.6). BC → I at 100M: parameter norm
+110.05 → 110.07, last residual RMS 10.61 → 11.71, context RMS 14.66 →
+18.14, last scaled attention logit RMS 2.07 → 1.89, mean top-singular
+energy share of 12 routed matrices 2.824% → 2.822%. Policy probability
+Jacobian RMS at T=.5 was 31.39 → 31.33. Activations use legal candidates
+on 128 fixed boards; Jacobians use 32. H's context RMS also reached 18.41.
+Moderate activation growth is not unique to actor Muon; no analogous
+runaway sensitivity was detected on this panel. Keep the actor unchanged.
+
+## Scaling and recovery qualification
+
+The original learner is the fallback and only primary implementation;
+no optimized learner has physical qualification for these treatments.
+All seven isolated global batch sizes (256–16,384), seven lane counts
+(4, 16, 32, 64, 128, 256, 512), and the joint maximum passed JAX shape
+tracing. A Windows CPU check (JAX 0.11.1 / Optax 0.2.8) executed one
+4,096-transition, global-512 chunk with eight updates and diagnostics.
+This is neither TPU memory evidence nor a throughput result.
+
+Separate primary and secondary allocations are required. The CPU-only
+supervisor reaps the owner, verifies all 42 milestone exports and
+evaluations, and hashes closed files twice. The primary notebook must
+finish; recover externally, check the independent manifest pin and
+rehash again before mounting a read-only copy for scaling. A synthetic
+manifest test rejected tampering, and an injected nonzero optional worker
+exit stopped the secondary controller normally without changing the
+primary inventory. This does not guarantee survival of unpublished files
+after a fatal notebook termination.
+
+Scaling first isolates optimizer work on a fixed 16,384-row tape and
+rollout work at batch 256. Escalation requires allocator telemetry,
+compiler estimates and headroom; combined cases require measured gains
+and LR checks. The optional matched pilot uses the same completed state,
+fresh evaluation seeds and both data and time comparisons. No throughput-only
+promotion. Physical admission, recovery, memory, 100M results and scaling
+performance remain unmeasured.
