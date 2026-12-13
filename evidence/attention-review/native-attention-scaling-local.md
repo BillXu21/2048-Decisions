@@ -7,6 +7,25 @@ eight-view CNN results. Its G recovery passed local full-state loading:
 optimizer groups and the critic. Continuing it to 100,003,840 requires
 12,207 new chunks. This is a planned continuation, not a measured endpoint.
 
+## 2026-12-13 production amendment — operator-selected half rate
+
+The five-rate screen **failed**. The operator chose **0.0005363111267797649**
+for both attention Muon and MuonW matrices (0.5× historical), despite
+second-chunk movement 1.6821× versus the original 1.65× bound. Local
+refinement stopped without a verdict. No further LR search for primary.
+Movement, gradient magnitude and frozen-BC regression are advisory; they
+do not establish on-policy performance. Mandatory physical target checks,
+finite state, legal actions, exact fresh-owner replay and recovery checks
+still apply to every participating arm. Record genuine candidate failures
+and continue survivors; skip scaling if the primary is partial.
+
+Private TPU18 input payload SHA-256
+`eb0015e4713061170dedd17e0cbc402b209f391296a2dfa056f055e545ff8a81`.
+Local checks validated the notebook, extracted inputs, G restore, five
+chunk traces, isolated replay mismatch and partial-result sealing.
+The Kaggle CLI required authentication at quota preflight. No upload,
+allocation or hardware result. One run authorized, no resubmission.
+
 ## What is being compared
 
 One native single-view pre-action critic, independent from the actor:
@@ -135,9 +154,8 @@ require prediction displacement ≤2.5× baseline plus 1e−7 and gain
 ≥ min(0, baseline gain) − max(1e−7, .25 × |baseline gain|).
 At .25× the mean comparison masks a failed first chunk on seed 17339.
 At .5× the second displacement ratio exceeds 1.65 despite acceptable
-regression and policy metrics. Do not round this into a pass. Rate
-selection is screening only; the pinned physical stack must rerun
-admission from fresh states and independently confirm the W treatment.
+regression and policy metrics. Do not round this into a pass. These
+historical selection gates are superseded by the production amendment.
 
 ## Read-only follow-up on the earlier screen
 

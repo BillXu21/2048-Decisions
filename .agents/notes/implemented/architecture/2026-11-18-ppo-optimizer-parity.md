@@ -257,3 +257,7 @@ The revised plan permits bounded batch and rollout measurements after the CPU su
 ### 2026-12-13 - Offline v5e memory is not a geometry selection criterion
 
 Dual-Muon native attention offline XLA estimates were 79.39 MiB/chip for the original fused geometry and 3,109.63 MiB/chip for the isolated global-16,384 optimizer. This is capacity evidence, not an allocator peak or hardware speed result. Replace provisional 1,024-batch / 32-lane caps with a per-chip planning estimate, at least 50% headroom, progressive physical compiler and allocator checks, and stop on measured throughput saturation. Keep the primary geometry unchanged and require matched learning evidence before promotion. [Capacity model, XLA samples and historical throughput](../../../../evidence/attention-review/native-v5e-memory.md).
+
+### 2026-12-13 - TPU18 fixed critic rate after failed screening
+
+The Windows five-rate calibration admitted no candidate. By operator direction the TPU18 packet uses half the historical matrix LR for both attention Muon treatments despite the second-chunk movement miss. Local refinement was stopped. Movement, gradient magnitude and fixed-BC regression are advisory for this experiment; physical correctness, finite states, ownership and exact replay remain mandatory. The sealed packet passed local input and geometry checks. Quota preflight required authentication; no submission. [Protocol amendment and packet evidence](../../../../evidence/attention-review/native-attention-scaling-local.md).
