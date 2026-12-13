@@ -261,3 +261,7 @@ Dual-Muon native attention offline XLA estimates were 79.39 MiB/chip for the ori
 ### 2026-12-13 - TPU18 fixed critic rate after failed screening
 
 The Windows five-rate calibration admitted no candidate. By operator direction the TPU18 packet uses half the historical matrix LR for both attention Muon treatments despite the second-chunk movement miss. Local refinement was stopped. Movement, gradient magnitude and fixed-BC regression are advisory for this experiment; physical correctness, finite states, ownership and exact replay remain mandatory. The sealed packet passed local input and geometry checks. Quota preflight required authentication; no submission. [Protocol amendment and packet evidence](../../../../evidence/attention-review/native-attention-scaling-local.md).
+
+### 2026-12-13 - TPU18 submission receipt
+
+After sign-in the account had 16.12 TPU hours available. Private dataset version 1 matched the local SHA-256 on download. Kaggle accepted one private TpuV5E8 submission, billll/2048-tpu18-native-attention-ppo version 1, initially queued. This supersedes the earlier authentication blocker only. No physical verdict or automatic resubmission.

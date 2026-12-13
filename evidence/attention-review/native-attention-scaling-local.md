@@ -23,8 +23,12 @@ Private TPU18 input payload SHA-256
 `eb0015e4713061170dedd17e0cbc402b209f391296a2dfa056f055e545ff8a81`.
 Local checks validated the notebook, extracted inputs, G restore, five
 chunk traces, isolated replay mismatch and partial-result sealing.
-The Kaggle CLI required authentication at quota preflight. No upload,
-allocation or hardware result. One run authorized, no resubmission.
+**Submission update, 2026-12-13:** After sign-in, Kaggle reported
+16.12 TPU hours remaining of 20. The private dataset
+`billll/2048-tpu18-native-source/1` downloaded back with the exact hash
+above. Kaggle accepted [TPU18 version 1](https://www.kaggle.com/code/billll/2048-tpu18-native-attention-ppo)
+with `TpuV5E8` and a 21,600-second limit. Initial status QUEUED.
+One submission only. This is not physical qualification or a training result.
 
 ## What is being compared
 
