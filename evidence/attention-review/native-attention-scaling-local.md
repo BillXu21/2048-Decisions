@@ -86,8 +86,9 @@ the primary directory. Recover the completed output externally against
 the independent pin. A local manifest alone cannot protect unpublished
 files after a fatal notebook termination.
 
-Alternate batches 256/512/1024 and rollout lanes 4/16/32; these are caps,
-not required endpoints. Reserve 600 seconds for shutdown, cap optional
+Alternate batch and rollout probes. The [offline memory study](native-v5e-memory.md)
+supersedes the provisional 1,024/32 caps with per-geometry estimates
+and measured throughput stopping. Reserve 600 seconds for shutdown, cap optional
 work at 1,800 seconds and each worker at 300 seconds. Require at least
 50% allocator headroom. Stop on missing telemetry, unsafe memory estimates
 or worker failure. Synthetic tests covered disposable copies, low time,
@@ -101,6 +102,42 @@ and LR checks. The optional matched pilot uses the same completed state,
 fresh evaluation seeds and both data and time comparisons. No throughput-only
 promotion. Physical admission, recovery, memory, 100M results and scaling
 performance remain unmeasured.
+
+## Independent Windows CPU calibration
+
+JAX 0.11.1, Optax 0.2.8. Three seeds (17111, 17227, 17339), each with
+two consecutive full chunks. All 42 chunks completed 16 updates (672
+total); max prefix KL .00006130, max fixed-panel KL .00003979, ratios
+.9034–1.1329, zero measured excursions. WSL attempts were incomplete
+after a service failure; no WSL rows were pooled into the Windows grid.
+Windows first-pass JSONL SHA-256
+`6e1b32a07474a55f855936fa9b02808347e8fa801373dd3473272dea400c4256`.
+
+Pairs below are chunk 1 / chunk 2. Movement is the ratio of median
+actual L2 displacements to attention Adam, not nominal LR. Prediction
+RMS and MSE gain are means over seeds on the archived fixed 1,024 BC
+rows in normalized units. Positive gain means lower MSE. Rate factors
+multiply the historical critic matrix LR .0010726222535595298.
+
+| Rate | Relative movement | Prediction movement | MSE gain | Outcome |
+|---|---:|---:|---:|---|
+| Adam |1 / 1|1.2554 / .4905|−.3113 / −.6899|reference|
+| .125 |.2760 / .4815|.7206 / .5141|−.0401 / −.4323|movement and gain|
+| .25 |.4448 / .8455|.7834 / .5184|−.0333 / −.4546|gain|
+| .5 |.8409 / 1.6821|.8709 / .5522|+.0076 / −.5329|movement|
+| .75 |1.2710 / 2.5634|.9622 / .5972|−.0013 / −.6718|movement and gain|
+| 1 |1.7127 / 3.4618|1.0651 / .6154|−.0740 / −.7900|movement and gain|
+| AdamW |1 / 1|1.2551 / .4904|−.3103 / −.6877|passed|
+
+No original Muon rate passed. Require median movement ratio in
+[.35,1.65] separately for each chunk position. For every seed/chunk
+require prediction displacement ≤2.5× baseline plus 1e−7 and gain
+≥ min(0, baseline gain) − max(1e−7, .25 × |baseline gain|).
+At .25× the mean comparison masks a failed first chunk on seed 17339.
+At .5× the second displacement ratio exceeds 1.65 despite acceptable
+regression and policy metrics. Do not round this into a pass. Rate
+selection is screening only; the pinned physical stack must rerun
+admission from fresh states and independently confirm the W treatment.
 
 ## Read-only follow-up on the earlier screen
 

@@ -253,3 +253,7 @@ Four native FP32 attention-critic optimizer paths passed local asymmetric-value,
 ### 2026-12-13 - Bounded same-allocation probes after primary sealing
 
 The revised plan permits bounded batch and rollout measurements after the CPU supervisor reaps the primary owner and verifies the standalone manifest. Disposable workers receive a copied healthy checkpoint. Local tests passed early shutdown, memory refusal, optional failure and tamper rejection. Keep 50% allocator headroom and a 600-second shutdown reserve; stop on missing telemetry or worker failure. Retain independent external recovery and reserve extended exploration for a separate allocation. No physical reacquisition or geometry promotion. [Updated recovery policy and offline diagnostics](../../../../evidence/attention-review/native-attention-scaling-local.md).
+
+### 2026-12-13 - Offline v5e memory is not a geometry selection criterion
+
+Dual-Muon native attention offline XLA estimates were 79.39 MiB/chip for the original fused geometry and 3,109.63 MiB/chip for the isolated global-16,384 optimizer. This is capacity evidence, not an allocator peak or hardware speed result. Replace provisional 1,024-batch / 32-lane caps with a per-chip planning estimate, at least 50% headroom, progressive physical compiler and allocator checks, and stop on measured throughput saturation. Keep the primary geometry unchanged and require matched learning evidence before promotion. [Capacity model, XLA samples and historical throughput](../../../../evidence/attention-review/native-v5e-memory.md).
