@@ -51,3 +51,12 @@ Local input SHA-256 `5953d00378c902563cd0837f9a8170d7637376ab1070ba49bb01104add5
 Verified both source states from the extracted packet, all six shape
 traces, retained optimizer leaves and live lanes, kernel-only shrinkage
 under zero gradients, selection, partial publication and tamper rejection.
+
+**Runtime follow-up:** On Windows CPU, a disposable MuonW B1024/L16
+chunk advanced 100,003,840 → 100,020,224 transitions and both update
+counters 390,640 → 390,656. All 16 updates were valid, no prefix stop.
+Maximum prefix KL .00006242; fixed-panel KL .00006578, excursion mass
+.00000590, ratio range .9267–1.2096. Jacobian RMS 16.86. The exported
+actor and full state passed round-trip checks. Reloading the checkpoint
+reproduced every next-chunk leaf digest in the same CPU process. This
+does not replace the mandatory fresh-owner physical replay.
