@@ -101,3 +101,7 @@ Bounded CPU tapes from TPU.14 and KBC.11 verified terminal telescopes, rare mult
 ### 2026-12-12 — TPU.17 matched raw, multi-tile, GAE and bounded-critic results
 
 At 50,003,968 native FP32 transitions per arm, multi-tile versus raw averaged −7,039 greedy / −6,096 sampled, and λ=1 versus .98 averaged −7,763 / −12,629 across the other factor. All four pointwise paired 95% intervals excluded zero. Bounded terminal utility recovered 6,666 greedy versus signed multi at λ=1, with sampled change unresolved. Better fixed-BC return error did not consistently predict better gameplay. Keep raw/.98 as control; one training seed, no bounded .98 cell or locked terminal utility. [Contrasts, confidence intervals and curves](../../../../evidence/attention-review/tpu-17-results/gameplay.md).
+
+### 2026-12-16 - TPU20 equal-time reward preflight and rejected submission
+
+Qualified four matched native attention reward paths locally. A seven-hour request fit the reported weekly hours after allowing all six hours for TPU19. The private dataset round-tripped; Kaggle rejected the single notebook push at its one-batch-TPU-session limit. No execution or reward ranking, no retry. [Definitions, numerical qualification and submission receipt](../../../../evidence/attention-review/tpu-20-preflight.md).
