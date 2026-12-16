@@ -273,3 +273,7 @@ All five arms reached 100M. Attention Adam exceeded historical G on both locked 
 ### 2026-12-16 - TPU18 conditioning and continuation evidence
 
 The normalized head Jacobian stayed near 13.89; historical G reached 146 total J, almost entirely head energy. Both attention Muon treatments showed late backbone growth. MuonW contained weight scale but four features held 92.6% of endpoint head-weight sensitivity. Prefer Adam as the continuation reference with MuonW as challenger, pending matched learning validation. Corrected the scaled refresh ratio to 32x. [Read-only trajectory and calibration study](../../../../evidence/attention-review/tpu-18-conditioning.md).
+
+### 2026-12-16 - TPU19 long continuation staged
+
+The operator selected a brief three-shape physical screen in place of the proposed extended comparison. The staged packet preserves TPU18 Adam and MuonW optimizer states and uses batch-adjusted kernel shrinkage with alternating 25M blocks. Local migration, shape, decay and partial publication checks passed. No physical result yet. [Protocol and local evidence](../../../../evidence/attention-review/tpu-19-plan.md).
