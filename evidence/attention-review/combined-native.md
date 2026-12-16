@@ -1,11 +1,24 @@
 # Combined TPU.19 and TPU.20 — preflight, 2026-12-16
 
-Private `billll/2048-native-combined-training`, staged only. Kaggle
+Private `billll/2048-native-combined-training`. At preflight, Kaggle
 reported TPU.19 V1 queued and 13.25 TPU hours remaining. Dry run:
 `kaggle kernels push -p combined-sealed/notebook --accelerator TpuV5E8 -t 32400`.
 Notebook SHA-256 `c79ee80043b6cde82e9ef6d14adcec614703824639601635442c4a862999664e`.
 Both original private version-1 dataset pins are checked before extraction.
-No cancellation or submission receipt at this stage.
+
+## Submission receipt — 2026-12-16
+
+After manual cancellation by the operator, Kaggle returned
+`CANCEL_ACKNOWLEDGED` (“Canceled by request.”) for
+`billll/2048-tpu19-native-continuation/1`. Quota still showed 13.25 TPU
+hours remaining. Both local seal hashes matched. One execution of the
+command above returned “Kernel version 1 successfully pushed.”
+[Combined V1](https://www.kaggle.com/code/billll/2048-native-combined-training/versions/1)
+returned `QUEUED`. Remote metadata confirmed private notebook 152668173,
+TPU v5e-8 and both source datasets. No retry. Physical admission,
+training and output recovery are unverified at submission.
+
+## Execution plan
 
 The nine-hour ceiling leaves 30 minutes outside an 8.5-hour internal
 budget. From notebook start: aim for 15 minutes setup and physical

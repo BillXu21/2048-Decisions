@@ -109,3 +109,7 @@ Qualified four matched native attention reward paths locally. A seven-hour reque
 ### 2026-12-16 - Combined native campaign staged
 
 Checked both private inputs, six treatments across three geometries, equal-time continuation scheduling and phase isolation. [Combined preflight](../../../../evidence/attention-review/combined-native.md).
+
+### 2026-12-16 - Combined native V1 accepted
+
+Kaggle acknowledged operator cancellation of TPU19 V1 and queued the single nine-hour combined replacement. [Submission receipt](../../../../evidence/attention-review/combined-native.md).
