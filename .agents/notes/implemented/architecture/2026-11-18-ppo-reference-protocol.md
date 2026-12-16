@@ -105,3 +105,7 @@ At 50,003,968 native FP32 transitions per arm, multi-tile versus raw averaged âˆ
 ### 2026-12-16 - TPU20 equal-time reward preflight and rejected submission
 
 Qualified four matched native attention reward paths locally. A seven-hour request fit the reported weekly hours after allowing all six hours for TPU19. The private dataset round-tripped; Kaggle rejected the single notebook push at its one-batch-TPU-session limit. No execution or reward ranking, no retry. [Definitions, numerical qualification and submission receipt](../../../../evidence/attention-review/tpu-20-preflight.md).
+
+### 2026-12-16 - Combined native campaign staged
+
+Checked both private inputs, six treatments across three geometries, equal-time continuation scheduling and phase isolation. [Combined preflight](../../../../evidence/attention-review/combined-native.md).
