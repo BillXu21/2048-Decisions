@@ -33,5 +33,8 @@ Optional screen completed 17 probes after sealing. Isolated batch and
 rollout peaks at reference LR were 1,024 and 128 lanes/chip respectively.
 Combined inclusive throughput rose from 60,434 to 118,047 rows/s on
 the disposable Adam endpoint with both LRs doubled, global 1,024 and
-128 lanes/chip. Refresh interval grew 16× and updates per transition
+128 lanes/chip. **Correction 2026-12-16:** refresh interval grew **32×**
+(4,096 → 131,072 transitions; previously reported as 16×) and updates per transition
 fell 4×. No matched learning test or geometry promotion.
+
+[Conditioning trajectories, calibration and long-run recommendation](tpu-18-conditioning.md)

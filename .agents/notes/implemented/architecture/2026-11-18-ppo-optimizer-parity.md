@@ -269,3 +269,7 @@ After sign-in the account had 16.12 TPU hours available. Private dataset version
 ### 2026-12-16 - TPU18 v1 recovered
 
 All five arms reached 100M. Attention Adam exceeded historical G on both locked panels. MuonW led numerically but its paired differences from Adam included zero. Seventeen post-seal probes completed without promotion. [Recovery and results](../../../../evidence/attention-review/tpu-18-v1.md).
+
+### 2026-12-16 - TPU18 conditioning and continuation evidence
+
+The normalized head Jacobian stayed near 13.89; historical G reached 146 total J, almost entirely head energy. Both attention Muon treatments showed late backbone growth. MuonW contained weight scale but four features held 92.6% of endpoint head-weight sensitivity. Prefer Adam as the continuation reference with MuonW as challenger, pending matched learning validation. Corrected the scaled refresh ratio to 32x. [Read-only trajectory and calibration study](../../../../evidence/attention-review/tpu-18-conditioning.md).
