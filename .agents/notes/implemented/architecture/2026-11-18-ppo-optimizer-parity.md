@@ -265,3 +265,7 @@ The Windows five-rate calibration admitted no candidate. By operator direction t
 ### 2026-12-13 - TPU18 submission receipt
 
 After sign-in the account had 16.12 TPU hours available. Private dataset version 1 matched the local SHA-256 on download. Kaggle accepted one private TpuV5E8 submission, billll/2048-tpu18-native-attention-ppo version 1, initially queued. This supersedes the earlier authentication blocker only. No physical verdict or automatic resubmission.
+
+### 2026-12-16 - TPU18 v1 recovered
+
+All five arms reached 100M. Attention Adam exceeded historical G on both locked panels. MuonW led numerically but its paired differences from Adam included zero. Seventeen post-seal probes completed without promotion. [Recovery and results](../../../../evidence/attention-review/tpu-18-v1.md).
