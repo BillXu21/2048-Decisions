@@ -121,3 +121,7 @@ Both continuations exceeded one billion lifetime rows. Raw and signed milestones
 ### 2026-12-19 - Offline ranked tile screen
 
 Across 80 games superlinear tile growth avoided merge penalties, but no proxy beat raw short-score ranking. No adoption. [Offline evidence](../../../../evidence/attention-review/reward21.md).
+
+### 2026-12-19 - TPU22 ranked comparison queued
+
+Kaggle accepted one private seven-hour v5e-8 submission after source verification. [Plan and receipt](../../../../evidence/attention-review/tpu-22-plan.md).
