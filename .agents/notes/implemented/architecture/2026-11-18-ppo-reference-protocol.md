@@ -113,3 +113,7 @@ Checked both private inputs, six treatments across three geometries, equal-time 
 ### 2026-12-16 - Combined native V1 accepted
 
 Kaggle acknowledged operator cancellation of TPU19 V1 and queued the single nine-hour combined replacement. [Submission receipt](../../../../evidence/attention-review/combined-native.md).
+
+### 2026-12-19 - Combined V1 recovered
+
+Both continuations exceeded one billion lifetime rows. Raw and signed milestones reached 553M each; both log paths failed physical reward admission. Paired raw-score intervals crossed zero in both comparisons. [Recovery and measurements](../../../../evidence/attention-review/combined-v1.md).
