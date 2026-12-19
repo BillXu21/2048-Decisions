@@ -117,3 +117,7 @@ Kaggle acknowledged operator cancellation of TPU19 V1 and queued the single nine
 ### 2026-12-19 - Combined V1 recovered
 
 Both continuations exceeded one billion lifetime rows. Raw and signed milestones reached 553M each; both log paths failed physical reward admission. Paired raw-score intervals crossed zero in both comparisons. [Recovery and measurements](../../../../evidence/attention-review/combined-v1.md).
+
+### 2026-12-19 - Offline ranked tile screen
+
+Across 80 games superlinear tile growth avoided merge penalties, but no proxy beat raw short-score ranking. No adoption. [Offline evidence](../../../../evidence/attention-review/reward21.md).
