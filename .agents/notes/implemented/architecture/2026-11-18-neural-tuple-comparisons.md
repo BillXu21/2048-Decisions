@@ -48,3 +48,9 @@ Both arms completed seven passes. Verified 68 files and 62 checkpoints; lines ha
 ### 2026-12-22 - Tuple28 fresh gameplay
 
 Lines won 21/32 matched greedy games, averaging 120,929 vs 99,555 with squares. Paired 95% interval for the difference [-1,040, +44,066]; mean advantage unresolved. All 64 terminal traces passed independent mechanics replay. [Gameplay evidence](../../../../evidence/attention-review/tuple28-v1.md#fresh-greedy-games).
+
+### 2026-12-22 - Tuple29 parallel BC continuation submitted
+
+Private [uniform V1](https://www.kaggle.com/code/billll/2048-tuple29-uniform/versions/1) (154161413) and [late V1](https://www.kaggle.com/code/billll/2048-tuple29-late/versions/1) (154161412) submitted once each, both queued. Pulled cells, T4 configuration and both source attachments verified. Submitted notebook SHA-256 respectively `2a8bb53b2955534a9f1ee3d22a4cdd2ef6605072d04aa12e60666b7f301eaca9` and `c0614f150d71dc791f98f92c2d9f838310f7fdaac6faa3e908d0fd598c9815cb`.
+
+Each resumes both [Tuple28 endpoints](../../../../evidence/attention-review/tuple28-v1.md) with Adam. Nine-hour cap each; target 287,084,400 additional decisions per arm, B512, 560,712 updates, 24 checkpoints, LR 3e-5 to 8e-5 over 3,000 steps then cosine to 1e-5. Late sampling by max tile below 4096 / 4096 / 8192 / 16384: 12/22/62/4%. CPU next-update replay passed for both models; all twelve sampling streams checked, 18–19 late-arm draws per 16384 row. Extended 16384 monitor covers 10,859 rows but only five validation games. GPU execution and results pending.
