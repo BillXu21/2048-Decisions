@@ -133,3 +133,9 @@ Pinned recovery passed for all four arms at 619-621M rows each. Square-root rank
 ### 2026-12-21 - TPU24 MuonW continuation queued
 
 Kaggle accepted [private V1](https://www.kaggle.com/code/billll/2048-tpu24-muonw-training/versions/1) once, ID 153973962, v5e-8, 18420 s cap, training cutoff 18240 s from bootstrap. Pulled cells and attachments verified; local notebook SHA-256 `3fc4e4fed8d0573e4d99f3101dac68e854da49493a56ec615664fb7d8175227b`. Resume TPU19 raw MuonW at 1036578816 rows, B2048/L64, full optimizer state; gameplay evaluation deferred to local. CPU boundary test with advanced counters crossed 2147479552 to 2147545088 using uint32 transitions, matching 249 replay leaves and both update counts. Physical admission and completion pending.
+
+### 2026-12-21 - TPU24 cancelled; TPU25 mixed starts queued
+
+Kaggle acknowledged TPU24 cancellation with 5.15 TPU hours remaining. [Private TPU25 V1](https://www.kaggle.com/code/billll/2048-tpu25-muonw-training/versions/1) queued once, ID 153984388, v5e-8, 18420 s cap including setup, training cutoff 18240 s from bootstrap. Pulled cells and attachments verified; local notebook SHA-256 `5d1f3aac21f34075752ed9bd02f039881f09283cd453b2bde3f97b6cc9f24768`.
+
+Resume TPU19 raw MuonW at 1036578816 rows with optimizer state. Each lane saves the first available pre-action 8192 and 16384 boards from its original game, then branches once from 8192 and twice from 16384 when available, with new randomness, before resetting fresh. Forced branches and cache clearing passed. CPU test advanced counters across 2147479552 to 2147545088, both updates 847984, exact replay of 257 leaves. Physical admission and local fresh-game evaluation pending; mixed-start training scores are not full-game results.
