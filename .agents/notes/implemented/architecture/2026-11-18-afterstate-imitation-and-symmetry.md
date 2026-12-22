@@ -127,3 +127,7 @@ candidate separate and retain the frozen KBC.8 full-D4 reference.
 ### 2026-12-21 - Frozen TPU19 expectimax screen
 
 Depth three gained 26 points over 128 moves on crowded roots but varied across spawn streams. Keep greedy pending whole-game confirmation. [Search.23](../../../../evidence/rollout-review/search23.md).
+
+### 2026-12-22 - Closed-loop Search27 on frozen MuonW
+
+Conditional D1 lost 22/24 full games; D3 won 3/8. A single D2 intervention reconverged exactly in 23/24. A five-turn survival veto selected in development gained only 191 points on 24 fresh pairs (paired 95% interval -795 to +1444), with identical maximum tile in every pair. Keep greedy. [Full-game evidence and verification](../../../../evidence/rollout-review/search27.md).
