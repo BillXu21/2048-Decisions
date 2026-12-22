@@ -125,3 +125,7 @@ Across 80 games superlinear tile growth avoided merge penalties, but no proxy be
 ### 2026-12-19 - TPU22 ranked comparison queued
 
 Kaggle accepted one private seven-hour v5e-8 submission after source verification. [Plan and receipt](../../../../evidence/attention-review/tpu-22-plan.md).
+
+### 2026-12-21 - TPU22 ranked comparison recovered
+
+Pinned recovery passed for all four arms at 619-621M rows each. Square-root ranked utility led greedy score and signed milestones led sampled score, but all paired mean score intervals included zero. Retain raw as reference. [Recovery and measurements](../../../../evidence/attention-review/tpu-22-v1.md).
