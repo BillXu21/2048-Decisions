@@ -135,3 +135,7 @@ Conditional D1 lost 22/24 full games; D3 won 3/8. A single D2 intervention recon
 ### 2026-12-22 - Search30 reward critics on transferred boards
 
 All four D2 critics reduced mean remaining score on 24 MuonW late-game positions, both with MuonW and against their own greedy actors. Signed and square-root critics lost less against their own actors, but their greedy baselines were much lower. All 312 terminal traces replayed. [Matched results and limitations](../../../../evidence/rollout-review/search30.md).
+
+### 2026-12-22 - Search30 on each actor's own positions
+
+Eight matched rewinds per TPU.22 actor: D2 mean remaining score changed by +9,652 raw, −35,621 signed, −42,717 square root and −37,272 three-quarter power. A single 32768 recovery drove the raw gain. No reliable benefit from higher remaining-return EV. Replayed 32 source games and 64 terminal branches. [Own-policy pilot](../../../../evidence/rollout-review/search30.md#own-actor-critic-and-source-games).

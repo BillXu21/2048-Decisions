@@ -32,3 +32,18 @@ Both sides now play the same TPU.22 actor between searches. Replayed all 192 tra
 | P^.75 | 12,256 | 7,395 | 7/0/17 | −4,862 [−10,544, +818] | −9.42 [−51.75, +38.02] |
 
 Signed utility tied 23 times and improved once. Signed and √P lost fewer points than raw, but had far lower greedy baselines. In 20/24 positions the first maximum was bottom left; the large gap against MuonW on its own boards suggests a distribution mismatch. These data do not establish a causal role for corner preference or EV. Evaluate each policy's own starts separately.
+
+## Own actor, critic and source games
+
+Each TPU.22 actor played eight complete greedy games (30197000+i). Rewind each 300 turns, then compare its own greedy and D2 branches through death using the same continuation seed convention as above. Only compare within rows: starting stages differ, including a signed game rewound to turn 63 (max tile 64). Bootstrap seed 300832; eight pairs per row make these intervals fragile.
+
+| Pair | Greedy | D2 | W/T/L | Change [95%] | Overrides / searches | Most frequent first maximum at rewind |
+|---|---:|---:|---:|---:|---:|---|
+| Raw | 40,428 | 50,080 | 4/0/4 | +9,652 [−15,441, +39,533] | 129/485 | top right 6/8 |
+| Signed | 135,510 | 99,889 | 2/0/6 | −35,621 [−90,371, +12,993] | 248/724 | top left 7/8 |
+| √P | 124,805 | 82,088 | 3/1/4 | −42,717 [−95,833, +5,546] | 349/1151 | top left 7/8 |
+| P^.75 | 53,697 | 16,425 | 1/1/6 | −37,272 [−85,199, −3,018] | 123/375 | bottom right 7/8 |
+
+All alternative mean terminal utilities also declined (signed −.25, √P −14.74, P^.75 −321.49). Raw index 5 reached 32768 only with search (+95,284 points); the other seven averaged −2,581. Post hoc, √P won three and tied one of four 16384 starts (mean +19,820), losing all four lower starts (mean −105,254). Signed lost all three 16384 starts. Test stage effects on fresh prespecified milestone panels before changing the greedy default. Higher own-return EV did not reliably predict a gain here.
+
+`search30_native.py` and `search30_native_report.py` verified all 32 source trajectories, rewind positions and 64 continuation traces. Local `native/report.json` SHA-256 `eeae30149bda8cf31692c12a0364a940fdc0013a3ef8bf6002c0b0ad056a6807`.
