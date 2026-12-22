@@ -131,3 +131,7 @@ Depth three gained 26 points over 128 moves on crowded roots but varied across s
 ### 2026-12-22 - Closed-loop Search27 on frozen MuonW
 
 Conditional D1 lost 22/24 full games; D3 won 3/8. A single D2 intervention reconverged exactly in 23/24. A five-turn survival veto selected in development gained only 191 points on 24 fresh pairs (paired 95% interval -795 to +1444), with identical maximum tile in every pair. Keep greedy. [Full-game evidence and verification](../../../../evidence/rollout-review/search27.md).
+
+### 2026-12-22 - Search30 reward critics on transferred boards
+
+All four D2 critics reduced mean remaining score on 24 MuonW late-game positions, both with MuonW and against their own greedy actors. Signed and square-root critics lost less against their own actors, but their greedy baselines were much lower. All 312 terminal traces replayed. [Matched results and limitations](../../../../evidence/rollout-review/search30.md).
