@@ -123,3 +123,7 @@ score fell from 80,651 to 69,360. Both paired changes resolved on game
 seeds; neither is replication over training seeds. Keep the native
 candidate separate and retain the frozen KBC.8 full-D4 reference.
 [KBC.11 evidence](../../../../evidence/kbc11-native-bc.md).
+
+### 2026-12-21 - Frozen TPU19 expectimax screen
+
+Depth three gained 26 points over 128 moves on crowded roots but varied across spawn streams. Keep greedy pending whole-game confirmation. [Search.23](../../../../evidence/rollout-review/search23.md).
