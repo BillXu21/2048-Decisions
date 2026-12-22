@@ -129,3 +129,7 @@ Kaggle accepted one private seven-hour v5e-8 submission after source verificatio
 ### 2026-12-21 - TPU22 ranked comparison recovered
 
 Pinned recovery passed for all four arms at 619-621M rows each. Square-root ranked utility led greedy score and signed milestones led sampled score, but all paired mean score intervals included zero. Retain raw as reference. [Recovery and measurements](../../../../evidence/attention-review/tpu-22-v1.md).
+
+### 2026-12-21 - TPU24 MuonW continuation queued
+
+Kaggle accepted [private V1](https://www.kaggle.com/code/billll/2048-tpu24-muonw-training/versions/1) once, ID 153973962, v5e-8, 18420 s cap, training cutoff 18240 s from bootstrap. Pulled cells and attachments verified; local notebook SHA-256 `3fc4e4fed8d0573e4d99f3101dac68e854da49493a56ec615664fb7d8175227b`. Resume TPU19 raw MuonW at 1036578816 rows, B2048/L64, full optimizer state; gameplay evaluation deferred to local. CPU boundary test with advanced counters crossed 2147479552 to 2147545088 using uint32 transitions, matching 249 replay leaves and both update counts. Physical admission and completion pending.
