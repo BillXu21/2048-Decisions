@@ -40,3 +40,7 @@ CPU PyTorch port reproduced TPU19 MuonW greedy actions on 512/512 expert boards 
 At 8M examples native accuracy was 76.88% vs 78.9025% with lines. Local checkpoint and CPU validation checks passed. [Tuple26 evidence](../../../../evidence/attention-review/tuple26-v1.md). Gameplay deferred.
 
 [Private Tuple28 V1](https://www.kaggle.com/code/billll/2048-tuple28-overnight/versions/1) queued once, ID 154014245. Pulled notebook cells, T4 configuration and corpus verified; local notebook SHA-256 `11363db6a315b2f7efd47f6fc8b46e40254d24ca63a9fd05c39a62b1150d31ea`. Ten-hour cap, fresh paired lines vs lines plus nine native 2x2 patches, seven shuffled passes over 47,847,400 eligible rows, 31 planned checkpoints per arm. CPU next-update replay passed for each architecture. No matched plain control beyond the pilot; GPU results pending.
+
+### 2026-12-22 - Tuple28 V1 recovery and held-out imitation
+
+Both arms completed seven passes. Verified 68 files and 62 checkpoints; lines had lower validation CE at 29/31 measurements. On 116 additional expert games, endpoint accuracy was 91.817% lines vs 91.477% lines plus squares (paired 95% difference +0.064 to +0.626 percentage points). One training seed; gameplay pending. [Recovery and curves](../../../../evidence/attention-review/tuple28-v1.md).
