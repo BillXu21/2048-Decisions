@@ -28,3 +28,9 @@ Rejected for deployment: the tested hybrid configurations, not the class of tupl
 ### 2026-11-28 - Attention packet evidence
 
 The 6C parameter-matched exact-pair retrofit cost about 14% BC throughput, changed 218/232 rows but zero of 4,096 probed greedy choices in the lookup-only ablation. Paired endpoint difference remained unresolved. [6C evidence](../../../../evidence/attention-review/packets.md).
+
+### 2026-12-22 - Tuple26 native actor BC pilot launched
+
+[Private V1](https://www.kaggle.com/code/billll/2048-tuple26-native-actor/versions/1) (153996970) reported RUNNING; pulled cells, T4 configuration and Yeth corpus attachment verified. Local notebook SHA-256 `68b8de3b7b18582a9176fd785e8def39ce6aa429154b2f2bc0b1890cc7087d54`. Three-hour cap, target 8M identical non-reserved expert decisions per model, fresh shared initialization. Native PPO architecture versus adding zero-initialized four-cell row/column embeddings before attention. Single orientation, unequal capacities, no D4 deployment conclusion.
+
+CPU PyTorch port reproduced TPU19 MuonW greedy actions on 512/512 expert boards (max logit difference 0.00001145). Both arms passed next-update replay. Removing lookups after 6400 CPU training examples changed 7/512 held-out choices. GPU results and gameplay pending.
