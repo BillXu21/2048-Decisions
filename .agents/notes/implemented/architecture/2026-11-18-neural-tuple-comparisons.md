@@ -34,3 +34,9 @@ The 6C parameter-matched exact-pair retrofit cost about 14% BC throughput, chang
 [Private V1](https://www.kaggle.com/code/billll/2048-tuple26-native-actor/versions/1) (153996970) reported RUNNING; pulled cells, T4 configuration and Yeth corpus attachment verified. Local notebook SHA-256 `68b8de3b7b18582a9176fd785e8def39ce6aa429154b2f2bc0b1890cc7087d54`. Three-hour cap, target 8M identical non-reserved expert decisions per model, fresh shared initialization. Native PPO architecture versus adding zero-initialized four-cell row/column embeddings before attention. Single orientation, unequal capacities, no D4 deployment conclusion.
 
 CPU PyTorch port reproduced TPU19 MuonW greedy actions on 512/512 expert boards (max logit difference 0.00001145). Both arms passed next-update replay. Removing lookups after 6400 CPU training examples changed 7/512 held-out choices. GPU results and gameplay pending.
+
+### 2026-12-22 - Tuple26 recovered and Tuple28 queued
+
+At 8M examples native accuracy was 76.88% vs 78.9025% with lines. Local checkpoint and CPU validation checks passed. [Tuple26 evidence](../../../../evidence/attention-review/tuple26-v1.md). Gameplay deferred.
+
+[Private Tuple28 V1](https://www.kaggle.com/code/billll/2048-tuple28-overnight/versions/1) queued once, ID 154014245. Pulled notebook cells, T4 configuration and corpus verified; local notebook SHA-256 `11363db6a315b2f7efd47f6fc8b46e40254d24ca63a9fd05c39a62b1150d31ea`. Ten-hour cap, fresh paired lines vs lines plus nine native 2x2 patches, seven shuffled passes over 47,847,400 eligible rows, 31 planned checkpoints per arm. CPU next-update replay passed for each architecture. No matched plain control beyond the pilot; GPU results pending.
