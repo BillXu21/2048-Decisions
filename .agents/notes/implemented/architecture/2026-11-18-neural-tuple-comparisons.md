@@ -44,3 +44,7 @@ At 8M examples native accuracy was 76.88% vs 78.9025% with lines. Local checkpoi
 ### 2026-12-22 - Tuple28 V1 recovery and held-out imitation
 
 Both arms completed seven passes. Verified 68 files and 62 checkpoints; lines had lower validation CE at 29/31 measurements. On 116 additional expert games, endpoint accuracy was 91.817% lines vs 91.477% lines plus squares (paired 95% difference +0.064 to +0.626 percentage points). One training seed; gameplay pending. [Recovery and curves](../../../../evidence/attention-review/tuple28-v1.md).
+
+### 2026-12-22 - Tuple28 fresh gameplay
+
+Lines won 21/32 matched greedy games, averaging 120,929 vs 99,555 with squares. Paired 95% interval for the difference [-1,040, +44,066]; mean advantage unresolved. All 64 terminal traces passed independent mechanics replay. [Gameplay evidence](../../../../evidence/attention-review/tuple28-v1.md#fresh-greedy-games).
