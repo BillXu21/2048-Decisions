@@ -139,3 +139,7 @@ Kaggle accepted [private V1](https://www.kaggle.com/code/billll/2048-tpu24-muonw
 Kaggle acknowledged TPU24 cancellation with 5.15 TPU hours remaining. [Private TPU25 V1](https://www.kaggle.com/code/billll/2048-tpu25-muonw-training/versions/1) queued once, ID 153984388, v5e-8, 18420 s cap including setup, training cutoff 18240 s from bootstrap. Pulled cells and attachments verified; local notebook SHA-256 `5d1f3aac21f34075752ed9bd02f039881f09283cd453b2bde3f97b6cc9f24768`.
 
 Resume TPU19 raw MuonW at 1036578816 rows with optimizer state. Each lane saves the first available pre-action 8192 and 16384 boards from its original game, then branches once from 8192 and twice from 16384 when available, with new randomness, before resetting fresh. Forced branches and cache clearing passed. CPU test advanced counters across 2147479552 to 2147545088, both updates 847984, exact replay of 257 leaves. Physical admission and local fresh-game evaluation pending; mixed-start training scores are not full-game results.
+
+### 2026-12-23 - TPU25 recovered and evaluated on local CUDA
+
+Verified 94 files and 29 checkpoint pairs through 2,963,533,824 lifetime transitions. On 32 matched native greedy games, TPU25 scored 343,802 vs TPU19 MuonW 277,640 (+23.8%), reaching 32768 three times vs zero. The RTX 4070 Laptop completed both panels with independent replay in 59.86 s excluding startup and loading. [Training and evaluation](../../../../evidence/attention-review/tpu-25-v1.md#local-gpu-evaluation).
