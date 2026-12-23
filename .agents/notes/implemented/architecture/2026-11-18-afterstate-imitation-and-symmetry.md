@@ -149,3 +149,7 @@ Launched `tpu25-local/search32.py` (SHA-256 `82603517ee1cd53a7d22071ef321fb6fe8b
 ### 2026-12-23 - Search32 thermal stop and bounded resume
 
 Initial software pacing failed to prevent an 80°C sample during Deep. Watchdog stopped the worker; last logged valid peak 79°C excludes the triggering sample. Greedy and Wide independently replayed all 32 development pairs: Wide changed 25 of 10,416 decisions searched, 12 wins / 18 ties / 2 losses, mean −3,964 including a −213,632 loss. Trace digest `5d4cae8f24898237ad5327eea4b5cd04d8edf71837bb6867bd33185f45504f7a`. One Deep game saved. After cooldown, `cool32.py` resumed within the original deadline with four-turn search slices, 25% target duty (1/6 at 67°C), cooldown at 70°C and stop at 78°C. CPU fixture matched all three original action-value pairs exactly. Confirmation pending.
+
+### 2026-12-23 - Search31 first-16384 depth pilot
+
+Verified all 32 terminal continuations. TPU.22 raw D3 gained 17,650 on four starts but lost two pairs; no square-root depth beat greedy on average. D4 used 12.1M uncached leaves and lost five of eight pairs. [Matched scores and costs](../../../../evidence/rollout-review/search31.md).
