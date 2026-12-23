@@ -66,3 +66,7 @@ On 116 games outside the training monitors, uniform lines led overall (92.295%).
 ### 2026-12-22 - Tuple29 local CPU rollout benchmark
 
 `tuple29/bench29.py` (SHA-256 `ca5cce5eef546c675894a2683a527362f20339ad73ea32e2d08f55a4c8976040`) compared uniform endpoints, FP32, i7-12700H. Warm medians of three 32-lane × 64-turn runs, alternating order: eager PyTorch (three threads) to JAX CPU (default threading) 129 to 617 decisions/s lines, 106 to 404 squares. JAX `lax.scan` used precomputed integer spawn ranks; compile plus first run 5.19/4.27 s. Both matched actions on 512 expert boards each (maximum absolute logit gaps .000916/.000183) and matched actions, rewards and final boards over 2,048 opening moves per model. Concurrent workload and differing thread budgets limit timing attribution. Full games, late-trained checkpoints and search throughput untested in this benchmark.
+
+### 2026-12-22 - Tuple29 complete gameplay
+
+Late lines led at 127,298, beating uniform lines by 31,358 points (23/32 wins; paired 95% interval +5,924 to +58,209). Improvement over the Tuple28 lines parent was unresolved. Squares showed no clear sampling advantage. All 128 new terminal games passed replay on reused seeds. [Gameplay and limitations](../../../../evidence/attention-review/tuple29-v1.md#matched-complete-games).

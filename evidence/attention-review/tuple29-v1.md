@@ -38,3 +38,23 @@ Uniform lines and squares both achieved their best overall CE and accuracy at th
 | Late squares | 91.679% | .20784 | 79.093% | .47832 |
 
 Late minus uniform accuracy in percentage points, paired game bootstrap (seed 29030, 20,000 resamples, 95% percentile): lines −.199 [−.370, −.030] overall and +.744 [+.407, +1.131] at 16384; squares −.438 [−.620, −.263] and +.291 [+.089, +.493]. Late lines won all six stage comparisons; late squares won four, tied one, lost one. Stage intervals are exploratory with only six games. Compared with the corresponding Tuple28 parents, overall accuracy rose by .478/.279 points (uniform/late lines) and .640/.202 (uniform/late squares). `heldout.npz` SHA-256 `35dd8e6911f7279ab8ab38d9b752ac0de8211e01ab1a20641ca14b8cf3c46e78`.
+
+## Matched complete games
+
+`tuple29/games29.py`: CPU PyTorch FP32 native greedy, no search, two initial tiles, identical turn-indexed spawn draws on [Tuple28's 32 seeds](tuple28-v1.md#fresh-greedy-games) (28073000–28073031). The four new endpoints completed 128 games and 592,657 moves. Independent tile-value replay verified moves, rewards and terminal boards, including replay of both archived parent panels. Reused seeds; exploratory paired percentile intervals (20,000 resamples, seed 29031), no multiplicity adjustment or retraining uncertainty.
+
+| Model | Mean | Median | ≥8192 | ≥16384 | Change vs parent [95%] |
+|---|---:|---:|---:|---:|---:|
+| Uniform lines | 95,941 | 80,094 | 13/32 | 1/32 | −24,988 [−51,984, +747] |
+| Late lines | 127,298 | 134,416 | 20/32 | 1/32 | +6,369 [−19,973, +31,158] |
+| Uniform squares | 103,528 | 82,854 | 13/32 | 0/32 | +3,974 [−19,775, +27,763] |
+| Late squares | 102,245 | 81,010 | 13/32 | 0/32 | +2,691 [−23,238, +29,400] |
+
+Late minus uniform: lines +31,358 [+5,924, +58,209], 23 wins / 9 losses; squares −1,283 [−18,331, +16,118], 16/16. Late lines minus late squares +25,053 [+2,888, +47,096], 19/13. Overall imitation leader uniform lines had the lowest mean score. Late lines led this panel but did not establish improvement over the Tuple28 lines parent (15 wins, one tie, 16 losses). Attainment is too sparse to infer a 16384 benefit.
+
+Local `tuple29/games/` trace SHA-256:
+
+- `late/games-lines.npz` `4bfbea323899b45940057cc717d5bb5d188522303bf2f16cbedb5cdb0a2efef1`
+- `late/games-squares.npz` `36c9e955d24889d41df9f6bff8d12f571118a7ab675d9f6117e671fb8b6a1340`
+- `uniform/games-lines.npz` `3bc85a79ba4a689812455165ff5d4439467c58ab3a2c9f3d9501ea65fb452a35`
+- `uniform/games-squares.npz` `b86efa62c31af006198dd87c5ae64753cf2c4fcd17aede60db72cea00bca9ca7`
