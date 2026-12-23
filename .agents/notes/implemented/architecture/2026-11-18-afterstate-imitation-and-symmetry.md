@@ -139,3 +139,9 @@ All four D2 critics reduced mean remaining score on 24 MuonW late-game positions
 ### 2026-12-22 - Search30 on each actor's own positions
 
 Eight matched rewinds per TPU.22 actor: D2 mean remaining score changed by +9,652 raw, −35,621 signed, −42,717 square root and −37,272 three-quarter power. A single 32768 recovery drove the raw gain. No reliable benefit from higher remaining-return EV. Replayed 32 source games and 64 terminal branches. [Own-policy pilot](../../../../evidence/rollout-review/search30.md#own-actor-critic-and-source-games).
+
+### 2026-12-23 - Search32 local TPU25 top-two rollout protocol
+
+Launched `tpu25-local/search32.py` (SHA-256 `82603517ee1cd53a7d22071ef321fb6fe8b371248c673b6d33ae8e6eb4eb0d11`) on the [frozen TPU25 endpoint](../../../../evidence/attention-review/tpu-25-v1.md). Native greedy until a full board at 8192+ with multiple moves. Compare actor top two by simulated survival using common random draws independent of game draws. Switch only on at least 1/8 horizon advantage. Root-only 32×16 vs 8×64 per action; tree 8 first spawns × 2 second actions × 4 tails × 16, maximizing after averaging tails. Tree has twice the rollout budget. CUDA reversed-candidate fixture passed all three.
+
+32 matched terminal games per arm from seed 32010000 for selection by mean score gain, then lock the single winner even if negative and compare against greedy on up to 512 new pairs from 32020000 in fixed blocks of 32. Deadline-limited partial confirmation is exploratory. RTX 4070 Laptop, software pacing and thermal watchdog. Outcomes pending.
