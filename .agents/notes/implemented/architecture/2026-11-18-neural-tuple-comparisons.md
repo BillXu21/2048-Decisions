@@ -62,3 +62,7 @@ All four workers finished at Adam 1,214,876. Verified 108 files, 96 full checkpo
 ### 2026-12-22 - Tuple29 additional validation
 
 On 116 games outside the training monitors, uniform lines led overall (92.295%). Late lines gained 0.744 percentage points over uniform lines at 16384, improving on all six qualifying games, while losing 0.199 points overall. [Paired CPU validation](../../../../evidence/attention-review/tuple29-v1.md#additional-expert-games).
+
+### 2026-12-22 - Tuple29 local CPU rollout benchmark
+
+`tuple29/bench29.py` (SHA-256 `ca5cce5eef546c675894a2683a527362f20339ad73ea32e2d08f55a4c8976040`) compared uniform endpoints, FP32, i7-12700H. Warm medians of three 32-lane × 64-turn runs, alternating order: eager PyTorch (three threads) to JAX CPU (default threading) 129 to 617 decisions/s lines, 106 to 404 squares. JAX `lax.scan` used precomputed integer spawn ranks; compile plus first run 5.19/4.27 s. Both matched actions on 512 expert boards each (maximum absolute logit gaps .000916/.000183) and matched actions, rewards and final boards over 2,048 opening moves per model. Concurrent workload and differing thread budgets limit timing attribution. Full games, late-trained checkpoints and search throughput untested in this benchmark.
