@@ -31,6 +31,10 @@ Paired difference +66,162 (+23.8%), 20 wins / 1 tie / 11 losses, 95% percentile 
 
 All 760,025 moves passed independent tile-value replay through terminal boards. Timed loop 59.86 s including compilation, replay and writes, excluding startup and checkpoint loading (~12,698 actual moves/s). Warm 32-lane scan rates ~50k lane-steps/s include padded work. Concatenated trace SHA-256 (endpoint then parent, ascending seeds): `5de5903ca15ee1449d5f7e9adbb6ac2a6d2cc7d5192b7179b97fba6896a35a13`.
 
+### CPU cross-check of the pilot
+
+The original 8-lane CPU loop took 4,322.73 s vs 59.86 s for 32-lane CUDA (72.2× wall-time ratio under different batching and concurrent workloads). All 64 paired CPU/GPU runs matched individually on score, length and terminal board. Of these, 63 matched every action and reward; one TPU.25 trajectory differed at 349 action positions out of 9,268, first at zero-based index 8,037. This checks the pilot only, not the separate 512-pair panel.
+
 ## Fresh 512-pair confirmation
 
 `eval25.py --cuda --panel512`, same protocol, seeds 25094000–25094511 excluding the pilot. All 1,024 complete games passed independent replay (11,794,335 moves; 733.43 s loop). `panel25.py` checked the saved traces and reproduced the paired result. SHA-256 in the same order as above: `f31ead40f87868f5ab7223c4348665cdb16e70d86351f22da0aa54584e08e448`.
