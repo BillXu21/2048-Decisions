@@ -58,3 +58,7 @@ Each resumes both [Tuple28 endpoints](../../../../evidence/attention-review/tupl
 ### 2026-12-22 - Tuple29 uniform and late BC recovered
 
 All four workers finished at Adam 1,214,876. Verified 108 files, 96 full checkpoints and 12 reconstructed streams. Uniform lines led overall (92.23%); late lines led at 8192 (89.39%) and on the five-game extended 16384 monitor (83.76%). Both architectures traded some early accuracy for higher late accuracy. [Recovery and matched endpoints](../../../../evidence/attention-review/tuple29-v1.md).
+
+### 2026-12-22 - Tuple29 additional validation
+
+On 116 games outside the training monitors, uniform lines led overall (92.295%). Late lines gained 0.744 percentage points over uniform lines at 16384, improving on all six qualifying games, while losing 0.199 points overall. [Paired CPU validation](../../../../evidence/attention-review/tuple29-v1.md#additional-expert-games).

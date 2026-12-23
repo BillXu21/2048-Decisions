@@ -25,3 +25,16 @@ Accuracy on the historical 40,000 rows, except the last column uses 10,859 decis
 | Squares late | .21488 | 91.32% | 91.87% | 93.45% | 88.99% | 82.95% |
 
 Uniform lines and squares both achieved their best overall CE and accuracy at the endpoint. Late lines peaked on overall CE at step 1,191,513 (.20194, 91.95%); late squares had its best overall CE at the endpoint. Uniform lines CE at the six pass boundaries: .21197, .20759, .20255, .19916, .19651, .19510. Late lines: .21635, .21395, .21122, .20595, .20331, .20340. Initial rewarming coincided with worse overall agreement, followed by recovery and diminishing improvements. Metrics alone do not establish autonomous performance.
+
+## Additional expert games
+
+`tuple29/evaluate29.py` matched all four logged overall correct counts on CPU FP32 (CE discrepancy below 3e−7). Reused Tuple28's sample of 256 decisions per game on 116 games outside the training monitors (29,696 rows), plus all 16,286 max-16384 decisions from the six qualifying games among those 116. Equal weight per game in both panels. These panels overlap; neither measures autonomous gameplay.
+
+| Model | Overall accuracy | Overall CE | 16384 accuracy | 16384 CE |
+|---|---:|---:|---:|---:|
+| Uniform lines | 92.295% | .19334 | 79.390% | .46630 |
+| Late lines | 92.097% | .19797 | 80.134% | .45642 |
+| Uniform squares | 92.117% | .19997 | 78.802% | .47883 |
+| Late squares | 91.679% | .20784 | 79.093% | .47832 |
+
+Late minus uniform accuracy in percentage points, paired game bootstrap (seed 29030, 20,000 resamples, 95% percentile): lines −.199 [−.370, −.030] overall and +.744 [+.407, +1.131] at 16384; squares −.438 [−.620, −.263] and +.291 [+.089, +.493]. Late lines won all six stage comparisons; late squares won four, tied one, lost one. Stage intervals are exploratory with only six games. Compared with the corresponding Tuple28 parents, overall accuracy rose by .478/.279 points (uniform/late lines) and .640/.202 (uniform/late squares). `heldout.npz` SHA-256 `35dd8e6911f7279ab8ab38d9b752ac0de8211e01ab1a20641ca14b8cf3c46e78`.
