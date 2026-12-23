@@ -30,3 +30,14 @@ Local `audit25.py` verified the pinned manifest, 94 files, 29 actor/state pairs,
 Paired difference +66,162 (+23.8%), 20 wins / 1 tie / 11 losses, 95% percentile interval [+18,881, +113,385] (20,000 paired resamples, seed 25093). Small panel, especially for 32768; additional training and curriculum effects are confounded.
 
 All 760,025 moves passed independent tile-value replay through terminal boards. Timed loop 59.86 s including compilation, replay and writes, excluding startup and checkpoint loading (~12,698 actual moves/s). Warm 32-lane scan rates ~50k lane-steps/s include padded work. Concatenated trace SHA-256 (endpoint then parent, ascending seeds): `5de5903ca15ee1449d5f7e9adbb6ac2a6d2cc7d5192b7179b97fba6896a35a13`.
+
+## Fresh 512-pair confirmation
+
+`eval25.py --cuda --panel512`, same protocol, seeds 25094000–25094511 excluding the pilot. All 1,024 complete games passed independent replay (11,794,335 moves; 733.43 s loop). `panel25.py` checked the saved traces and reproduced the paired result. SHA-256 in the same order as above: `f31ead40f87868f5ab7223c4348665cdb16e70d86351f22da0aa54584e08e448`.
+
+| Checkpoint | Mean | P10 / median / P90 | Peak | ≥8192 | ≥16384 | ≥32768 |
+|---|---:|---:|---:|---:|---:|---:|
+| TPU.19 | 270,419 | 132,702 / 290,400 / 384,637 | 518,104 | 470 | 335 | 5 |
+| TPU.25 | 330,898 | 158,109 / 343,300 / 585,442 | 816,468 | 485 | 379 | 64 |
+
+TPU.25 won 319 pairs, tied 2 and lost 191. Mean gain +60,479 (+22.4%), paired 95% interval [+45,049, +76,198]. Attainment gains in percentage points: 8192 +2.93 [−0.20, +6.25], 16384 +8.59 [+3.13, +14.06], 32768 +11.52 [+8.59, +14.45]. Pointwise percentile intervals over 20,000 paired seed resamples (25093). Of the 32768 outcomes, 63 seeds reached it only with TPU.25, four only with TPU.19 and one with both. Results compare frozen checkpoints; they do not isolate the curriculum from additional training.

@@ -143,3 +143,7 @@ Resume TPU19 raw MuonW at 1036578816 rows with optimizer state. Each lane saves 
 ### 2026-12-23 - TPU25 recovered and evaluated on local CUDA
 
 Verified 94 files and 29 checkpoint pairs through 2,963,533,824 lifetime transitions. On 32 matched native greedy games, TPU25 scored 343,802 vs TPU19 MuonW 277,640 (+23.8%), reaching 32768 three times vs zero. The RTX 4070 Laptop completed both panels with independent replay in 59.86 s excluding startup and loading. [Training and evaluation](../../../../evidence/attention-review/tpu-25-v1.md#local-gpu-evaluation).
+
+### 2026-12-23 - TPU25 fresh 512-pair confirmation
+
+Native greedy TPU25 averaged 330,898 vs TPU19 MuonW 270,419 (+22.4%; paired gain 95% interval +45,049 to +76,198). Reached 32768 in 64 vs 5 games. All 1,024 terminal traces passed replay. [Fresh CUDA panel](../../../../evidence/attention-review/tpu-25-v1.md#fresh-512-pair-confirmation).
