@@ -13,7 +13,20 @@ Native FP32 [TPU.25](../attention-review/tpu-25-v1.md), local RTX 4070 Laptop. [
 
 Deep won selection. Its paired 95% percentile interval was −9,126 to +47,032 (10,000 resamples, seed 32033; unadjusted for selection). On seed 32010005 both Wide and Deep lost 213,632 points and Tree lost 222,656. Equal nominal rollout budgets for Wide and Deep; Tree used twice as much.
 
-## Fresh block: incomplete at deadline
+## Completed confirmation — 2026-12-23
+
+All 512 pairs (32020000–32020511) are now complete. This replaces the interim estimate below. Previously missing Deep seed 32020028 scored 793,596 vs 630,072; the subsequent 480 pairs averaged −3,675. The locked Deep treatment did not demonstrate an improvement.
+
+| Arm | Mean | Median | Peak | ≥8192 | ≥16384 | ≥32768 |
+|---|---:|---:|---:|---:|---:|---:|
+| Greedy | 342,652 | 363,294 | 795,268 | 496 | 389 | 73 |
+| Deep | 340,930 | 366,400 | 795,280 | 496 | 394 | 63 |
+
+Mean difference −1,722 (−0.50%), paired 95% percentile interval [−10,471, +6,974] using 10,000 seed resamples, RNG 32033. Deep won 190, tied 211 and lost 111. Average win +51,151 vs average loss −95,500. Of 44 discordant 32768 outcomes, 17 favored Deep and 27 greedy; these pairs accounted for −3,064,404 points combined, vs +2,182,640 across all other pairs. Descriptive breakdown, not a causal attribution.
+
+Deep changed 1,000 of 227,223 searched actions across 374 games. `confirm32.py` compacted queues while preserving per-seed, per-turn draws; three recorded override estimates reproduced exactly. Final adaptive phase completed 850 games in 15,339 s, sampled peak 86°C with 85°C pause and 87°C stop. `report32.py` independently replayed all 13,232,661 confirmation moves and checked triggers, override rules, paired prefixes and terminal boards. Trace SHA-256 (ascending seed, greedy then Deep) `bca7dd663f0badef4e4223bf3045620cc2e8c266a67a427c698c5a933ecb32e4`.
+
+## Interim fresh block: incomplete at first deadline
 
 **Zero complete 32-pair blocks.** Of seeds 32020000–32020031, only Deep seed 32020028 was unfinished. Its greedy baseline scored 630,072. Do not count the 31 completed pairs as formal confirmation: completion can depend on game length.
 

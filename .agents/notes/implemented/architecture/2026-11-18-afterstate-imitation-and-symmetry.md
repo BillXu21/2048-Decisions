@@ -157,3 +157,7 @@ Verified all 32 terminal continuations. TPU.22 raw D3 gained 17,650 on four star
 ### 2026-12-23 - Search32 overnight top-two results
 
 Deep (8 × 64) led development by 18,044 points vs matched greedy. The deadline left 31 of 32 fresh pairs complete, descriptively +23,191 with 15 wins / 9 ties / 7 losses. No complete confirmation block. Replayed 191 terminal games; peak after cooldown 59°C. [Results, missing-seed bound and limitations](../../../../evidence/rollout-review/search32.md).
+
+### 2026-12-23 - Search32 completed 512-pair confirmation
+
+The preliminary Deep advantage did not replicate. Deep scored 340,930 vs greedy 342,652 (−1,722; paired 95% interval −10,471 to +6,974), reaching 32768 in 63 vs 73 games. All 1,024 games passed independent replay. Keep greedy. [Full panel and thermal results](../../../../evidence/rollout-review/search32.md#completed-confirmation--2026-12-23).
