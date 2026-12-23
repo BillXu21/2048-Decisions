@@ -153,3 +153,7 @@ Initial software pacing failed to prevent an 80°C sample during Deep. Watchdog 
 ### 2026-12-23 - Search31 first-16384 depth pilot
 
 Verified all 32 terminal continuations. TPU.22 raw D3 gained 17,650 on four starts but lost two pairs; no square-root depth beat greedy on average. D4 used 12.1M uncached leaves and lost five of eight pairs. [Matched scores and costs](../../../../evidence/rollout-review/search31.md).
+
+### 2026-12-23 - Search32 overnight top-two results
+
+Deep (8 × 64) led development by 18,044 points vs matched greedy. The deadline left 31 of 32 fresh pairs complete, descriptively +23,191 with 15 wins / 9 ties / 7 losses. No complete confirmation block. Replayed 191 terminal games; peak after cooldown 59°C. [Results, missing-seed bound and limitations](../../../../evidence/rollout-review/search32.md).
