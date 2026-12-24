@@ -34,3 +34,7 @@ CPU diagnostic on 16,384 positions: remaining-score EV .170 overall and .032 wit
 ### 2026-12-23 - Critic34 offline afterstate pilot
 
 Five matched small MLPs, 845,606 moves per pass, four passes. Half MC / half TD(.98) led final validation EV (.145) but achieved only 46.3% pair agreement. Pure TD severely underpredicted after four target refreshes. Verified 20 checkpoints; no gameplay promotion. [Training and recovery](../../../../evidence/rollout-review/critic34.md#offline-afterstate-pilot).
+
+### 2026-12-23 - Critic35 warm-start TD pilot
+
+384 frozen TPU25 games, 4,743,812 moves, shared Monte Carlo initialization, 83 target refreshes/pass. TD(.995) reached .166 EV at pass two; TD(.999) ended with lowest realized pair regret but no resolved gain over PPO. Nine checkpoint restores verified. [Matched results](../../../../evidence/rollout-review/critic35.md).
