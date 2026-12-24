@@ -38,3 +38,7 @@ Five matched small MLPs, 845,606 moves per pass, four passes. Half MC / half TD(
 ### 2026-12-23 - Critic35 warm-start TD pilot
 
 384 frozen TPU25 games, 4,743,812 moves, shared Monte Carlo initialization, 83 target refreshes/pass. TD(.995) reached .166 EV at pass two; TD(.999) ended with lowest realized pair regret but no resolved gain over PPO. Nine checkpoint restores verified. [Matched results](../../../../evidence/rollout-review/critic35.md).
+
+### 2026-12-24 - Critic36 constrained expected TD
+
+Exact spawn averaging at 719,841 afterstates improved final .995 ranking agreement to 52.6% but did not establish an isolated score gain over sampled TD or PPO. Verified all four restores. [Methods and matched comparisons](../../../../evidence/rollout-review/critic36.md).
