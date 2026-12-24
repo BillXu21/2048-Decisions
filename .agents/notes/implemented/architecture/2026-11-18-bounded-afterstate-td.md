@@ -42,3 +42,7 @@ Five matched small MLPs, 845,606 moves per pass, four passes. Half MC / half TD(
 ### 2026-12-24 - Critic36 constrained expected TD
 
 Exact spawn averaging at 719,841 afterstates improved final .995 ranking agreement to 52.6% but did not establish an isolated score gain over sampled TD or PPO. Verified all four restores. [Methods and matched comparisons](../../../../evidence/rollout-review/critic36.md).
+
+### 2026-12-24 - Critic36 repeated terminal returns
+
+32,768 verified greedy continuations estimated a single-return EV ceiling of .309 [.284,.333]. PPO captured 96.8% of predictable variance but underpredicted by 29,120 points. Expected TD(.995) reduced absolute error without establishing a decision gain. [Repeated terminal returns](../../../../evidence/rollout-review/critic36.md#repeated-terminal-returns).
