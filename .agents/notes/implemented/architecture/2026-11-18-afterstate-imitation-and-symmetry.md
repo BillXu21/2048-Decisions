@@ -161,3 +161,7 @@ Deep (8 × 64) led development by 18,044 points vs matched greedy. The deadline 
 ### 2026-12-23 - Search32 completed 512-pair confirmation
 
 The preliminary Deep advantage did not replicate. Deep scored 340,930 vs greedy 342,652 (−1,722; paired 95% interval −10,471 to +6,974), reaching 32768 in 63 vs 73 games. All 1,024 games passed independent replay. Keep greedy. [Full panel and thermal results](../../../../evidence/rollout-review/search32.md#completed-confirmation--2026-12-23).
+
+### 2026-12-23 - Search33 intervention audit
+
+Replayed 2,000 one-action continuations. Of 1,000 Deep overrides, 258 still met the survival threshold with 128 fresh draws per choice. On reused seeds, permanently reverting to greedy at the first failed recheck gained 5,426 points on average vs greedy; confirmation on fresh games pending. [Isolated scores and retrospective fallback](../../../../evidence/rollout-review/search33.md).
