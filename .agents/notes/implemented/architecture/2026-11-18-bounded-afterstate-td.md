@@ -26,3 +26,11 @@ The early fast-refresh recommendation is superseded by longer three-seed evidenc
 - [TD pilot](../../../../evidence/td_initial_pilot.md): conventional scalar tuples were faster at the tested budget; CNN TD improved but did not approach PPO.
 - [Scratch follow-ups](../../../../evidence/td_followups.md): fast refresh flattened; one replica diverged in the matched-time packet.
 - [Long-horizon evidence](../../../../evidence/td_long_horizon.md): both calibration attempts rejected; best TD(1) mean 24,926.47 on 128 held-out games, with bias stop. No TD replacement for PPO established.
+
+### 2026-12-23 - Critic34 frozen TPU25 baseline
+
+CPU diagnostic on 16,384 positions: remaining-score EV .170 overall and .032 within stages. Exact spawn averaging ranked 377/665 non-tied Search33 pairs correctly, with unresolved isolated gain of +1,324 [−1,793, +4,355]. [Methods and limitations](../../../../evidence/rollout-review/critic34.md).
+
+### 2026-12-23 - Critic34 offline afterstate pilot
+
+Five matched small MLPs, 845,606 moves per pass, four passes. Half MC / half TD(.98) led final validation EV (.145) but achieved only 46.3% pair agreement. Pure TD severely underpredicted after four target refreshes. Verified 20 checkpoints; no gameplay promotion. [Training and recovery](../../../../evidence/rollout-review/critic34.md#offline-afterstate-pilot).
