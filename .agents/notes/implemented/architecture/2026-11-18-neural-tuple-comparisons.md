@@ -70,3 +70,9 @@ On 116 games outside the training monitors, uniform lines led overall (92.295%).
 ### 2026-12-22 - Tuple29 complete gameplay
 
 Late lines led at 127,298, beating uniform lines by 31,358 points (23/32 wins; paired 95% interval +5,924 to +58,209). Improvement over the Tuple28 lines parent was unresolved. Squares showed no clear sampling advantage. All 128 new terminal games passed replay on reused seeds. [Gameplay and limitations](../../../../evidence/attention-review/tuple29-v1.md#matched-complete-games).
+
+### 2026-12-25 - Tuple37 sampling continuations launched
+
+Private [Late V1](https://www.kaggle.com/code/billll/2048-tuple37-late/versions/1) (155023466) and [Variants V1](https://www.kaggle.com/code/billll/2048-tuple37-variants/versions/1) both reported RUNNING. Requested dual T4 and 32,400 seconds each. Pulled cells, privacy, accelerator and inputs matched. Submitted notebook SHA-256 respectively `313585bfcdea2cd862075ba0c89f8a6309f3b37f7479a2e390d726091bbb983f` and `949721456c9bbd08668cd1d02884157e06fd0b6be94a2276d21d312f1620c0fb`.
+
+Resume Tuple29 Late model and Adam at step 1,214,876. Lines and Squares retain 12/22/62/4% stage shares (below 4096 / 4096 / 8192 / 16384). Two further Lines workers use 6/12/74/8% or retain Late shares with within-stage weights 2.5/2/1.5/1/.75 for 0/1/2/3/4+ vacancies. Seed 370037, B512, seven pass equivalents targeted, quarter-pass saves, LR 1e−5 to 6e−5 over 3,000 updates then cosine to 5e−6. Actual progress and checkpoint recovery pending.
