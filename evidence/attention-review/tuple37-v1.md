@@ -31,3 +31,29 @@ Both receipts matched Kaggle stdout. SHA-256: Late `3add4eaf4e2c43b6b13db5b2559f
 | Squares | `6d311fd100b8e314bcb3757c8a32cff470198e7f9737abd9910e0e057274fc4a` |
 | Aggressive | `1a606648e48288e03a12b59ad2f386ed85f93423293d7fbba5827a58d10503b5` |
 | Constrained | `8b18cad0e60757d0fb8f391add52291a9905ba64a7180dcfbe5e256c534bafa8` |
+
+## Matched greedy gameplay
+
+Local `tuple37/play37.py`: native FP32 JAX CUDA greedy from two tiles, common turn-indexed NumPy draws, no search or death check. On 512 expert boards per model, PyTorch and JAX agreed on every candidate afterstate, merge reward, legal mask and greedy action (max logit error .00181 or less). Every game passed independent tile-value replay to game over. Peak GPU 79°C. Squares uses its last partial save. Best CE is Late Lines step 1,775,588 (`60ae565ad54514464c1a49fe0765bde61af5de11258b31764dbef0fa38b4cad3`).
+
+Screen seeds 37045000–37045255. The top three Tuple37 means advanced with the Tuple29 parent to fresh seeds 37046000–37046511. Milestones count games reaching at least that tile. No 32768 games.
+
+| Screen (256 each) | Mean | Median | 8192 | 16384 |
+|---|---:|---:|---:|---:|
+| Tuple29 Late Lines | 110669 | 115266 | 137 | 3 |
+| Late Lines best CE | 112894 | 122996 | 138 | 3 |
+| Late Lines final | 116788 | 124172 | 140 | 6 |
+| Aggressive Lines | 110723 | 115090 | 134 | 4 |
+| Constrained Lines | 118659 | 132664 | 155 | 3 |
+| Late Squares | 116573 | 130212 | 146 | 3 |
+
+| Fresh (512 each) | Mean | Median | Peak | 8192 | 16384 |
+|---|---:|---:|---:|---:|---:|
+| Tuple29 Late Lines | 112192 | 114182 | 319260 | 271 | 8 |
+| Late Lines final | 116200 | 128964 | 294104 | 294 | 5 |
+| Constrained Lines | 111035 | 114276 | 322896 | 269 | 9 |
+| Late Squares | 111648 | 120222 | 290252 | 283 | 5 |
+
+Late Lines final minus parent +4,008 [−2,368,+10,492], vs Constrained +5,165 [−1,179,+11,537], vs Squares +4,552 [−1,573,+10,597]. Pointwise paired percentile intervals, 20,000 resamples, seed 370045. Prefer Late Lines final for a hybrid initialization screen on mean, median and 8192 frequency; no resolved score advantage. The [original continued BC initialization](tpu-16.md#frozen-endpoint-evaluation) scored 68,706 on different seeds.
+
+Trace SHA-256 in table order then ascending seed: screen `11bfd5b754990b8e323c871f924a6f9f1cfd5217dd2423220de69d60a3e8b907` (7,518,833 moves); fresh `d91f3f9cdfb2f99c9654c9958f81192960490d34b98379c649564755cf09d515` (9,893,647 moves).

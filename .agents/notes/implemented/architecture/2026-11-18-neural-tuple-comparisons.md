@@ -80,3 +80,7 @@ Resume Tuple29 Late model and Adam at step 1,214,876. Lines and Squares retain 1
 ### 2026-12-26 - Tuple37 V1 notebooks recovered
 
 Three Lines workers completed 1,869,040 lifetime Adam steps. Late Squares saved at 1,858,990 before the internal deadline exit. Both receipts and all four last-save hashes matched. Late Lines led final reference accuracy at 92.145%; no gameplay selection yet. [Validation and recovery](../../../../evidence/attention-review/tuple37-v1.md).
+
+### 2026-12-26 - Tuple37 matched terminal gameplay
+
+Replayed 3,584 games and 17,412,480 moves. Constrained led the 256-seed screen. Late Lines final led the fresh 512-seed panel at 116,200 vs Tuple29 Late Lines 112,192 (+4,008 [−2,368,+10,492]). It reached 8192 in 294 games. No resolved score lead. [Panels and provenance](../../../../evidence/attention-review/tuple37-v1.md#matched-greedy-gameplay).
