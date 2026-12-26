@@ -76,3 +76,7 @@ Late lines led at 127,298, beating uniform lines by 31,358 points (23/32 wins; p
 Private [Late V1](https://www.kaggle.com/code/billll/2048-tuple37-late/versions/1) (155023466) and [Variants V1](https://www.kaggle.com/code/billll/2048-tuple37-variants/versions/1) both reported RUNNING. Requested dual T4 and 32,400 seconds each. Pulled cells, privacy, accelerator and inputs matched. Submitted notebook SHA-256 respectively `313585bfcdea2cd862075ba0c89f8a6309f3b37f7479a2e390d726091bbb983f` and `949721456c9bbd08668cd1d02884157e06fd0b6be94a2276d21d312f1620c0fb`.
 
 Resume Tuple29 Late model and Adam at step 1,214,876. Lines and Squares retain 12/22/62/4% stage shares (below 4096 / 4096 / 8192 / 16384). Two further Lines workers use 6/12/74/8% or retain Late shares with within-stage weights 2.5/2/1.5/1/.75 for 0/1/2/3/4+ vacancies. Seed 370037, B512, seven pass equivalents targeted, quarter-pass saves, LR 1e−5 to 6e−5 over 3,000 updates then cosine to 5e−6. Actual progress and checkpoint recovery pending.
+
+### 2026-12-26 - Tuple37 V1 notebooks recovered
+
+Three Lines workers completed 1,869,040 lifetime Adam steps. Late Squares saved at 1,858,990 before the internal deadline exit. Both receipts and all four last-save hashes matched. Late Lines led final reference accuracy at 92.145%; no gameplay selection yet. [Validation and recovery](../../../../evidence/attention-review/tuple37-v1.md).
