@@ -46,3 +46,7 @@ Exact spawn averaging at 719,841 afterstates improved final .995 ranking agreeme
 ### 2026-12-24 - Critic36 repeated terminal returns
 
 32,768 verified greedy continuations estimated a single-return EV ceiling of .309 [.284,.333]. PPO captured 96.8% of predictable variance but underpredicted by 29,120 points. Expected TD(.995) reduced absolute error without establishing a decision gain. [Repeated terminal returns](../../../../evidence/rollout-review/critic36.md#repeated-terminal-returns).
+
+### 2026-12-25 - Critic39 PPO tape and frontier values
+
+Three small auxiliary models trained on 2,097,152 frozen-policy PPO transitions showed no resolved gain. Using the native PPO critic after 64 greedy moves added +281 points per reconstructed game [−3,028,+3,449] over survival alone on reused Search33 seeds. Unpaced training triggered the 87°C guard; exact cross-process tape replay remains unresolved. [Methods and limitations](../../../../evidence/rollout-review/critic39.md).
