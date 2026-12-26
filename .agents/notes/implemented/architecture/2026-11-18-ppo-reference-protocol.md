@@ -155,3 +155,7 @@ All 64 pilot games matched on score, length and terminal board; 63 matched actio
 ### 2026-12-25 - TPU25 late checkpoint progression
 
 1,920 new replayed games. No resolved 512-pair gain from 2.446B to 2.964B. Screen leader 2.580B beat final by 21,152 points [+618,+41,367] on 384 seeds outside selection; 32768 difference unresolved. Unpaced CUDA peaked at 81°C with the external cooler. [Matched progression](../../../../evidence/attention-review/tpu25-progression.md).
+
+### 2026-12-26 - TPU25 larger matched checkpoint comparison
+
+On 2,048 new matched seeds the greedy 2.58B checkpoint scored 340,224 vs final 337,705, +2,518 [−5,847,+11,040]. The earlier large lead did not replicate. Late regression remains unconfirmed. [Checkpoint follow-up](../../../../evidence/rollout-review/search42-44.md#search44-exact-one-spawn-guard).

@@ -50,3 +50,7 @@ Exact spawn averaging at 719,841 afterstates improved final .995 ranking agreeme
 ### 2026-12-25 - Critic39 PPO tape and frontier values
 
 Three small auxiliary models trained on 2,097,152 frozen-policy PPO transitions showed no resolved gain. Using the native PPO critic after 64 greedy moves added +281 points per reconstructed game [−3,028,+3,449] over survival alone on reused Search33 seeds. Unpaced training triggered the 87°C guard; exact cross-process tape replay remains unresolved. [Methods and limitations](../../../../evidence/rollout-review/critic39.md).
+
+### 2026-12-26 - Critic40–41 survival and milestone heads
+
+Detached linear heads reduced 256/1024 survival Brier error by 20%/15% vs scalar probes. After 512 matched critic updates, weak joint gradients left score MAE unresolved and hurt 1024 survival and 16384 forecasts. No actor update. [Matched design and results](../../../../evidence/rollout-review/critic40-41.md).

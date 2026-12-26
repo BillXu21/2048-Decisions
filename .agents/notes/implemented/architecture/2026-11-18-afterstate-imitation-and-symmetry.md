@@ -165,3 +165,7 @@ The preliminary Deep advantage did not replicate. Deep scored 340,930 vs greedy 
 ### 2026-12-23 - Search33 intervention audit
 
 Replayed 2,000 one-action continuations. Of 1,000 Deep overrides, 258 still met the survival threshold with 128 fresh draws per choice. On reused seeds, permanently reverting to greedy at the first failed recheck gained 5,426 points on average vs greedy; confirmation on fresh games pending. [Isolated scores and retrospective fallback](../../../../evidence/rollout-review/search33.md).
+
+### 2026-12-26 - Search42–44 survival heads and immediate death
+
+Linear survival search lost 8,528 points per game on 512 fresh pairs. The scalar rule almost exclusively avoided immediately fatal spawns. A pure mechanics check gained 1,241 [+209,+2,290] for final TPU25 and 1,734 [+685,+2,938] for 2.58B over the same 2,048 fresh seeds. No resolved 32768 gain. [Methods, replay and caveats](../../../../evidence/rollout-review/search42-44.md).
