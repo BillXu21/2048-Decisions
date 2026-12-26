@@ -21,6 +21,8 @@ Each full worker added 334,931,800 decisions for 956,948,000 lifetime. Squares a
 
 ## Recovery
 
+`tuple37/audit37.py` passed. All 124 receipt-listed files matched their SHA-256 hashes. All 112 saved models and Adam states loaded with finite tensors, matching identities, shapes, step counts and learning rates. All 21 distinct epoch order hashes matched regeneration, including the intended order for Squares' partial final pass. CPU validation of each last save reproduced all eight correct counts exactly and cross-entropies within 0.000001. Squares remains short of the training target; no gameplay comparison was run in this audit.
+
 Both receipts matched Kaggle stdout. SHA-256: Late `3add4eaf4e2c43b6b13db5b2559f547d360e91197a6417acfe28df222f033a94`, Variants `4be45cbbc18766cd54771ef225246aca1717d682cbebabcf38eea0e8b070a652`. All four last-save digests matched their receipts and metrics:
 
 | Worker | SHA-256 |
