@@ -151,3 +151,7 @@ Native greedy TPU25 averaged 330,898 vs TPU19 MuonW 270,419 (+22.4%; paired gain
 ### 2026-12-23 - TPU25 pilot CPU/GPU cross-check
 
 All 64 pilot games matched on score, length and terminal board; 63 matched action for action. CUDA took 59.86 s vs 4,322.73 s on CPU with different batch sizes and workloads. [Trace comparison](../../../../evidence/attention-review/tpu-25-v1.md#cpu-cross-check-of-the-pilot).
+
+### 2026-12-25 - TPU25 late checkpoint progression
+
+1,920 new replayed games. No resolved 512-pair gain from 2.446B to 2.964B. Screen leader 2.580B beat final by 21,152 points [+618,+41,367] on 384 seeds outside selection; 32768 difference unresolved. Unpaced CUDA peaked at 81°C with the external cooler. [Matched progression](../../../../evidence/attention-review/tpu25-progression.md).
